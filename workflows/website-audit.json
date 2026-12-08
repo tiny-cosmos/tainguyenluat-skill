@@ -2,7 +2,7 @@
   "id": "website-audit",
   "title": "Rà pháp lý một website / ứng dụng (lấy tình huống: nền tảng đăng tin trao đổi đồ cũ, chạy beta miễn phí)",
   "version": "0.1.0",
-  "principle": "Checklist này KHÔNG chứa kết luận pháp lý. Nó chỉ nói (1) cần kiểm gì, (2) hỏi sản phẩm dữ kiện nào, (3) tra kho bằng truy vấn nào và mở văn bản nào để bắt đầu, (4) khi nào xếp Đạt / Chưa đạt / Chưa xác định. Nghĩa vụ cụ thể, số Điều, thời hạn đều phải đọc từ kho ở thời điểm chạy. Cột 'start' là điểm xuất phát để tra, không phải căn cứ đã chốt: văn bản nào kho báo hết hiệu lực thì bỏ, đi tìm văn bản thay.",
+  "principle": "Checklist này KHÔNG chứa kết luận pháp lý. Nó chỉ nói (1) cần kiểm gì, (2) hỏi sản phẩm dữ kiện nào, (3) tra kho bằng truy vấn nào và mở văn bản nào để bắt đầu, (4) khi nào xếp Đạt / Chưa đạt / Chưa xác định. Nghĩa vụ cụ thể, số Điều, thời hạn đều phải đọc từ kho ở thời điểm chạy. Mục 'seed' là điểm xuất phát để tra, không phải căn cứ đã chốt: văn bản nào kho báo hết hiệu lực thì bỏ, đi tìm văn bản thay.",
   "facts": [
     {
       "id": "f_model",
@@ -111,15 +111,16 @@
       "queries": [
         "nền tảng thương mại điện tử trung gian là nền tảng cho phép tổ chức cá nhân khác đăng ký tài khoản bán hàng"
       ],
-      "start": [
+      "pass": "Gán được đúng một loại, trích định nghĩa của loại đó từ Điều đã tra, và nêu chức năng nào của sản phẩm khớp với từng yếu tố trong định nghĩa.",
+      "fail": "Không dùng ở bước này (phân loại chỉ có Đạt hoặc Chưa xác định).",
+      "unknown": "Dữ kiện về chức năng đặt hàng / liên lạc / thanh toán chưa rõ, hoặc sản phẩm khớp hai loại. Ghi loại có thể có và hỏi thêm.",
+      "seed": [
         {
           "key": "122/2025/QH15",
           "dieu": "3"
         }
       ],
-      "pass": "Gán được đúng một loại, trích định nghĩa của loại đó từ Điều đã tra, và nêu chức năng nào của sản phẩm khớp với từng yếu tố trong định nghĩa.",
-      "fail": "Không dùng ở bước này (phân loại chỉ có Đạt hoặc Chưa xác định).",
-      "unknown": "Dữ kiện về chức năng đặt hàng / liên lạc / thanh toán chưa rõ, hoặc sản phẩm khớp hai loại. Ghi loại có thể có và hỏi thêm."
+      "seed_dated": "2026-12-08"
     },
     {
       "id": "W2",
@@ -133,15 +134,16 @@
         "phạm vi điều chỉnh hoạt động thương mại điện tử tổ chức cá nhân tham gia",
         "nền tảng thương mại điện tử không thu phí miễn đăng ký thử nghiệm"
       ],
-      "start": [
+      "pass": "Tìm thấy Điều quy định ngưỡng hoặc ngoại lệ về phí / thử nghiệm / quy mô, và sản phẩm nằm đúng trong ngoại lệ đó.",
+      "fail": "Điều tra được nói rõ sản phẩm thuộc phạm vi áp dụng (ví dụ áp dụng cho mọi tổ chức, cá nhân tham gia hoạt động) và không có ngoại lệ nào khớp.",
+      "unknown": "Không tìm thấy Điều nào nói về miễn phí / thử nghiệm. Đừng suy 'không thấy thì được miễn'; ghi 'Chưa xác định' kèm các Điều đã đọc.",
+      "seed": [
         {
           "key": "122/2025/QH15",
           "dieu": "1,2"
         }
       ],
-      "pass": "Tìm thấy Điều quy định ngưỡng hoặc ngoại lệ về phí / thử nghiệm / quy mô, và sản phẩm nằm đúng trong ngoại lệ đó.",
-      "fail": "Điều tra được nói rõ sản phẩm thuộc phạm vi áp dụng (ví dụ áp dụng cho mọi tổ chức, cá nhân tham gia hoạt động) và không có ngoại lệ nào khớp.",
-      "unknown": "Không tìm thấy Điều nào nói về miễn phí / thử nghiệm. Đừng suy 'không thấy thì được miễn'; ghi 'Chưa xác định' kèm các Điều đã đọc."
+      "seed_dated": "2026-12-08"
     },
     {
       "id": "W3",
@@ -154,15 +156,16 @@
       "queries": [
         "chủ quản nền tảng thương mại điện tử là pháp nhân được thành lập theo quy định của pháp luật"
       ],
-      "start": [
+      "pass": "Điều áp dụng cho loại nền tảng của sản phẩm không đòi pháp nhân, hoặc chủ quản hiện đã là pháp nhân.",
+      "fail": "Điều áp dụng cho loại nền tảng của sản phẩm đòi pháp nhân mà chủ quản đang là cá nhân hoặc hộ kinh doanh.",
+      "unknown": "Chưa chốt được loại nền tảng ở W1.",
+      "seed": [
         {
           "key": "122/2025/QH15",
           "dieu": "14"
         }
       ],
-      "pass": "Điều áp dụng cho loại nền tảng của sản phẩm không đòi pháp nhân, hoặc chủ quản hiện đã là pháp nhân.",
-      "fail": "Điều áp dụng cho loại nền tảng của sản phẩm đòi pháp nhân mà chủ quản đang là cá nhân hoặc hộ kinh doanh.",
-      "unknown": "Chưa chốt được loại nền tảng ở W1."
+      "seed_dated": "2026-12-08"
     },
     {
       "id": "W4",
@@ -176,7 +179,10 @@
         "hồ sơ đăng ký nền tảng thương mại điện tử trung gian",
         "điều kiện về quản lý và vận hành nền tảng thương mại điện tử trung gian"
       ],
-      "start": [
+      "pass": "Đã có xác nhận thông báo / đăng ký đúng loại (dẫn số xác nhận), hoặc sản phẩm chưa vận hành chính thức và đã lên lịch làm thủ tục trước ngày vận hành.",
+      "fail": "Sản phẩm đã vận hành (kể cả beta mở cho người ngoài) mà chưa có xác nhận, trong khi Điều tra được nói phải có trước khi vận hành.",
+      "unknown": "Chưa rõ beta có tính là vận hành không, hoặc chưa rõ loại nền tảng.",
+      "seed": [
         {
           "key": "122/2025/QH15",
           "dieu": "14,41"
@@ -186,9 +192,7 @@
           "dieu": "25,26,27,53"
         }
       ],
-      "pass": "Đã có xác nhận thông báo / đăng ký đúng loại (dẫn số xác nhận), hoặc sản phẩm chưa vận hành chính thức và đã lên lịch làm thủ tục trước ngày vận hành.",
-      "fail": "Sản phẩm đã vận hành (kể cả beta mở cho người ngoài) mà chưa có xác nhận, trong khi Điều tra được nói phải có trước khi vận hành.",
-      "unknown": "Chưa rõ beta có tính là vận hành không, hoặc chưa rõ loại nền tảng."
+      "seed_dated": "2026-12-08"
     },
     {
       "id": "W5",
@@ -202,7 +206,10 @@
         "thông tin về chủ quản nền tảng thương mại điện tử công khai",
         "chính sách bảo mật quyền và nghĩa vụ của các bên phương thức tiếp nhận khiếu nại"
       ],
-      "start": [
+      "pass": "Mỗi mục công khai tra được đều có trang / đoạn tương ứng trên sản phẩm (dẫn URL hoặc ảnh chụp), đặt ở chỗ dễ thấy.",
+      "fail": "Có mục công khai mà sản phẩm chưa có.",
+      "unknown": "Không có quyền xem sản phẩm thật hoặc chưa quét được trang chính sách.",
+      "seed": [
         {
           "key": "248/2026/ND-CP",
           "dieu": "4,5,6,7"
@@ -212,9 +219,7 @@
           "dieu": "15"
         }
       ],
-      "pass": "Mỗi mục công khai tra được đều có trang / đoạn tương ứng trên sản phẩm (dẫn URL hoặc ảnh chụp), đặt ở chỗ dễ thấy.",
-      "fail": "Có mục công khai mà sản phẩm chưa có.",
-      "unknown": "Không có quyền xem sản phẩm thật hoặc chưa quét được trang chính sách."
+      "seed_dated": "2026-12-08"
     },
     {
       "id": "W6",
@@ -227,9 +232,13 @@
       ],
       "queries": [
         "xác thực điện tử danh tính người bán trước khi cho phép bán hàng",
-        "thời điểm áp dụng xác thực điện tử người bán nền tảng thương mại điện tử"
+        "thời điểm áp dụng xác thực điện tử người bán nền tảng thương mại điện tử",
+        "xác thực tài khoản người dùng dịch vụ trên không gian mạng bảo đảm an ninh thông tin mạng"
       ],
-      "start": [
+      "pass": "Có cơ chế xác thực khớp phương thức mà Điều tra được chấp nhận, hoặc mốc áp dụng chưa tới và có kế hoạch.",
+      "fail": "Mốc áp dụng đã tới mà sản phẩm cho bán không xác thực; hoặc mốc chưa tới nhưng sản phẩm chưa có kế hoạch (xếp Chưa đạt, ghi 'chưa tới hạn' kèm ngày).",
+      "unknown": "Mốc áp dụng chỉ thấy ở nguồn thứ cấp, không thấy trong văn bản kho. Ghi rõ nguồn.",
+      "seed": [
         {
           "key": "122/2025/QH15",
           "dieu": "17"
@@ -239,9 +248,7 @@
           "dieu": "18"
         }
       ],
-      "pass": "Có cơ chế xác thực khớp phương thức mà Điều tra được chấp nhận, hoặc mốc áp dụng chưa tới và có kế hoạch.",
-      "fail": "Mốc áp dụng đã tới mà sản phẩm cho bán không xác thực; hoặc mốc chưa tới nhưng sản phẩm chưa có kế hoạch (xếp Chưa đạt, ghi 'chưa tới hạn' kèm ngày).",
-      "unknown": "Mốc áp dụng chỉ thấy ở nguồn thứ cấp, không thấy trong văn bản kho. Ghi rõ."
+      "seed_dated": "2026-12-08"
     },
     {
       "id": "W7",
@@ -255,7 +262,10 @@
         "ngăn chặn gỡ bỏ thông tin hàng hóa vi phạm pháp luật nền tảng thương mại điện tử",
         "các hành vi bị cấm trong hoạt động thương mại điện tử"
       ],
-      "start": [
+      "pass": "Có quy trình (tự động hoặc người) khớp từng nghĩa vụ tra được, có cách gỡ khi cơ quan yêu cầu.",
+      "fail": "Cho đăng tự do không kiểm / không có cách gỡ, trong khi Điều tra được yêu cầu.",
+      "unknown": "Nghĩa vụ phụ thuộc loại nền tảng hoặc quy mô mà Điều tra được nêu, chưa xác định được sản phẩm thuộc nhóm nào.",
+      "seed": [
         {
           "key": "122/2025/QH15",
           "dieu": "6,17"
@@ -265,9 +275,7 @@
           "dieu": "21"
         }
       ],
-      "pass": "Có quy trình (tự động hoặc người) khớp từng nghĩa vụ tra được, có cách gỡ khi cơ quan yêu cầu.",
-      "fail": "Cho đăng tự do không kiểm / không có cách gỡ, trong khi Điều tra được yêu cầu.",
-      "unknown": "Nghĩa vụ phụ thuộc loại nền tảng hoặc quy mô (ví dụ 'nền tảng số lớn') chưa xác định được."
+      "seed_dated": "2026-12-08"
     },
     {
       "id": "W8",
@@ -280,15 +288,16 @@
       "queries": [
         "bảo đảm khả năng truy cập thông tin dữ liệu về hàng hóa đã đăng tải trong thời gian ít nhất"
       ],
-      "start": [
+      "pass": "Thời gian lưu thực tế của hệ thống không ngắn hơn mức Điều tra được cho đúng loại tin / hợp đồng.",
+      "fail": "Có cơ chế tự xoá sớm hơn mức Điều tra được.",
+      "unknown": "Chưa biết hệ thống lưu / xoá thế nào.",
+      "seed": [
         {
           "key": "122/2025/QH15",
           "dieu": "17"
         }
       ],
-      "pass": "Thời gian lưu thực tế của hệ thống không ngắn hơn mức Điều tra được cho đúng loại tin / hợp đồng.",
-      "fail": "Có cơ chế tự xoá sớm hơn mức Điều tra được.",
-      "unknown": "Chưa biết hệ thống lưu / xoá thế nào."
+      "seed_dated": "2026-12-08"
     },
     {
       "id": "W9",
@@ -303,7 +312,10 @@
         "phương thức tiếp nhận và giải quyết phản ánh yêu cầu khiếu nại",
         "hệ thống tiếp nhận giải quyết phản ánh khiếu nại trực tuyến trên nền tảng"
       ],
-      "start": [
+      "pass": "Có kênh tiếp nhận công khai đúng hình thức tra được và có quy trình xử lý.",
+      "fail": "Không có kênh, hoặc chỉ có kênh mà Điều tra được không chấp nhận.",
+      "unknown": "Nghĩa vụ gắn với loại nền tảng, chức năng hoặc quy mô cụ thể trong Điều tra được: chưa xác định sản phẩm có thuộc không.",
+      "seed": [
         {
           "key": "248/2026/ND-CP",
           "dieu": "7,18"
@@ -313,9 +325,7 @@
           "dieu": "17"
         }
       ],
-      "pass": "Có kênh tiếp nhận công khai đúng hình thức tra được và có quy trình xử lý.",
-      "fail": "Không có kênh, hoặc chỉ có kênh mà Điều tra được không chấp nhận.",
-      "unknown": "Nghĩa vụ (hệ thống trực tuyến, người giám sát) gắn với 'nền tảng số lớn' hoặc có chức năng đặt hàng: chưa xác định sản phẩm có thuộc không."
+      "seed_dated": "2026-12-08"
     },
     {
       "id": "W10",
@@ -328,7 +338,10 @@
         "người bán trên nền tảng thương mại điện tử công khai thông tin nhãn hàng hóa",
         "bảo đảm chất lượng hàng hóa kinh doanh trên nền tảng số"
       ],
-      "start": [
+      "pass": "Có biểu mẫu tin đăng và điều khoản người bán khớp từng thông tin bắt buộc tra được cho nhóm hàng của sản phẩm.",
+      "fail": "Cho đăng nhóm hàng mà Điều tra được yêu cầu giấy tờ / thông tin riêng nhưng biểu mẫu không hỏi.",
+      "unknown": "Kho không có quy định riêng về hàng đã qua sử dụng. Đừng bịa; ghi 'kho chưa có'.",
+      "seed": [
         {
           "key": "122/2025/QH15",
           "dieu": "21"
@@ -338,9 +351,7 @@
           "dieu": "41"
         }
       ],
-      "pass": "Có biểu mẫu tin đăng và điều khoản người bán khớp từng thông tin bắt buộc tra được cho nhóm hàng của sản phẩm.",
-      "fail": "Cho đăng nhóm hàng mà Điều tra được yêu cầu giấy tờ / thông tin riêng nhưng biểu mẫu không hỏi.",
-      "unknown": "Kho không có quy định riêng về hàng đã qua sử dụng. Đừng bịa; ghi 'kho chưa có'."
+      "seed_dated": "2026-12-08"
     },
     {
       "id": "W11",
@@ -353,15 +364,16 @@
         "sự đồng ý của chủ thể dữ liệu cá nhân điều kiện có hiệu lực",
         "xử lý dữ liệu cá nhân không cần sự đồng ý của chủ thể dữ liệu"
       ],
-      "start": [
+      "pass": "Với từng loại dữ liệu ở f_data có nêu cơ sở xử lý và, nếu là đồng ý, giao diện xin đồng ý khớp các điều kiện tra được.",
+      "fail": "Có loại dữ liệu thu mà không có cơ sở nào, hoặc đồng ý kiểu mà Điều tra được nói không được coi là đồng ý.",
+      "unknown": "Chưa biết luồng thu dữ liệu thật (cần quét code hoặc hỏi sản phẩm).",
+      "seed": [
         {
           "key": "91/2025/QH15",
           "dieu": "9,19"
         }
       ],
-      "pass": "Với từng loại dữ liệu ở f_data có nêu cơ sở xử lý và, nếu là đồng ý, giao diện xin đồng ý khớp các điều kiện tra được.",
-      "fail": "Có loại dữ liệu thu mà không có cơ sở nào, hoặc đồng ý kiểu mà Điều tra được nói không được coi là đồng ý.",
-      "unknown": "Chưa biết luồng thu dữ liệu thật (cần quét code hoặc hỏi sản phẩm)."
+      "seed_dated": "2026-12-08"
     },
     {
       "id": "W12",
@@ -375,7 +387,10 @@
         "quyền của chủ thể dữ liệu cá nhân yêu cầu xóa rút lại sự đồng ý",
         "chính sách bảo mật nội dung thông báo xử lý dữ liệu cá nhân"
       ],
-      "start": [
+      "pass": "Có chính sách và kênh thực hiện quyền, nội dung khớp danh mục tra được.",
+      "fail": "Thiếu chính sách hoặc thiếu kênh thực hiện quyền.",
+      "unknown": "Chưa có bản chính sách để đối chiếu.",
+      "seed": [
         {
           "key": "91/2025/QH15",
           "dieu": "4,10"
@@ -385,9 +400,7 @@
           "dieu": "5"
         }
       ],
-      "pass": "Có chính sách và kênh thực hiện quyền, nội dung khớp danh mục tra được.",
-      "fail": "Thiếu chính sách hoặc thiếu kênh thực hiện quyền.",
-      "unknown": "Chưa có bản chính sách để đối chiếu."
+      "seed_dated": "2026-12-08"
     },
     {
       "id": "W13",
@@ -402,7 +415,10 @@
         "đánh giá tác động xử lý dữ liệu cá nhân",
         "doanh nghiệp nhỏ doanh nghiệp khởi nghiệp được miễn nghĩa vụ bảo vệ dữ liệu cá nhân"
       ],
-      "start": [
+      "pass": "Điều kiện miễn tra được đang thoả (dẫn từng điều kiện và dữ kiện chứng minh), hoặc đã có hồ sơ / nhân sự đúng yêu cầu.",
+      "fail": "Không thoả điều kiện miễn mà chưa có hồ sơ / nhân sự.",
+      "unknown": "Điều kiện miễn cần dữ kiện (doanh thu, số lao động, loại dữ liệu) mà sản phẩm chưa cung cấp.",
+      "seed": [
         {
           "key": "91/2025/QH15",
           "dieu": "21,33,38"
@@ -412,9 +428,7 @@
           "dieu": "19"
         }
       ],
-      "pass": "Điều kiện miễn tra được đang thoả (dẫn từng điều kiện và dữ kiện chứng minh), hoặc đã có hồ sơ / nhân sự đúng yêu cầu.",
-      "fail": "Không thoả điều kiện miễn mà chưa có hồ sơ / nhân sự.",
-      "unknown": "Điều kiện miễn cần dữ kiện (doanh thu, số lao động, loại dữ liệu) mà sản phẩm chưa cung cấp."
+      "seed_dated": "2026-12-08"
     },
     {
       "id": "W14",
@@ -428,7 +442,10 @@
         "dữ liệu cá nhân nhạy cảm danh mục",
         "bảo vệ dữ liệu cá nhân của trẻ em người dưới 16 tuổi đồng ý của cha mẹ"
       ],
-      "start": [
+      "pass": "Không thu dữ liệu thuộc danh mục, hoặc có biện pháp riêng đúng theo Điều tra được.",
+      "fail": "Thu dữ liệu thuộc danh mục / của trẻ em mà không có biện pháp riêng.",
+      "unknown": "Chưa biết sản phẩm có thu không, hoặc không xác định được tuổi người dùng.",
+      "seed": [
         {
           "key": "91/2025/QH15",
           "dieu": "2,24"
@@ -442,9 +459,7 @@
           "dieu": "60"
         }
       ],
-      "pass": "Không thu dữ liệu thuộc danh mục, hoặc có biện pháp riêng đúng theo Điều tra được.",
-      "fail": "Thu dữ liệu thuộc danh mục / của trẻ em mà không có biện pháp riêng.",
-      "unknown": "Chưa biết sản phẩm có thu không, hoặc không xác định được tuổi người dùng."
+      "seed_dated": "2026-12-08"
     },
     {
       "id": "W15",
@@ -456,9 +471,13 @@
       ],
       "queries": [
         "chuyển dữ liệu cá nhân xuyên biên giới hồ sơ đánh giá tác động",
-        "lưu trữ dữ liệu tại Việt Nam doanh nghiệp trong nước điều kiện yêu cầu"
+        "lưu trữ dữ liệu tại Việt Nam doanh nghiệp trong nước điều kiện yêu cầu",
+        "lưu trữ dữ liệu, đặt chi nhánh hoặc văn phòng đại diện chịu trách nhiệm pháp lý tại Việt Nam của doanh nghiệp"
       ],
-      "start": [
+      "pass": "Không có luồng dữ liệu ra nước ngoài, hoặc có hồ sơ đúng yêu cầu; hoặc nghĩa vụ lưu trữ tại Việt Nam tra được không áp cho đối tượng như sản phẩm.",
+      "fail": "Có luồng dữ liệu ra nước ngoài mà chưa có hồ sơ theo Điều tra được.",
+      "unknown": "Có nhiều văn bản cùng chủ đề (cũ và mới) mà quan hệ thay thế không rõ trong kho (kho có thể ghi văn bản hướng dẫn cũ 'còn hiệu lực' dù luật mẹ đã hết). Ghi cả hai, đừng chốt.",
+      "seed": [
         {
           "key": "91/2025/QH15",
           "dieu": "20"
@@ -472,9 +491,7 @@
           "dieu": "19"
         }
       ],
-      "pass": "Không có luồng dữ liệu ra nước ngoài, hoặc có hồ sơ đúng yêu cầu; hoặc nghĩa vụ lưu trữ tại Việt Nam tra được không áp cho đối tượng như sản phẩm.",
-      "fail": "Có luồng dữ liệu ra nước ngoài mà chưa có hồ sơ theo Điều tra được.",
-      "unknown": "Quan hệ giữa nghị định cũ về lưu trữ dữ liệu và luật mới chưa rõ trong kho (kho có thể vẫn ghi nghị định cũ 'còn hiệu lực' dù luật mẹ đã hết). Ghi cả hai, đừng chốt."
+      "seed_dated": "2026-12-08"
     },
     {
       "id": "W16",
@@ -488,7 +505,10 @@
         "chủ quản nền tảng thương mại điện tử khấu trừ nộp thay thuế đối với cá nhân kinh doanh",
         "giữ tiền của người bán đối soát thanh toán nền tảng thương mại điện tử"
       ],
-      "start": [
+      "pass": "Không giữ tiền / không thu hộ (và nêu rõ), hoặc có cơ chế và đăng ký thuế đúng theo Điều tra được.",
+      "fail": "Có thu hộ mà chưa có cơ chế theo Điều tra được.",
+      "unknown": "Chưa biết sản phẩm có thu hộ không.",
+      "seed": [
         {
           "key": "252/2026/ND-CP",
           "dieu": "43,46"
@@ -498,9 +518,7 @@
           "dieu": "26"
         }
       ],
-      "pass": "Không giữ tiền / không thu hộ (và nêu rõ), hoặc có cơ chế và đăng ký thuế đúng theo Điều tra được.",
-      "fail": "Có thu hộ mà chưa có cơ chế theo Điều tra được.",
-      "unknown": "Chưa biết sản phẩm có thu hộ không."
+      "seed_dated": "2026-12-08"
     },
     {
       "id": "W17",
@@ -513,7 +531,10 @@
         "xử phạt vi phạm hành chính thiết lập website ứng dụng thương mại điện tử",
         "mức phạt tiền đối với tổ chức gấp hai lần cá nhân vi phạm hành chính"
       ],
-      "start": [
+      "pass": "Không dùng ở bước này (mức phạt chỉ ghi khi đã đọc đúng Điều và đúng chủ thể).",
+      "fail": "Không dùng ở bước này.",
+      "unknown": "Nghị định xử phạt cho thương mại điện tử theo luật mới có thể chưa có trong kho; nếu vậy ghi 'kho chưa có nghị định xử phạt tương ứng' và đừng nêu số tiền.",
+      "seed": [
         {
           "key": "98/2020/ND-CP",
           "dieu": "62"
@@ -523,9 +544,7 @@
           "dieu": "2,7"
         }
       ],
-      "pass": "Không dùng ở bước này (mức phạt chỉ ghi khi đã đọc đúng Điều và đúng chủ thể).",
-      "fail": "Không dùng ở bước này.",
-      "unknown": "Nghị định xử phạt cho thương mại điện tử theo luật mới có thể chưa có trong kho; nếu vậy ghi 'kho chưa có nghị định xử phạt tương ứng' và đừng nêu số tiền."
+      "seed_dated": "2026-12-08"
     }
   ],
   "report": {
@@ -537,5 +556,6 @@
       "Việc cần làm"
     ],
     "rule": "Mỗi dòng 'Chưa đạt' hoặc 'Đạt' phải có ít nhất một căn cứ đã đọc toàn văn Điều. Không có căn cứ ⇒ chỉ được ghi 'Chưa xác định'."
-  }
+  },
+  "seed_note": "Mục 'seed' của từng bước là văn bản gợi ý để mở trước, ghi từ lần chạy mẫu ngày 2026-12-08. KHÔNG phải kiến thức nền và không phải căn cứ chốt: runner luôn kiểm lại tình trạng hiệu lực, dò văn bản mới hơn (hướng dẫn / sửa đổi) theo tên Điều, và có thể bỏ toàn bộ seed bằng --no-seed (khi đó workflow chạy bằng 'queries'). Văn bản không còn trong kho hoặc đã bị thay thì bỏ seed đó, đừng sửa kết luận cho khớp."
 }

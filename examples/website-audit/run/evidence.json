@@ -1,7 +1,7 @@
 {
   "workflow": "website-audit",
   "version": "0.1.0",
-  "ran_at": "2026-12-08T02:29:22.006Z",
+  "ran_at": "2026-12-08T02:35:03.755Z",
   "facts": {
     "f_model": "trung-gian: người dùng đăng tin bán đồ cũ, người khác nhắn tin thương lượng",
     "f_order": "khong (không đặt hàng, không thanh toán trên nền tảng; hai bên gặp nhau hoặc tự chuyển khoản ngoài)",
@@ -80,6 +80,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/122/2025/QH15?dieu=3",
           "excerpt": "### Điều 3. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau: 1. Hoạt động thương mại điện tử là hoạt động thương mại được tiến hành một phần hoặc toàn bộ trên môi trường điện tử. 2. Nền tảng thương mại điện tử là nền tảng số được thiết lập để thực hiện hoạt động thương mại điện tử, bao gồm: nền tảng thương mại điện tử kinh doanh trực tiếp, nền tảng thương mại điện tử trung gian, mạng xã hội hoạt động thương mại điện tử và nền tảng thương mại điện tử tích hợp. 3. Nền tảng thương mại điện tử kinh doanh trực tiếp là nền tảng thương mại điện tử do tổ chức, cá nhân thiết lập để trực tiếp bán hàng hóa hoặc cung ứng dịch vụ. 4. Nền tảng thương mại điện tử trung gian là nền t",
+          "excerpt_heading": "### Điều 3. Giải thích từ ngữ",
           "mode": "articles",
           "articles_found": [
             "3"
@@ -91,7 +92,42 @@
         "fail": "Không dùng ở bước này (phân loại chỉ có Đạt hoặc Chưa xác định).",
         "unknown": "Dữ kiện về chức năng đặt hàng / liên lạc / thanh toán chưa rõ, hoặc sản phẩm khớp hai loại. Ghi loại có thể có và hỏi thêm."
       },
-      "procedures": []
+      "procedures": [],
+      "discover": [
+        {
+          "key": "248/2026/ND-CP",
+          "doc": "Nghị định số 248/2026/NĐ-CP Quy định chi tiết một số điều của Luật Thương mại điện tử",
+          "issued": "2026-06-30",
+          "status": "Chưa thấy văn bản làm hết hiệu lực",
+          "cls": "chua-xac-dinh",
+          "dieu": "18",
+          "heading": "Điều 18. Trách nhiệm của chủ quản nền tảng thương mại điện tử trung gian",
+          "url": "https://tainguyenluat.com/doc/248/2026/ND-CP?dieu=18",
+          "newer_than": "Trách nhiệm của chủ quản nền tảng thương mại điện "
+        },
+        {
+          "key": "252/2026/ND-CP",
+          "doc": "Nghị định số 252/2026/NĐ-CP Quy định chi tiết một số điều và biện pháp để tổ chức, hướng d",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "46",
+          "heading": "Điều 46. Trách nhiệm của chủ quản nền tảng thương mại điện tử thuộc đối tượng khấu trừ, nộ",
+          "url": "https://tainguyenluat.com/doc/252/2026/ND-CP?dieu=46",
+          "newer_than": "Trách nhiệm của chủ quản nền tảng thương mại điện "
+        },
+        {
+          "key": "78/2025/QH15",
+          "doc": "Luật sửa đổi, bổ sung một số điều của Luật Chất lượng sản phẩm, hàng hóa số 78/2025/QH15",
+          "issued": "2025-06-18",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "34b",
+          "heading": "Điều 34b. Bảo đảm chất lượng hàng hóa kinh doanh trên nền tảng số phục vụ giao dịch điện t",
+          "url": "https://tainguyenluat.com/doc/78/2025/QH15?dieu=34b",
+          "newer_than": "Trách nhiệm của chủ quản nền tảng thương mại điện "
+        }
+      ]
     },
     {
       "id": "W2",
@@ -189,6 +225,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/122/2025/QH15?dieu=1",
           "excerpt": "### Điều 1. Phạm vi điều chỉnh Luật này quy định về chính sách phát triển thương mại điện tử; nền tảng thương mại điện tử và trách nhiệm của các tổ chức, cá nhân trong hoạt động thương mại điện tử; thương mại điện tử có yếu tố nước ngoài; trách nhiệm của tổ chức cung cấp dịch vụ hỗ trợ thương mại điện tử; ứng dụng công nghệ trong quản lý và xử lý vi phạm trong thương mại điện tử. _Chương I NHỮNG QUY ĐỊNH CHUNG_ ### Điều 2. Đối tượng áp dụng Luật này áp dụng đối với tổ chức, cá nhân trong nước và nước ngoài tham gia hoạt động thương mại điện tử tại Việt Nam.",
+          "excerpt_heading": "### Điều 1. Phạm vi điều chỉnh",
           "mode": "articles",
           "articles_found": [
             "1",
@@ -201,7 +238,119 @@
         "fail": "Điều tra được nói rõ sản phẩm thuộc phạm vi áp dụng (ví dụ áp dụng cho mọi tổ chức, cá nhân tham gia hoạt động) và không có ngoại lệ nào khớp.",
         "unknown": "Không tìm thấy Điều nào nói về miễn phí / thử nghiệm. Đừng suy 'không thấy thì được miễn'; ghi 'Chưa xác định' kèm các Điều đã đọc."
       },
-      "procedures": []
+      "procedures": [],
+      "discover": [
+        {
+          "key": "252/2026/ND-CP",
+          "doc": "Nghị định số 252/2026/NĐ-CP Quy định chi tiết một số điều và biện pháp để tổ chức, hướng d",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "43",
+          "heading": "Điều 43. Khấu trừ, nộp thay số thuế đã khấu trừ đối với hoạt động kinh doanh trên nền tảng",
+          "url": "https://tainguyenluat.com/doc/252/2026/ND-CP?dieu=43",
+          "newer_than": "Khấu trừ, nộp thay số thuế đã khấu trừ đối với hoạ"
+        },
+        {
+          "key": "253/2026/ND-CP",
+          "doc": "Nghị định số 253/2026/NĐ-CP Quy định chi tiết một số điều và biện pháp để tổ chức, hướng d",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "67",
+          "heading": "Điều 67. Khấu trừ thuế, khai thuế thay, nộp thuế thay",
+          "url": "https://tainguyenluat.com/doc/253/2026/ND-CP?dieu=67",
+          "newer_than": "Khấu trừ, nộp thay số thuế đã khấu trừ đối với hoạ"
+        },
+        {
+          "key": "89/2026/TT-BTC",
+          "doc": "Thông tư số 89/2026/TT-BTC Quy định chi tiết một số điều của Luật Quản lý thuế và Nghị địn",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "31",
+          "heading": "Điều 31. Khai, nộp thuế của nhà cung cấp nước ngoài; hồ sơ khai thuế của cá nhân không cư ",
+          "url": "https://tainguyenluat.com/doc/89/2026/TT-BTC?dieu=31",
+          "newer_than": "Khấu trừ, nộp thay số thuế đã khấu trừ đối với hoạ"
+        },
+        {
+          "key": "91/2026/TT-BTC",
+          "doc": "Thông tư số 91/2026/TT-BTC Quy định một số điều của Luật Quản lý thuế và Nghị định số 254/",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "25",
+          "heading": "Điều 25. Hiệu lực thi hành",
+          "url": "https://tainguyenluat.com/doc/91/2026/TT-BTC?dieu=25",
+          "newer_than": "Trực tiếp khai thuế, tính thuế, nộp thuế của cá nh"
+        },
+        {
+          "key": "215/2026/ND-CP",
+          "doc": "Nghị định số 215/2026/NĐ-CP Về an ninh hàng không",
+          "issued": "2026-06-18",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "73",
+          "heading": "Điều 73. Trách nhiệm của tổ chức, cá nhân tham gia hoạt động hàng không dân dụng",
+          "url": "https://tainguyenluat.com/doc/215/2026/ND-CP?dieu=73",
+          "newer_than": "Thông tin về tổ chức, cá nhân tham gia hoạt động đ"
+        },
+        {
+          "key": "212/2026/ND-CP",
+          "doc": "Nghị định quy định về điều kiện năng lực hoạt động xây dựng, Hệ thống thông tin, Cơ sở dữ ",
+          "issued": "2026-06-17",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "18",
+          "heading": "Điều 18. Dữ liệu năng lực hoạt động xây dựng của tổ chức, cá nhân tham gia hoạt động xây d",
+          "url": "https://tainguyenluat.com/doc/212/2026/ND-CP?dieu=18",
+          "newer_than": "Thông tin về tổ chức, cá nhân tham gia hoạt động đ"
+        },
+        {
+          "key": "190/2026/ND-CP",
+          "doc": "Nghị định 190/2026/NĐ-CP QUY ĐỊNH CHI TIẾT MỘT SỐ ĐIỀU CỦA LUẬT TÌNH TRẠNG KHẨN CẤP",
+          "issued": "2026-05-29",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "6",
+          "heading": "Điều 6. Chính sách đối với cơ quan, tổ chức, cá nhân tham gia, phối hợp, cộng tác, hỗ trợ ",
+          "url": "https://tainguyenluat.com/doc/190/2026/ND-CP?dieu=6",
+          "newer_than": "Chế độ, chính sách đối với tổ chức, cá nhân tham g"
+        },
+        {
+          "key": "68/2026/ND-CP",
+          "doc": "Nghị định 68/2026/NĐ-CP Quy định về chính sách thuế và quản lý thuế đối với hộ kinh doanh,",
+          "issued": "2026-03-05",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "11",
+          "heading": "Điều 11. Khai thuế, khấu trừ thuế đối với hoạt động kinh doanh trên nền tảng thương mại đi",
+          "url": "https://tainguyenluat.com/doc/68/2026/ND-CP?dieu=11",
+          "newer_than": "Khấu trừ, nộp thay số thuế đã khấu trừ đối với hoạ"
+        },
+        {
+          "key": "130/2025/QH15",
+          "doc": "Luật Hàng không dân dụng Việt Nam số 130/2025/QH15",
+          "issued": "2025-12-10",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "98",
+          "heading": "Điều 98. Trách nhiệm bảo đảm an ninh hàng không của tổ chức, cá nhân tham gia hoạt động hà",
+          "url": "https://tainguyenluat.com/doc/130/2025/QH15?dieu=98",
+          "newer_than": "Thông tin về tổ chức, cá nhân tham gia hoạt động đ"
+        },
+        {
+          "key": "108/2025/QH15",
+          "doc": "Luật Quản lý thuế số 108/2025/QH15",
+          "issued": "2025-12-10",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "13",
+          "heading": "Điều 13. Khai thuế, khoản thu khác; tính thuế, khoản thu khác; khấu trừ thuế đối với hộ ki",
+          "url": "https://tainguyenluat.com/doc/108/2025/QH15?dieu=13",
+          "newer_than": "Khấu trừ, nộp thay số thuế đã khấu trừ đối với hoạ"
+        }
+      ]
     },
     {
       "id": "W3",
@@ -263,6 +412,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/122/2025/QH15?dieu=14",
           "excerpt": "### Điều 14. Quản lý và vận hành nền tảng thương mại điện tử 1. Chủ quản nền tảng thương mại điện tử kinh doanh trực tiếp có chức năng đặt hàng trực tuyến thực hiện thông báo với cơ quan nhà nước có thẩm quyền trước khi vận hành nền tảng, trừ trường hợp quy định tại khoản 3 Điều này. 2. Chủ quản nền tảng thương mại điện tử trung gian, mạng xã hội hoạt động thương mại điện tử, nền tảng thương mại điện tử tích hợp là pháp nhân được thành lập theo quy định của pháp luật, đáp ứng các điều kiện về quản lý và vận hành nền tảng thương mại điện tử và thực hiện đăng ký với cơ quan nhà nước có thẩm quyền trước khi vận hành nền tảng, trừ trường hợp quy định tại khoản 3 Điều này. 3. Chủ quản nền tảng th",
+          "excerpt_heading": "### Điều 14. Quản lý và vận hành nền tảng thương mại điện tử",
           "mode": "articles",
           "articles_found": [
             "14"
@@ -274,7 +424,53 @@
         "fail": "Điều áp dụng cho loại nền tảng của sản phẩm đòi pháp nhân mà chủ quản đang là cá nhân hoặc hộ kinh doanh.",
         "unknown": "Chưa chốt được loại nền tảng ở W1."
       },
-      "procedures": []
+      "procedures": [],
+      "discover": [
+        {
+          "key": "248/2026/ND-CP",
+          "doc": "Nghị định số 248/2026/NĐ-CP Quy định chi tiết một số điều của Luật Thương mại điện tử",
+          "issued": "2026-06-30",
+          "status": "Chưa thấy văn bản làm hết hiệu lực",
+          "cls": "chua-xac-dinh",
+          "dieu": "26",
+          "heading": "Điều 26. Điều kiện về quản lý và vận hành nền tảng thương mại điện tử trung gian, mạng xã ",
+          "url": "https://tainguyenluat.com/doc/248/2026/ND-CP?dieu=26",
+          "newer_than": "Quản lý và vận hành nền tảng thương mại điện tử"
+        },
+        {
+          "key": "252/2026/ND-CP",
+          "doc": "Nghị định số 252/2026/NĐ-CP Quy định chi tiết một số điều và biện pháp để tổ chức, hướng d",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "46",
+          "heading": "Điều 46. Trách nhiệm của chủ quản nền tảng thương mại điện tử thuộc đối tượng khấu trừ, nộ",
+          "url": "https://tainguyenluat.com/doc/252/2026/ND-CP?dieu=46",
+          "newer_than": "Quản lý và vận hành nền tảng thương mại điện tử"
+        },
+        {
+          "key": "89/2026/TT-BTC",
+          "doc": "Thông tư số 89/2026/TT-BTC Quy định chi tiết một số điều của Luật Quản lý thuế và Nghị địn",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "33",
+          "heading": "Điều 33. Khai thuế, nộp thay số thuế đã khấu trừ của chủ quản nền tảng thương mại điện tử,",
+          "url": "https://tainguyenluat.com/doc/89/2026/TT-BTC?dieu=33",
+          "newer_than": "Quản lý và vận hành nền tảng thương mại điện tử"
+        },
+        {
+          "key": "68/2026/ND-CP",
+          "doc": "Nghị định 68/2026/NĐ-CP Quy định về chính sách thuế và quản lý thuế đối với hộ kinh doanh,",
+          "issued": "2026-03-05",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "11",
+          "heading": "Điều 11. Khai thuế, khấu trừ thuế đối với hoạt động kinh doanh trên nền tảng thương mại đi",
+          "url": "https://tainguyenluat.com/doc/68/2026/ND-CP?dieu=11",
+          "newer_than": "Quản lý và vận hành nền tảng thương mại điện tử"
+        }
+      ]
     },
     {
       "id": "W4",
@@ -372,6 +568,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/122/2025/QH15?dieu=14",
           "excerpt": "### Điều 14. Quản lý và vận hành nền tảng thương mại điện tử 1. Chủ quản nền tảng thương mại điện tử kinh doanh trực tiếp có chức năng đặt hàng trực tuyến thực hiện thông báo với cơ quan nhà nước có thẩm quyền trước khi vận hành nền tảng, trừ trường hợp quy định tại khoản 3 Điều này. 2. Chủ quản nền tảng thương mại điện tử trung gian, mạng xã hội hoạt động thương mại điện tử, nền tảng thương mại điện tử tích hợp là pháp nhân được thành lập theo quy định của pháp luật, đáp ứng các điều kiện về quản lý và vận hành nền tảng thương mại điện tử và thực hiện đăng ký với cơ quan nhà nước có thẩm quyền trước khi vận hành nền tảng, trừ trường hợp quy định tại khoản 3 Điều này. 3. Chủ quản nền tảng th",
+          "excerpt_heading": "### Điều 14. Quản lý và vận hành nền tảng thương mại điện tử",
           "mode": "articles",
           "articles_found": [
             "14",
@@ -391,6 +588,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/248/2026/ND-CP?dieu=25",
           "excerpt": "### Điều 25. Nền tảng thương mại điện tử trung gian, mạng xã hội hoạt động thương mại điện tử, nền tảng thương mại điện tử tích hợp 1. Chủ quản nền tảng thương mại điện tử trung gian, mạng xã hội hoạt động thương mại điện tử, nền tảng thương mại điện tử tích hợp chỉ được vận hành nền tảng khi đáp ứng các điều kiện về quản lý, vận hành nền tảng thương mại điện tử và sau khi được Bộ Công Thương xác nhận đăng ký. 2. Hồ sơ thực hiện thủ tục đăng ký, sửa đổi, bổ sung đăng ký, chấm dứt đăng ký nền tảng thương mại điện tử trung gian, mạng xã hội hoạt động thương mại điện tử, nền tảng thương mại điện tử tích hợp theo quy định tại Điều 27, 28 và 29 của Nghị định này. 3. Chủ quản nền tảng thương mại đ",
+          "excerpt_heading": "### Điều 25. Nền tảng thương mại điện tử trung gian, mạng xã hội hoạt động thương mại điện tử, nền tảng thương mại điện tử tích hợp",
           "mode": "articles",
           "articles_found": [
             "25",
@@ -405,7 +603,119 @@
         "fail": "Sản phẩm đã vận hành (kể cả beta mở cho người ngoài) mà chưa có xác nhận, trong khi Điều tra được nói phải có trước khi vận hành.",
         "unknown": "Chưa rõ beta có tính là vận hành không, hoặc chưa rõ loại nền tảng."
       },
-      "procedures": []
+      "procedures": [],
+      "discover": [
+        {
+          "key": "252/2026/ND-CP",
+          "doc": "Nghị định số 252/2026/NĐ-CP Quy định chi tiết một số điều và biện pháp để tổ chức, hướng d",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "46",
+          "heading": "Điều 46. Trách nhiệm của chủ quản nền tảng thương mại điện tử thuộc đối tượng khấu trừ, nộ",
+          "url": "https://tainguyenluat.com/doc/252/2026/ND-CP?dieu=46",
+          "newer_than": "Quản lý và vận hành nền tảng thương mại điện tử"
+        },
+        {
+          "key": "89/2026/TT-BTC",
+          "doc": "Thông tư số 89/2026/TT-BTC Quy định chi tiết một số điều của Luật Quản lý thuế và Nghị địn",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "33",
+          "heading": "Điều 33. Khai thuế, nộp thay số thuế đã khấu trừ của chủ quản nền tảng thương mại điện tử,",
+          "url": "https://tainguyenluat.com/doc/89/2026/TT-BTC?dieu=33",
+          "newer_than": "Quản lý và vận hành nền tảng thương mại điện tử"
+        },
+        {
+          "key": "175/2026/ND-CP",
+          "doc": "Nghị định 175/2026/NĐ-CP Quy định về tổ chức, hoạt động của chương trình, dự án tài chính ",
+          "issued": "2026-05-15",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "4",
+          "heading": "Điều 4. Thẩm quyền sửa đổi, bổ sung, chấm dứt thực hiện và thu hồi Giấy chứng nhận đăng ký",
+          "url": "https://tainguyenluat.com/doc/175/2026/ND-CP?dieu=4",
+          "newer_than": "Hồ sơ đăng ký, sửa đổi, bổ sung đăng ký, chấm dứt "
+        },
+        {
+          "key": "17/2026/TT-BCT",
+          "doc": "Thông tư số 17/2026/TT-BCT Hướng dẫn thực hiện một số nội dung tiêu chí thuộc Bộ tiêu chí ",
+          "issued": "2026-03-31",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "10",
+          "heading": "Điều 10. Nội dung tiêu chí",
+          "url": "https://tainguyenluat.com/doc/17/2026/TT-BCT?dieu=10",
+          "newer_than": "Điều kiện về quản lý và vận hành nền tảng thương m"
+        },
+        {
+          "key": "68/2026/ND-CP",
+          "doc": "Nghị định 68/2026/NĐ-CP Quy định về chính sách thuế và quản lý thuế đối với hộ kinh doanh,",
+          "issued": "2026-03-05",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "11",
+          "heading": "Điều 11. Khai thuế, khấu trừ thuế đối với hoạt động kinh doanh trên nền tảng thương mại đi",
+          "url": "https://tainguyenluat.com/doc/68/2026/ND-CP?dieu=11",
+          "newer_than": "Quản lý và vận hành nền tảng thương mại điện tử"
+        },
+        {
+          "key": "131/2025/QH15",
+          "doc": "Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ số 131/2025/QH15",
+          "issued": "2025-12-10",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "11b",
+          "heading": "Điều 11b. Chuyển đổi số hoạt động sở hữu trí tuệ",
+          "url": "https://tainguyenluat.com/doc/131/2025/QH15?dieu=11b",
+          "newer_than": "Hồ sơ đăng ký, sửa đổi, bổ sung đăng ký, chấm dứt "
+        },
+        {
+          "key": "24/2025/ND-CP",
+          "doc": "Nghị định số 24/2025/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 98/2020/NĐ-CP ngà",
+          "issued": "2025-02-21",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "53a",
+          "heading": "Điều 53a. Hành vi vi phạm trong giao dịch trên không gian mạng",
+          "url": "https://tainguyenluat.com/doc/24/2025/ND-CP?dieu=53a",
+          "newer_than": "Điều kiện về quản lý và vận hành nền tảng thương m"
+        },
+        {
+          "key": "19/2023/QH15",
+          "doc": "Luật Bảo vệ quyền lợi người tiêu dùng số 19/2023/QH15",
+          "issued": "2023-06-20",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "39",
+          "heading": "Điều 39. Trách nhiệm của tổ chức, cá nhân kinh doanh với người tiêu dùng trong giao dịch t",
+          "url": "https://tainguyenluat.com/doc/19/2023/QH15?dieu=39",
+          "newer_than": "Điều kiện về quản lý và vận hành nền tảng thương m"
+        },
+        {
+          "key": "58/2022/ND-CP",
+          "doc": "Nghị định số 58/2022/NĐ-CP Về đăng ký và quản lý hoạt động của các tổ chức phi chính phủ n",
+          "issued": "2022-08-31",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "7",
+          "heading": "Điều 7. Thẩm quyền cấp, gia hạn, sửa đổi, bổ sung, cấp lại, đình chỉ, chấm dứt hoạt động v",
+          "url": "https://tainguyenluat.com/doc/58/2022/ND-CP?dieu=7",
+          "newer_than": "Hồ sơ đăng ký, sửa đổi, bổ sung đăng ký, chấm dứt "
+        },
+        {
+          "key": "81/2018/ND-CP",
+          "doc": "Nghị định số 81/2018/NĐ-CP Quy định chi tiết Luật Thương mại về hoạt động xúc tiến thương ",
+          "issued": "2018-05-22",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "30",
+          "heading": "Điều 30. Đăng ký sửa đổi, bổ sung nội dung tổ chức hội chợ, triển lãm thương mại",
+          "url": "https://tainguyenluat.com/doc/81/2018/ND-CP?dieu=30",
+          "newer_than": "Hồ sơ đăng ký, sửa đổi, bổ sung đăng ký, chấm dứt "
+        }
+      ]
     },
     {
       "id": "W5",
@@ -503,6 +813,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/248/2026/ND-CP?dieu=4",
           "excerpt": "### Điều 4. Thông tin về chủ quản nền tảng thương mại điện tử Thông tin về chủ quản nền tảng thương mại điện tử bao gồm ít nhất các nội dung sau đây: 1. Tên, địa chỉ trụ sở chính của tổ chức, tên người đại diện theo pháp luật hoặc tên, địa chỉ cư trú của cá nhân; 2. Số, ngày cấp và nơi cấp Giấy chứng nhận đăng ký doanh nghiệp hoặc số, ngày cấp, nơi cấp và đơn vị cấp Quyết định thành lập đối với tổ chức, mã số thuế của cá nhân hoặc mã số thuế của hộ kinh doanh. _Chương II NỘI DUNG CÔNG KHAI TRÊN NỀN TẢNG THƯƠNG MẠI ĐIỆN TỬ_ ### Điều 5. Chính sách bảo mật 1. Chính sách bảo mật bao gồm ít nhất các nội dung sau đây: a) Mục đích, phạm vi thu thập thông tin của người sử dụng; b) Phạm vi sử dụng th",
+          "excerpt_heading": "### Điều 4. Thông tin về chủ quản nền tảng thương mại điện tử",
           "mode": "articles",
           "articles_found": [
             "4",
@@ -524,6 +835,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/122/2025/QH15?dieu=15",
           "excerpt": "### Điều 15. Trách nhiệm của chủ quản nền tảng thương mại điện tử 1. Chủ quản nền tảng thương mại điện tử thực hiện các trách nhiệm sau đây: a) Công bố đầy đủ, chính xác, rõ ràng nội dung và tổ chức thực hiện theo quy định tại Điều 11 của Luật này; b) Báo cáo trực tuyến định kỳ thông qua Hệ thống quản lý hoạt động thương mại điện tử hoặc theo yêu cầu của cơ quan quản lý nhà nước có thẩm quyền; c) Có biện pháp kiểm tra, rà soát, gỡ bỏ và xử lý kịp thời khi phát hiện hoặc nhận được phản ánh về hành vi kinh doanh vi phạm pháp luật; d) Thực hiện theo yêu cầu của cơ quan nhà nước có thẩm quyền trong việc giải quyết tranh chấp, khiếu nại, điều tra, xử lý các hành vi vi phạm pháp luật; đ) Công khai",
+          "excerpt_heading": "### Điều 15. Trách nhiệm của chủ quản nền tảng thương mại điện tử",
           "mode": "articles",
           "articles_found": [
             "15"
@@ -535,7 +847,119 @@
         "fail": "Có mục công khai mà sản phẩm chưa có.",
         "unknown": "Không có quyền xem sản phẩm thật hoặc chưa quét được trang chính sách."
       },
-      "procedures": []
+      "procedures": [],
+      "discover": [
+        {
+          "key": "11/2026/QH16",
+          "doc": "Luật số 11/2026/QH16 luật Sửa đổi, bổ sung một số điều của Luật Hải quan",
+          "issued": "2026-08-23",
+          "status": "Chưa có hiệu lực",
+          "cls": "chua-co",
+          "dieu": "1",
+          "heading": "Điều 1. Sửa đổi, bổ sung một số điều của Luật Hải quan",
+          "url": "https://tainguyenluat.com/doc/11/2026/QH16?dieu=1",
+          "newer_than": "Trách nhiệm của chủ quản nền tảng thương mại điện "
+        },
+        {
+          "key": "252/2026/ND-CP",
+          "doc": "Nghị định số 252/2026/NĐ-CP Quy định chi tiết một số điều và biện pháp để tổ chức, hướng d",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "46",
+          "heading": "Điều 46. Trách nhiệm của chủ quản nền tảng thương mại điện tử thuộc đối tượng khấu trừ, nộ",
+          "url": "https://tainguyenluat.com/doc/252/2026/ND-CP?dieu=46",
+          "newer_than": "Trách nhiệm của chủ quản nền tảng thương mại điện "
+        },
+        {
+          "key": "89/2026/TT-BTC",
+          "doc": "Thông tư số 89/2026/TT-BTC Quy định chi tiết một số điều của Luật Quản lý thuế và Nghị địn",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "33",
+          "heading": "Điều 33. Khai thuế, nộp thay số thuế đã khấu trừ của chủ quản nền tảng thương mại điện tử,",
+          "url": "https://tainguyenluat.com/doc/89/2026/TT-BTC?dieu=33",
+          "newer_than": "Trách nhiệm của chủ quản nền tảng thương mại điện "
+        },
+        {
+          "key": "90/2026/TT-BTC",
+          "doc": "Thông tư số 90/2026/TT-BTC Quy định về đăng ký thuế",
+          "issued": "2026-06-30",
+          "status": "Chưa thấy văn bản làm hết hiệu lực",
+          "cls": "chua-xac-dinh",
+          "dieu": "4",
+          "heading": "Điều 4. Đối tượng đăng ký thuế",
+          "url": "https://tainguyenluat.com/doc/90/2026/TT-BTC?dieu=4",
+          "newer_than": "Trách nhiệm của chủ quản nền tảng thương mại điện "
+        },
+        {
+          "key": "73/2026/ND-CP",
+          "doc": "Nghị định 73/2026/NĐ-CP Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Ngân ",
+          "issued": "2026-03-10",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "39",
+          "heading": "Điều 39. Trách nhiệm của cơ quan nhà nước trong việc kiểm tra, giám sát thực hiện công kha",
+          "url": "https://tainguyenluat.com/doc/73/2026/ND-CP?dieu=39",
+          "newer_than": "Nhiệm vụ, trách nhiệm và quyền hạn của các cơ quan"
+        },
+        {
+          "key": "18/2026/TT-BTC",
+          "doc": "Thông tư 18/2026/TT-BTC Quy định về hồ sơ, thủ tục quản lý thuế đối với hộ kinh doanh, cá ",
+          "issued": "2026-03-05",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "9",
+          "heading": "Điều 9. Hiệu lực thi hành",
+          "url": "https://tainguyenluat.com/doc/18/2026/TT-BTC?dieu=9",
+          "newer_than": "Khai thuế, nộp thay số thuế đã khấu trừ của chủ qu"
+        },
+        {
+          "key": "48/2025/TT-BKHCN",
+          "doc": "Thông tư số 48/2025/TT-BKHCN Hướng dẫn về quản lý và sử dụng tài nguyên Internet",
+          "issued": "2025-12-25",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "19",
+          "heading": "Điều 19. Trình tự, thủ tục giải quyết khiếu nại",
+          "url": "https://tainguyenluat.com/doc/48/2025/TT-BKHCN?dieu=19",
+          "newer_than": "Trình tự, thủ tục giải quyết khiếu nại"
+        },
+        {
+          "key": "320/2025/ND-CP",
+          "doc": "Nghị định số 320/2025/NĐ-CP Quy định chi tiết một số điều và biện pháp để tổ chức, hướng d",
+          "issued": "2025-12-15",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "3",
+          "heading": "Điều 3. Thu nhập chịu thuế",
+          "url": "https://tainguyenluat.com/doc/320/2025/ND-CP?dieu=3",
+          "newer_than": "Khai thuế, nộp thay số thuế đã khấu trừ của chủ qu"
+        },
+        {
+          "key": "108/2025/QH15",
+          "doc": "Luật Quản lý thuế số 108/2025/QH15",
+          "issued": "2025-12-10",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "13",
+          "heading": "Điều 13. Khai thuế, khoản thu khác; tính thuế, khoản thu khác; khấu trừ thuế đối với hộ ki",
+          "url": "https://tainguyenluat.com/doc/108/2025/QH15?dieu=13",
+          "newer_than": "Trách nhiệm của chủ quản nền tảng thương mại điện "
+        },
+        {
+          "key": "127/2025/QH15",
+          "doc": "LUẬT THI HÀNH ÁN HÌNH SỰ SỐ 127/2025/QH15",
+          "issued": "2025-12-10",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "166",
+          "heading": "Điều 166. Trình tự, thủ tục giải quyết khiếu nại lần đầu trong thi hành án hình sự",
+          "url": "https://tainguyenluat.com/doc/127/2025/QH15?dieu=166",
+          "newer_than": "Trình tự, thủ tục giải quyết khiếu nại"
+        }
+      ]
     },
     {
       "id": "W6",
@@ -618,6 +1042,42 @@
           "replaced_by": null,
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/248/2026/ND-CP?dieu=18"
+        },
+        {
+          "query": "xác thực tài khoản người dùng dịch vụ trên không gian mạng bảo đảm an ninh thông tin mạng",
+          "key": "116/2025/QH15",
+          "dieu": "25",
+          "heading": "Điều 25. Bảo đảm an ninh thông tin mạng",
+          "doc": "LUẬT AN NINH MẠNG SỐ 116/2025/QH15",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "replaced_by": null,
+          "partial_by": null,
+          "url": "https://tainguyenluat.com/doc/116/2025/QH15?dieu=25"
+        },
+        {
+          "query": "xác thực tài khoản người dùng dịch vụ trên không gian mạng bảo đảm an ninh thông tin mạng",
+          "key": "116/2025/QH15",
+          "dieu": "41",
+          "heading": "Điều 41. Trách nhiệm của doanh nghiệp cung cấp dịch vụ trên không gian mạng",
+          "doc": "LUẬT AN NINH MẠNG SỐ 116/2025/QH15",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "replaced_by": null,
+          "partial_by": null,
+          "url": "https://tainguyenluat.com/doc/116/2025/QH15?dieu=41"
+        },
+        {
+          "query": "xác thực tài khoản người dùng dịch vụ trên không gian mạng bảo đảm an ninh thông tin mạng",
+          "key": "116/2025/QH15",
+          "dieu": "13",
+          "heading": "Điều 13. Các thông tin và hành vi sử dụng công nghệ thông tin, phương tiện điện tử xâm phạm an ninh quốc gia, ",
+          "doc": "LUẬT AN NINH MẠNG SỐ 116/2025/QH15",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "replaced_by": null,
+          "partial_by": null,
+          "url": "https://tainguyenluat.com/doc/116/2025/QH15?dieu=13"
         }
       ],
       "start": [
@@ -634,6 +1094,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/122/2025/QH15?dieu=17",
           "excerpt": "### Điều 17. Trách nhiệm của chủ quản nền tảng thương mại điện tử trung gian 1. Chủ quản nền tảng thương mại điện tử trung gian thực hiện các trách nhiệm sau đây: a) Trách nhiệm quy định tại Điều 15 của Luật này; b) Trách nhiệm của nền tảng số trung gian theo quy định của pháp luật về giao dịch điện tử và pháp luật về bảo vệ quyền lợi người tiêu dùng; c) Thực hiện việc xác thực điện tử danh tính theo quy định của Luật này và pháp luật về định danh và xác thực điện tử trước khi cho phép bán hàng. Trường hợp người bán nước ngoài thì xác thực danh tính thông qua các giấy tờ hợp pháp; d) Công khai thông tin quy định tại điểm b khoản 1 và điểm c khoản 2 Điều 21 của Luật này do người bán cung cấp;",
+          "excerpt_heading": "### Điều 17. Trách nhiệm của chủ quản nền tảng thương mại điện tử trung gian",
           "mode": "articles",
           "articles_found": [
             "17"
@@ -652,6 +1113,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/248/2026/ND-CP?dieu=18",
           "excerpt": "### Điều 18. Trách nhiệm của chủ quản nền tảng thương mại điện tử trung gian 1. Chủ quản nền tảng thương mại điện tử trung gian thực hiện các trách nhiệm quy định tại Điều 17 của Luật Thương mại điện tử, trong đó một số nội dung được thực hiện cụ thể như sau: a) Thực hiện việc xác thực điện tử danh tính người bán trong nước thông qua các thông tin sau đây: Đối với cá nhân trong nước: họ và tên; ngày, tháng, năm sinh; số định danh cá nhân; Đối với tổ chức trong nước: tên tổ chức; địa chỉ trụ sở chính; số định danh của tổ chức; họ và tên, ngày, tháng, năm sinh, số định danh cá nhân của người đại diện theo pháp luật; b) Thực hiện việc xác thực người bán nước ngoài thông qua các giấy tờ hợp pháp",
+          "excerpt_heading": "### Điều 18. Trách nhiệm của chủ quản nền tảng thương mại điện tử trung gian",
           "mode": "articles",
           "articles_found": [
             "18"
@@ -661,9 +1123,121 @@
       "criteria": {
         "pass": "Có cơ chế xác thực khớp phương thức mà Điều tra được chấp nhận, hoặc mốc áp dụng chưa tới và có kế hoạch.",
         "fail": "Mốc áp dụng đã tới mà sản phẩm cho bán không xác thực; hoặc mốc chưa tới nhưng sản phẩm chưa có kế hoạch (xếp Chưa đạt, ghi 'chưa tới hạn' kèm ngày).",
-        "unknown": "Mốc áp dụng chỉ thấy ở nguồn thứ cấp, không thấy trong văn bản kho. Ghi rõ."
+        "unknown": "Mốc áp dụng chỉ thấy ở nguồn thứ cấp, không thấy trong văn bản kho. Ghi rõ nguồn."
       },
-      "procedures": []
+      "procedures": [],
+      "discover": [
+        {
+          "key": "372/2026/ND-CP",
+          "doc": "Nghị định số 372/2026/NĐ-CP Quy định về hoạt động định danh, xác thực, truy xuất nguồn gốc",
+          "issued": "2026-09-29",
+          "status": "Chưa có hiệu lực",
+          "cls": "chua-co",
+          "dieu": "27",
+          "heading": "Điều 27. Hình thức khai thác, sử dụng và chia sẻ thông tin, dữ liệu về",
+          "url": "https://tainguyenluat.com/doc/372/2026/ND-CP?dieu=27",
+          "newer_than": "Kết nối, chia sẻ, khai thác, sử dụng thông tin tro"
+        },
+        {
+          "key": "333/2026/ND-CP",
+          "doc": "Nghị định số 333/2026/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật An ni",
+          "issued": "2026-08-19",
+          "status": "Chưa thấy văn bản làm hết hiệu lực",
+          "cls": "chua-xac-dinh",
+          "dieu": "17",
+          "heading": "Điều 17. Biện pháp bảo đảm an ninh thông tin mạng",
+          "url": "https://tainguyenluat.com/doc/333/2026/ND-CP?dieu=17",
+          "newer_than": "Bảo đảm an ninh thông tin mạng"
+        },
+        {
+          "key": "252/2026/ND-CP",
+          "doc": "Nghị định số 252/2026/NĐ-CP Quy định chi tiết một số điều và biện pháp để tổ chức, hướng d",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "46",
+          "heading": "Điều 46. Trách nhiệm của chủ quản nền tảng thương mại điện tử thuộc đối tượng khấu trừ, nộ",
+          "url": "https://tainguyenluat.com/doc/252/2026/ND-CP?dieu=46",
+          "newer_than": "Trách nhiệm của chủ quản nền tảng thương mại điện "
+        },
+        {
+          "key": "89/2026/TT-BTC",
+          "doc": "Thông tư số 89/2026/TT-BTC Quy định chi tiết một số điều của Luật Quản lý thuế và Nghị địn",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "33",
+          "heading": "Điều 33. Khai thuế, nộp thay số thuế đã khấu trừ của chủ quản nền tảng thương mại điện tử,",
+          "url": "https://tainguyenluat.com/doc/89/2026/TT-BTC?dieu=33",
+          "newer_than": "Đặt hàng trên nền tảng thương mại điện tử có chức "
+        },
+        {
+          "key": "12/2026/TTLT-BCA-BQP-TANDTC-VKSNDTC",
+          "doc": "Thông tư liên tịch số 12/2026/TTLT-BCA-BQP-TANDTC-VKSNDTC Quy định về phối hợp trong việc ",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "13",
+          "heading": "Điều 13. Bảo đảm an toàn thông tin, an ninh mạng",
+          "url": "https://tainguyenluat.com/doc/12/2026/TTLT-BCA-BQP-TANDTC-VKSNDTC?dieu=13",
+          "newer_than": "Bảo đảm an ninh thông tin mạng"
+        },
+        {
+          "key": "117/2026/TT-BCA",
+          "doc": "Thông tư số 117/2026/TT-BCA Quy định chi tiết quy trình thu thập, cập nhật, điều chỉnh, tr",
+          "issued": "2026-06-29",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "13",
+          "heading": "Điều 13. Phương thức kết nối, chia sẻ thông tin giữa Cơ sở dữ liệu căn cước với cơ sở dữ l",
+          "url": "https://tainguyenluat.com/doc/117/2026/TT-BCA?dieu=13",
+          "newer_than": "Kết nối, chia sẻ, khai thác, sử dụng thông tin tro"
+        },
+        {
+          "key": "18/2026/NQ-CP",
+          "doc": "Nghị quyết về cắt giảm, phân cấp, đơn giản hóa thủ tục hành chính, điều kiện đầu tư kinh d",
+          "issued": "2026-04-29",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "1",
+          "heading": "Điều 1. Cơ quan, tổ chức, doanh nghiệp được cung cấp dịch vụ mạng xã hội theo các quy định",
+          "url": "https://tainguyenluat.com/doc/18/2026/NQ-CP?dieu=1",
+          "newer_than": "Trách nhiệm của doanh nghiệp cung cấp dịch vụ trên"
+        },
+        {
+          "key": "342/2025/ND-CP",
+          "doc": "Nghị định số 342/2025/NĐ-CP Quy định chi tiết một số điều của Luật Quảng cáo",
+          "issued": "2025-12-26",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "19",
+          "heading": "Điều 19. Thông báo thông tin liên hệ, lưu trữ thông tin hồ sơ hoạt động quảng cáo; chế độ ",
+          "url": "https://tainguyenluat.com/doc/342/2025/ND-CP?dieu=19",
+          "newer_than": "Trách nhiệm của doanh nghiệp cung cấp dịch vụ trên"
+        },
+        {
+          "key": "116/2025/QH15",
+          "doc": "LUẬT AN NINH MẠNG SỐ 116/2025/QH15",
+          "issued": "2025-12-10",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "25",
+          "heading": "Điều 25. Bảo đảm an ninh thông tin mạng",
+          "url": "https://tainguyenluat.com/doc/116/2025/QH15?dieu=25",
+          "newer_than": "Bảo đảm an ninh thông tin mạng"
+        },
+        {
+          "key": "126/2025/QH15",
+          "doc": "Luật Báo chí số 126/2025/QH15",
+          "issued": "2025-12-10",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "30",
+          "heading": "Điều 30. Trách nhiệm của cơ quan báo chí khi mở kênh nội dung của cơ quan báo chí trên khô",
+          "url": "https://tainguyenluat.com/doc/126/2025/QH15?dieu=30",
+          "newer_than": "Trách nhiệm của doanh nghiệp cung cấp dịch vụ trên"
+        }
+      ]
     },
     {
       "id": "W7",
@@ -796,6 +1370,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/122/2025/QH15?dieu=6",
           "excerpt": "### Điều 6. Các hành vi bị cấm trong hoạt động thương mại điện tử 1. Thực hiện các hành vi lừa đảo, lừa dối trên nền tảng thương mại điện tử. 2. Kinh doanh hoặc tạo điều kiện cho người khác kinh doanh trên nền tảng thương mại điện tử các dịch vụ trái phép, hàng cấm, hàng giả, hàng xâm phạm quyền sở hữu trí tuệ, hàng hóa nhập lậu, hàng hóa không rõ nguồn gốc, xuất xứ, hàng hóa quá hạn sử dụng, hàng hóa vi phạm quy định của pháp luật về chất lượng sản phẩm, hàng hóa và quy định khác của pháp luật có liên quan. _CHƯƠNG III > Mục 2 QUẢN LÝ VÀ VẬN HÀNH NỀN TẢNG THƯƠNG MẠI ĐIỆN TỬ_ ### Điều 17. Trách nhiệm của chủ quản nền tảng thương mại điện tử trung gian 1. Chủ quản nền tảng thương mại điện tử ",
+          "excerpt_heading": "### Điều 6. Các hành vi bị cấm trong hoạt động thương mại điện tử",
           "mode": "articles",
           "articles_found": [
             "6",
@@ -815,6 +1390,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/248/2026/ND-CP?dieu=21",
           "excerpt": "### Điều 21. Trách nhiệm ngăn chặn, gỡ bỏ thông tin, tạm dừng hoặc chấm dứt cung cấp dịch vụ liên quan đến hành vi vi phạm pháp luật của các chủ thể hoạt động thương mại điện tử 1. Trường hợp phát hiện lỗi kỹ thuật liên quan đến việc phân quyền, truy cập, kiểm soát, sử dụng dữ liệu giữa các bên, chủ quản nền tảng thương mại điện tử được tích hợp phải thông báo cho nền tảng thương mại điện tử tích hợp để khắc phục trong thời hạn 24 giờ kể từ khi phát hiện. 2. Tổ chức cung cấp dịch vụ hạ tầng kỹ thuật hỗ trợ thương mại điện tử quy định tại Điều 33 của Luật Thương mại điện tử có trách nhiệm thực hiện ngăn chặn hành vi vi phạm trong thời hạn 24 giờ kể từ thời điểm nhận được yêu cầu của cơ quan n",
+          "excerpt_heading": "### Điều 21. Trách nhiệm ngăn chặn, gỡ bỏ thông tin, tạm dừng hoặc chấm dứt cung cấp dịch vụ liên quan đến hành vi vi phạm pháp luật của các chủ thể hoạt động thương mại điện tử",
           "mode": "articles",
           "articles_found": [
             "21"
@@ -824,9 +1400,121 @@
       "criteria": {
         "pass": "Có quy trình (tự động hoặc người) khớp từng nghĩa vụ tra được, có cách gỡ khi cơ quan yêu cầu.",
         "fail": "Cho đăng tự do không kiểm / không có cách gỡ, trong khi Điều tra được yêu cầu.",
-        "unknown": "Nghĩa vụ phụ thuộc loại nền tảng hoặc quy mô (ví dụ 'nền tảng số lớn') chưa xác định được."
+        "unknown": "Nghĩa vụ phụ thuộc loại nền tảng hoặc quy mô mà Điều tra được nêu, chưa xác định được sản phẩm thuộc nhóm nào."
       },
-      "procedures": []
+      "procedures": [],
+      "discover": [
+        {
+          "key": "314/2026/ND-CP",
+          "doc": "Nghị định số 314/2026/NĐ-CP quy định hoạt động của sàn dữ liệu",
+          "issued": "2026-08-08",
+          "status": "Chưa thấy văn bản làm hết hiệu lực",
+          "cls": "chua-xac-dinh",
+          "dieu": "31",
+          "heading": "Điều 31. Trách nhiệm của tổ chức kinh doanh dịch vụ sàn dữ liệu",
+          "url": "https://tainguyenluat.com/doc/314/2026/ND-CP?dieu=31",
+          "newer_than": "Trách nhiệm ngăn chặn, gỡ bỏ thông tin, tạm dừng h"
+        },
+        {
+          "key": "34/2026/TT-BCT",
+          "doc": "Thông tư số 34/2026/TT-BCT Quy định về quản lý chất lượng sản phẩm, hàng hóa thuộc trách n",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "7",
+          "heading": "Điều 7. Bảo đảm chất lượng sản phẩm, hàng hóa",
+          "url": "https://tainguyenluat.com/doc/34/2026/TT-BCT?dieu=7",
+          "newer_than": "Bảo đảm chất lượng hàng hóa kinh doanh trên nền tả"
+        },
+        {
+          "key": "252/2026/ND-CP",
+          "doc": "Nghị định số 252/2026/NĐ-CP Quy định chi tiết một số điều và biện pháp để tổ chức, hướng d",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "46",
+          "heading": "Điều 46. Trách nhiệm của chủ quản nền tảng thương mại điện tử thuộc đối tượng khấu trừ, nộ",
+          "url": "https://tainguyenluat.com/doc/252/2026/ND-CP?dieu=46",
+          "newer_than": "Trách nhiệm của chủ quản nền tảng thương mại điện "
+        },
+        {
+          "key": "109/2026/ND-CP",
+          "doc": "Nghị định 109/2026/NĐ-CP Quy định xử phạt vi phạm hành chính trong lĩnh vực bổ trợ tư pháp",
+          "issued": "2026-04-01",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "36",
+          "heading": "Điều 36. Hành vi vi phạm quy định về hoạt động của hòa giải viên thương mại",
+          "url": "https://tainguyenluat.com/doc/109/2026/ND-CP?dieu=36",
+          "newer_than": "Hành vi vi phạm về bảo vệ thông tin cá nhân trong "
+        },
+        {
+          "key": "104/2026/ND-CP",
+          "doc": "Nghị định 104/2026/NĐ-CP Quy định việc lập dự toán, quản lý, sử dụng và quyết toán chi thư",
+          "issued": "2026-03-31",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "12",
+          "heading": "Điều 12. Lập dự toán, quản lý, sử dụng và quyết toán kinh phí thực hiện chuẩn bị, phê duyệ",
+          "url": "https://tainguyenluat.com/doc/104/2026/ND-CP?dieu=12",
+          "newer_than": "Lập kế hoạch vốn đầu tư công hằng năm, quản lý, gi"
+        },
+        {
+          "key": "85/2026/ND-CP",
+          "doc": "Nghị định 85/2026/NĐ-CP Về bảo hiểm hưu trí bổ sung",
+          "issued": "2026-03-25",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "42",
+          "heading": "Điều 42. Trách nhiệm của các tổ chức cung cấp dịch vụ liên quan tới việc thiết lập, hoạt đ",
+          "url": "https://tainguyenluat.com/doc/85/2026/ND-CP?dieu=42",
+          "newer_than": "Trách nhiệm ngăn chặn, gỡ bỏ thông tin, tạm dừng h"
+        },
+        {
+          "key": "73/2026/ND-CP",
+          "doc": "Nghị định 73/2026/NĐ-CP Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Ngân ",
+          "issued": "2026-03-10",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "42",
+          "heading": "Điều 42. Lập kế hoạch đầu tư công trung hạn, lập dự toán, thanh toán, quyết toán ngân sách",
+          "url": "https://tainguyenluat.com/doc/73/2026/ND-CP?dieu=42",
+          "newer_than": "Lập kế hoạch vốn đầu tư công hằng năm, quản lý, gi"
+        },
+        {
+          "key": "37/2026/ND-CP",
+          "doc": "Nghị định số 37/2026/NĐ-CP Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫ",
+          "issued": "2026-01-23",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "70",
+          "heading": "Điều 70. Bảo đảm chất lượng hàng hóa kinh doanh trên nền tảng số phục vụ giao dịch điện tử",
+          "url": "https://tainguyenluat.com/doc/37/2026/ND-CP?dieu=70",
+          "newer_than": "Bảo đảm chất lượng hàng hóa kinh doanh trên nền tả"
+        },
+        {
+          "key": "135/2025/QH15",
+          "doc": "Luật Xây dựng số 135/2025/QH15",
+          "issued": "2025-12-10",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "79",
+          "heading": "Điều 79. Thanh toán, quyết toán vốn đầu tư dự án đầu tư xây dựng",
+          "url": "https://tainguyenluat.com/doc/135/2025/QH15?dieu=79",
+          "newer_than": "Lập kế hoạch vốn đầu tư công hằng năm, quản lý, gi"
+        },
+        {
+          "key": "126/2025/QH15",
+          "doc": "Luật Báo chí số 126/2025/QH15",
+          "issued": "2025-12-10",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "35",
+          "heading": "Điều 35. Gỡ bỏ thông tin vi phạm, thu hồi sản phẩm báo chí in",
+          "url": "https://tainguyenluat.com/doc/126/2025/QH15?dieu=35",
+          "newer_than": "Trách nhiệm ngăn chặn, gỡ bỏ thông tin, tạm dừng h"
+        }
+      ]
     },
     {
       "id": "W8",
@@ -888,6 +1576,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/122/2025/QH15?dieu=17",
           "excerpt": "### Điều 17. Trách nhiệm của chủ quản nền tảng thương mại điện tử trung gian 1. Chủ quản nền tảng thương mại điện tử trung gian thực hiện các trách nhiệm sau đây: a) Trách nhiệm quy định tại Điều 15 của Luật này; b) Trách nhiệm của nền tảng số trung gian theo quy định của pháp luật về giao dịch điện tử và pháp luật về bảo vệ quyền lợi người tiêu dùng; c) Thực hiện việc xác thực điện tử danh tính theo quy định của Luật này và pháp luật về định danh và xác thực điện tử trước khi cho phép bán hàng. Trường hợp người bán nước ngoài thì xác thực danh tính thông qua các giấy tờ hợp pháp; d) Công khai thông tin quy định tại điểm b khoản 1 và điểm c khoản 2 Điều 21 của Luật này do người bán cung cấp;",
+          "excerpt_heading": "### Điều 17. Trách nhiệm của chủ quản nền tảng thương mại điện tử trung gian",
           "mode": "articles",
           "articles_found": [
             "17"
@@ -899,7 +1588,86 @@
         "fail": "Có cơ chế tự xoá sớm hơn mức Điều tra được.",
         "unknown": "Chưa biết hệ thống lưu / xoá thế nào."
       },
-      "procedures": []
+      "procedures": [],
+      "discover": [
+        {
+          "key": "248/2026/ND-CP",
+          "doc": "Nghị định số 248/2026/NĐ-CP Quy định chi tiết một số điều của Luật Thương mại điện tử",
+          "issued": "2026-06-30",
+          "status": "Chưa thấy văn bản làm hết hiệu lực",
+          "cls": "chua-xac-dinh",
+          "dieu": "18",
+          "heading": "Điều 18. Trách nhiệm của chủ quản nền tảng thương mại điện tử trung gian",
+          "url": "https://tainguyenluat.com/doc/248/2026/ND-CP?dieu=18",
+          "newer_than": "Trách nhiệm của chủ quản nền tảng thương mại điện "
+        },
+        {
+          "key": "252/2026/ND-CP",
+          "doc": "Nghị định số 252/2026/NĐ-CP Quy định chi tiết một số điều và biện pháp để tổ chức, hướng d",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "46",
+          "heading": "Điều 46. Trách nhiệm của chủ quản nền tảng thương mại điện tử thuộc đối tượng khấu trừ, nộ",
+          "url": "https://tainguyenluat.com/doc/252/2026/ND-CP?dieu=46",
+          "newer_than": "Trách nhiệm của chủ quản nền tảng thương mại điện "
+        },
+        {
+          "key": "89/2026/TT-BTC",
+          "doc": "Thông tư số 89/2026/TT-BTC Quy định chi tiết một số điều của Luật Quản lý thuế và Nghị địn",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "33",
+          "heading": "Điều 33. Khai thuế, nộp thay số thuế đã khấu trừ của chủ quản nền tảng thương mại điện tử,",
+          "url": "https://tainguyenluat.com/doc/89/2026/TT-BTC?dieu=33",
+          "newer_than": "Trách nhiệm của chủ quản nền tảng thương mại điện "
+        },
+        {
+          "key": "56/2025/TT-BCA",
+          "doc": "Thông tư số 56/2025/TT-BCA Quy định lưu trữ số tài liệu hình thành phổ biến trong Công an ",
+          "issued": "2025-07-01",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "15",
+          "heading": "Điều 15. Kho Lưu trữ số tài liệu hình thành phổ biến trong Công an nhân dân",
+          "url": "https://tainguyenluat.com/doc/56/2025/TT-BCA?dieu=15",
+          "newer_than": "Chức năng hỗ trợ vận hành Kho lưu trữ số"
+        },
+        {
+          "key": "113/2025/ND-CP",
+          "doc": "Nghị định số 113/2025/NĐ-CP Quy định chi tiết một số điều của Luật Lưu trữ",
+          "issued": "2025-06-03",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "22",
+          "heading": "Điều 22. Chức năng hỗ trợ vận hành Kho lưu trữ số",
+          "url": "https://tainguyenluat.com/doc/113/2025/ND-CP?dieu=22",
+          "newer_than": "Chức năng hỗ trợ vận hành Kho lưu trữ số"
+        },
+        {
+          "key": "36/2024/QH15",
+          "doc": "Trật tự, an toàn giao thông đường bộ",
+          "issued": "2024-06-27",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "52",
+          "heading": "Điều 52. Bảo đảm trật tự, an toàn giao thông đường bộ đối với xe quá khổ giới hạn, xe quá ",
+          "url": "https://tainguyenluat.com/doc/36/2024/QH15?dieu=52",
+          "newer_than": "Chức năng hỗ trợ vận hành Kho lưu trữ số"
+        },
+        {
+          "key": "33/2024/QH15",
+          "doc": "Luật Lưu trữ số 33/2024/QH15",
+          "issued": "2024-06-21",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "35",
+          "heading": "Điều 35. Kho lưu trữ số",
+          "url": "https://tainguyenluat.com/doc/33/2024/QH15?dieu=35",
+          "newer_than": "Chức năng hỗ trợ vận hành Kho lưu trữ số"
+        }
+      ]
     },
     {
       "id": "W9",
@@ -998,6 +1766,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/248/2026/ND-CP?dieu=7",
           "excerpt": "### Điều 7. Phương thức tiếp nhận và giải quyết phản ánh, yêu cầu, khiếu nại Phương thức tiếp nhận và xử lý phản ánh, yêu cầu, khiếu nại bao gồm ít nhất các nội dung sau đây: 1. Các phương thức tiếp nhận phản ánh, yêu cầu, khiếu nại, bao gồm ít nhất một phương thức liên hệ trực tuyến; 2. Trình tự, thủ tục tiếp nhận và xử lý phản ánh, yêu cầu, khiếu nại, bao gồm các bước cụ thể mà các bên cần thực hiện; 3. Thời hạn cụ thể phản hồi ban đầu và thời hạn dự kiến giải quyết cho từng loại vấn đề phổ biến; 4. Các biện pháp, công cụ mà nền tảng áp dụng để hỗ trợ giải quyết phản ánh, yêu cầu, khiếu nại. _Chương III_ ### Điều 18. Trách nhiệm của chủ quản nền tảng thương mại điện tử trung gian 1. Chủ qu",
+          "excerpt_heading": "### Điều 7. Phương thức tiếp nhận và giải quyết phản ánh, yêu cầu, khiếu nại",
           "mode": "articles",
           "articles_found": [
             "7",
@@ -1017,6 +1786,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/122/2025/QH15?dieu=17",
           "excerpt": "### Điều 17. Trách nhiệm của chủ quản nền tảng thương mại điện tử trung gian 1. Chủ quản nền tảng thương mại điện tử trung gian thực hiện các trách nhiệm sau đây: a) Trách nhiệm quy định tại Điều 15 của Luật này; b) Trách nhiệm của nền tảng số trung gian theo quy định của pháp luật về giao dịch điện tử và pháp luật về bảo vệ quyền lợi người tiêu dùng; c) Thực hiện việc xác thực điện tử danh tính theo quy định của Luật này và pháp luật về định danh và xác thực điện tử trước khi cho phép bán hàng. Trường hợp người bán nước ngoài thì xác thực danh tính thông qua các giấy tờ hợp pháp; d) Công khai thông tin quy định tại điểm b khoản 1 và điểm c khoản 2 Điều 21 của Luật này do người bán cung cấp;",
+          "excerpt_heading": "### Điều 17. Trách nhiệm của chủ quản nền tảng thương mại điện tử trung gian",
           "mode": "articles",
           "articles_found": [
             "17"
@@ -1026,9 +1796,99 @@
       "criteria": {
         "pass": "Có kênh tiếp nhận công khai đúng hình thức tra được và có quy trình xử lý.",
         "fail": "Không có kênh, hoặc chỉ có kênh mà Điều tra được không chấp nhận.",
-        "unknown": "Nghĩa vụ (hệ thống trực tuyến, người giám sát) gắn với 'nền tảng số lớn' hoặc có chức năng đặt hàng: chưa xác định sản phẩm có thuộc không."
+        "unknown": "Nghĩa vụ gắn với loại nền tảng, chức năng hoặc quy mô cụ thể trong Điều tra được: chưa xác định sản phẩm có thuộc không."
       },
-      "procedures": []
+      "procedures": [],
+      "discover": [
+        {
+          "key": "252/2026/ND-CP",
+          "doc": "Nghị định số 252/2026/NĐ-CP Quy định chi tiết một số điều và biện pháp để tổ chức, hướng d",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "46",
+          "heading": "Điều 46. Trách nhiệm của chủ quản nền tảng thương mại điện tử thuộc đối tượng khấu trừ, nộ",
+          "url": "https://tainguyenluat.com/doc/252/2026/ND-CP?dieu=46",
+          "newer_than": "Trách nhiệm của chủ quản nền tảng thương mại điện "
+        },
+        {
+          "key": "89/2026/TT-BTC",
+          "doc": "Thông tư số 89/2026/TT-BTC Quy định chi tiết một số điều của Luật Quản lý thuế và Nghị địn",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "32",
+          "heading": "Điều 32. Hồ sơ kê khai và nộp thay số thuế đã khấu trừ của tổ chức kinh doanh tại Việt Nam",
+          "url": "https://tainguyenluat.com/doc/89/2026/TT-BTC?dieu=32",
+          "newer_than": "Trách nhiệm của pháp nhân theo ủy quyền tại Việt N"
+        },
+        {
+          "key": "116/2025/UBTVQH15",
+          "doc": "Nghị quyết số 116/2025/UBTVQH15 Quy định về việc tiếp công dân, tiếp nhận, phân loại, xử l",
+          "issued": "2025-12-24",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "26",
+          "heading": "Điều 26. Đoàn đại biểu Quốc hội giám sát việc giải quyết khiếu nại, tố cáo, kiến nghị, phả",
+          "url": "https://tainguyenluat.com/doc/116/2025/UBTVQH15?dieu=26",
+          "newer_than": "Đoàn đại biểu Quốc hội giám sát việc giải quyết kh"
+        },
+        {
+          "key": "273/2025/ND-CP",
+          "doc": "Nghị định số Số: 273/2025/NĐ-CP Quy định về tổ chức và hoạt động thanh tra Công an nhân dâ",
+          "issued": "2025-08-16",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "42",
+          "heading": "Điều 42. Giải quyết kiến nghị, phản ánh, khiếu nại, tố cáo",
+          "url": "https://tainguyenluat.com/doc/273/2025/ND-CP?dieu=42",
+          "newer_than": "Đoàn đại biểu Quốc hội giám sát việc giải quyết kh"
+        },
+        {
+          "key": "24/2025/ND-CP",
+          "doc": "Nghị định số 24/2025/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 98/2020/NĐ-CP ngà",
+          "issued": "2025-02-21",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "53a",
+          "heading": "Điều 53a. Hành vi vi phạm trong giao dịch trên không gian mạng",
+          "url": "https://tainguyenluat.com/doc/24/2025/ND-CP?dieu=53a",
+          "newer_than": "Trách nhiệm của pháp nhân theo ủy quyền tại Việt N"
+        },
+        {
+          "key": "334/2017/UBTVQH14",
+          "doc": "Nghị quyết số 334/2017/UBTVQH14 Ban hành Quy chế tổ chức thực hiện một số hoạt động giám s",
+          "issued": "2017-01-11",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "8",
+          "heading": "Điều 8. Tổ chức thực hiện giám sát của Ủy ban thường vụ Quốc hội đối với việc giải quyết k",
+          "url": "https://tainguyenluat.com/doc/334/2017/UBTVQH14?dieu=8",
+          "newer_than": "Đoàn đại biểu Quốc hội giám sát việc giải quyết kh"
+        },
+        {
+          "key": "49/2014/ND-CP",
+          "doc": "Nghị định số 49/2014/NĐ-CP Về giám sát, kiểm tra, thanh tra đối với doanh nghiệp nhà nước ",
+          "issued": "2014-05-20",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "18",
+          "heading": "Điều 18. Giám sát thông qua việc tiếp nhận, xem xét, giải quyết các kiến nghị, phản ánh, k",
+          "url": "https://tainguyenluat.com/doc/49/2014/ND-CP?dieu=18",
+          "newer_than": "Đoàn đại biểu Quốc hội giám sát việc giải quyết kh"
+        },
+        {
+          "key": "42/2013/QH13",
+          "doc": "Luật Tiếp công dân số 42/2013/QH13",
+          "issued": "2013-11-25",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "27",
+          "heading": "Điều 27. Trách nhiệm thông báo cho Ban tiếp công dân, người tiếp công dân về việc giải quy",
+          "url": "https://tainguyenluat.com/doc/42/2013/QH13?dieu=27",
+          "newer_than": "Đoàn đại biểu Quốc hội giám sát việc giải quyết kh"
+        }
+      ]
     },
     {
       "id": "W10",
@@ -1125,6 +1985,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/122/2025/QH15?dieu=21",
           "excerpt": "### Điều 21. Trách nhiệm của người bán trên nền tảng thương mại điện tử trung gian, mạng xã hội hoạt động thương mại điện tử 1. Người bán trên nền tảng thương mại điện tử trung gian không có chức năng đặt hàng trực tuyến, mạng xã hội hoạt động thương mại điện tử không có chức năng đặt hàng trực tuyến thực hiện các trách nhiệm sau đây: a) Cung cấp thông tin cho chủ quản nền tảng thương mại điện tử để phục vụ xác thực danh tính người bán; b) Cung cấp cho chủ quản nền tảng thương mại điện tử thông tin về tên, địa điểm kinh doanh của doanh nghiệp, hộ kinh doanh theo nội dung đăng ký đã thực hiện với cơ quan đăng ký kinh doanh; tên, địa chỉ nơi đặt trụ sở của tổ chức; tên, địa chỉ cư trú của cá n",
+          "excerpt_heading": "### Điều 21. Trách nhiệm của người bán trên nền tảng thương mại điện tử trung gian, mạng xã hội hoạt động thương mại điện tử",
           "mode": "articles",
           "articles_found": [
             "21"
@@ -1143,6 +2004,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/37/2026/ND-CP?dieu=41",
           "excerpt": "### Điều 41. Trách nhiệm ghi nhãn hàng hóa 1. Tổ chức, cá nhân chịu trách nhiệm ghi nhãn hàng hóa kể cả nhãn phụ phải bảo đảm ghi nhãn trung thực, rõ ràng, chính xác, phản ánh đúng bản chất của hàng hóa. 2. Hàng hóa sản xuất để lưu thông trong nước thì tổ chức, cá nhân sản xuất phải chịu trách nhiệm thực hiện ghi nhãn hàng hóa. Trong trường hợp tổ chức, cá nhân chịu trách nhiệm ghi nhãn hàng hóa yêu cầu tổ chức, cá nhân khác thực hiện việc ghi nhãn thì tổ chức, cá nhân đó vẫn phải chịu trách nhiệm về nhãn hàng hóa của mình. Trường hợp tổ chức, cá nhân đặt gia công sản xuất sản phẩm, hàng hóa theo yêu cầu và tiêu chuẩn chất lượng của mình thì tổ chức, cá nhân đặt hàng có trách nhiệm ghi nhãn ",
+          "excerpt_heading": "### Điều 41. Trách nhiệm ghi nhãn hàng hóa",
           "mode": "articles",
           "articles_found": [
             "41"
@@ -1154,7 +2016,119 @@
         "fail": "Cho đăng nhóm hàng mà Điều tra được yêu cầu giấy tờ / thông tin riêng nhưng biểu mẫu không hỏi.",
         "unknown": "Kho không có quy định riêng về hàng đã qua sử dụng. Đừng bịa; ghi 'kho chưa có'."
       },
-      "procedures": []
+      "procedures": [],
+      "discover": [
+        {
+          "key": "248/2026/ND-CP",
+          "doc": "Nghị định số 248/2026/NĐ-CP Quy định chi tiết một số điều của Luật Thương mại điện tử",
+          "issued": "2026-06-30",
+          "status": "Chưa thấy văn bản làm hết hiệu lực",
+          "cls": "chua-xac-dinh",
+          "dieu": "26",
+          "heading": "Điều 26. Điều kiện về quản lý và vận hành nền tảng thương mại điện tử trung gian, mạng xã ",
+          "url": "https://tainguyenluat.com/doc/248/2026/ND-CP?dieu=26",
+          "newer_than": "Trách nhiệm của người bán trên nền tảng thương mại"
+        },
+        {
+          "key": "34/2026/TT-BCT",
+          "doc": "Thông tư số 34/2026/TT-BCT Quy định về quản lý chất lượng sản phẩm, hàng hóa thuộc trách n",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "6",
+          "heading": "Điều 6. Ghi nhãn hàng hóa",
+          "url": "https://tainguyenluat.com/doc/34/2026/TT-BCT?dieu=6",
+          "newer_than": "Trách nhiệm ghi nhãn hàng hóa"
+        },
+        {
+          "key": "252/2026/ND-CP",
+          "doc": "Nghị định số 252/2026/NĐ-CP Quy định chi tiết một số điều và biện pháp để tổ chức, hướng d",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "42",
+          "heading": "Điều 42. Trực tiếp khai thuế, tính thuế, nộp thuế của cá nhân không cư trú có hoạt động ki",
+          "url": "https://tainguyenluat.com/doc/252/2026/ND-CP?dieu=42",
+          "newer_than": "Trực tiếp khai thuế, tính thuế, nộp thuế của cá nh"
+        },
+        {
+          "key": "89/2026/TT-BTC",
+          "doc": "Thông tư số 89/2026/TT-BTC Quy định chi tiết một số điều của Luật Quản lý thuế và Nghị địn",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "31",
+          "heading": "Điều 31. Khai, nộp thuế của nhà cung cấp nước ngoài; hồ sơ khai thuế của cá nhân không cư ",
+          "url": "https://tainguyenluat.com/doc/89/2026/TT-BTC?dieu=31",
+          "newer_than": "Trực tiếp khai thuế, tính thuế, nộp thuế của cá nh"
+        },
+        {
+          "key": "91/2026/TT-BTC",
+          "doc": "Thông tư số 91/2026/TT-BTC Quy định một số điều của Luật Quản lý thuế và Nghị định số 254/",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "25",
+          "heading": "Điều 25. Hiệu lực thi hành",
+          "url": "https://tainguyenluat.com/doc/91/2026/TT-BTC?dieu=25",
+          "newer_than": "Trực tiếp khai thuế, tính thuế, nộp thuế của cá nh"
+        },
+        {
+          "key": "169/2026/ND-CP",
+          "doc": "Nghị định số 169/2026/NĐ-CP Quy định xử phạt vi phạm hành chính trong lĩnh vực hải quan",
+          "issued": "2026-05-15",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "23",
+          "heading": "Điều 23. Vi phạm quy định về ghi nhãn hàng hóa nhập khẩu",
+          "url": "https://tainguyenluat.com/doc/169/2026/ND-CP?dieu=23",
+          "newer_than": "Trách nhiệm ghi nhãn hàng hóa"
+        },
+        {
+          "key": "17/2026/TT-BCT",
+          "doc": "Thông tư số 17/2026/TT-BCT Hướng dẫn thực hiện một số nội dung tiêu chí thuộc Bộ tiêu chí ",
+          "issued": "2026-03-31",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "10",
+          "heading": "Điều 10. Nội dung tiêu chí",
+          "url": "https://tainguyenluat.com/doc/17/2026/TT-BCT?dieu=10",
+          "newer_than": "Trách nhiệm của người bán trên nền tảng thương mại"
+        },
+        {
+          "key": "68/2026/ND-CP",
+          "doc": "Nghị định 68/2026/NĐ-CP Quy định về chính sách thuế và quản lý thuế đối với hộ kinh doanh,",
+          "issued": "2026-03-05",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "11",
+          "heading": "Điều 11. Khai thuế, khấu trừ thuế đối với hoạt động kinh doanh trên nền tảng thương mại đi",
+          "url": "https://tainguyenluat.com/doc/68/2026/ND-CP?dieu=11",
+          "newer_than": "Trực tiếp khai thuế, tính thuế, nộp thuế của cá nh"
+        },
+        {
+          "key": "78/2025/QH15",
+          "doc": "Luật sửa đổi, bổ sung một số điều của Luật Chất lượng sản phẩm, hàng hóa số 78/2025/QH15",
+          "issued": "2025-06-18",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "34b",
+          "heading": "Điều 34b. Bảo đảm chất lượng hàng hóa kinh doanh trên nền tảng số phục vụ giao dịch điện t",
+          "url": "https://tainguyenluat.com/doc/78/2025/QH15?dieu=34b",
+          "newer_than": "Trực tiếp khai thuế, tính thuế, nộp thuế của cá nh"
+        },
+        {
+          "key": "24/2025/ND-CP",
+          "doc": "Nghị định số 24/2025/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 98/2020/NĐ-CP ngà",
+          "issued": "2025-02-21",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "53a",
+          "heading": "Điều 53a. Hành vi vi phạm trong giao dịch trên không gian mạng",
+          "url": "https://tainguyenluat.com/doc/24/2025/ND-CP?dieu=53a",
+          "newer_than": "Trách nhiệm của người bán trên nền tảng thương mại"
+        }
+      ]
     },
     {
       "id": "W11",
@@ -1251,6 +2225,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/91/2025/QH15?dieu=9",
           "excerpt": "### Điều 9. Sự đồng ý của chủ thể dữ liệu cá nhân 1. Sự đồng ý của chủ thể dữ liệu cá nhân là việc chủ thể dữ liệu cá nhân cho phép xử lý dữ liệu cá nhân của mình, trừ trường hợp pháp luật có quy định khác. 2. Sự đồng ý của chủ thể dữ liệu cá nhân chỉ có hiệu lực khi dựa trên sự tự nguyện và biết rõ các thông tin sau đây: a) Loại dữ liệu cá nhân được xử lý, mục đích xử lý dữ liệu cá nhân; b) Bên kiểm soát dữ liệu cá nhân hoặc bên kiểm soát và xử lý dữ liệu cá nhân; c) Các quyền, nghĩa vụ của chủ thể dữ liệu cá nhân. 3. Sự đồng ý của chủ thể dữ liệu cá nhân được thể hiện bằng phương thức rõ ràng, cụ thể, có thể in, sao chép bằng văn bản, bao gồm cả dưới dạng điện tử hoặc định dạng kiểm chứng ",
+          "excerpt_heading": "### Điều 9. Sự đồng ý của chủ thể dữ liệu cá nhân",
           "mode": "articles",
           "articles_found": [
             "9",
@@ -1263,7 +2238,64 @@
         "fail": "Có loại dữ liệu thu mà không có cơ sở nào, hoặc đồng ý kiểu mà Điều tra được nói không được coi là đồng ý.",
         "unknown": "Chưa biết luồng thu dữ liệu thật (cần quét code hoặc hỏi sản phẩm)."
       },
-      "procedures": []
+      "procedures": [],
+      "discover": [
+        {
+          "key": "330/2026/ND-CP",
+          "doc": "Nghị định số 330/2026/NĐ-CP quy định xử phạt vi phạm hành chính trong lĩnh vực an ninh mạn",
+          "issued": "2026-08-19",
+          "status": "Chưa thấy văn bản làm hết hiệu lực",
+          "cls": "chua-xac-dinh",
+          "dieu": "43",
+          "heading": "Điều 43. Vi phạm quy định về sự đồng ý của chủ thể dữ liệu cá nhân",
+          "url": "https://tainguyenluat.com/doc/330/2026/ND-CP?dieu=43",
+          "newer_than": "Sự đồng ý của chủ thể dữ liệu cá nhân"
+        },
+        {
+          "key": "356/2025/ND-CP",
+          "doc": "Nghị định số 356/2025/NĐ-CP Quy định chi tiết một số điều và biện pháp thi hành Luật Bảo v",
+          "issued": "2025-12-31",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "6",
+          "heading": "Điều 6. Phương thức thể hiện sự đồng ý của chủ thể dữ liệu cá nhân",
+          "url": "https://tainguyenluat.com/doc/356/2025/ND-CP?dieu=6",
+          "newer_than": "Sự đồng ý của chủ thể dữ liệu cá nhân"
+        },
+        {
+          "key": "165/2025/ND-CP",
+          "doc": "Nghị định số 165/2025/NĐ-CP Quy định chi tiết một số điều và biện pháp thi hành Luật Dữ li",
+          "issued": "2025-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "8",
+          "heading": "Điều 8. Cung cấp dữ liệu cho cơ quan nhà nước",
+          "url": "https://tainguyenluat.com/doc/165/2025/ND-CP?dieu=8",
+          "newer_than": "Yêu cầu rút lại sự đồng ý, yêu cầu hạn chế xử lý d"
+        },
+        {
+          "key": "102/2025/ND-CP",
+          "doc": "Nghị định số 102/2025/NĐ-CP Quy định quản lý dữ liệu y tế",
+          "issued": "2025-05-13",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "9",
+          "heading": "Điều 9. Xử lý dữ liệu y tế",
+          "url": "https://tainguyenluat.com/doc/102/2025/ND-CP?dieu=9",
+          "newer_than": "Xử lý dữ liệu cá nhân trong trường hợp không cần s"
+        },
+        {
+          "key": "26/2023/QH15",
+          "doc": "Căn cước",
+          "issued": "2023-11-27",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "16",
+          "heading": "Điều 16. Thu thập, cập nhật, điều chỉnh, quản lý, kết nối, chia sẻ, khai thác thông tin tr",
+          "url": "https://tainguyenluat.com/doc/26/2023/QH15?dieu=16",
+          "newer_than": "Xử lý dữ liệu cá nhân trong trường hợp không cần s"
+        }
+      ]
     },
     {
       "id": "W12",
@@ -1361,6 +2393,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/91/2025/QH15?dieu=4",
           "excerpt": "### Điều 4. Quyền và nghĩa vụ của chủ thể dữ liệu cá nhân 1. Quyền của chủ thể dữ liệu cá nhân bao gồm: a) Được biết về hoạt động xử lý dữ liệu cá nhân; b) Đồng ý hoặc không đồng ý, yêu cầu rút lại sự đồng ý cho phép xử lý dữ liệu cá nhân; c) Xem, chỉnh sửa hoặc yêu cầu chỉnh sửa dữ liệu cá nhân; d) Yêu cầu cung cấp, xóa, hạn chế xử lý dữ liệu cá nhân; gửi yêu cầu phản đối xử lý dữ liệu cá nhân; đ) Khiếu nại, tố cáo, khởi kiện, yêu cầu bồi thường thiệt hại theo quy định của pháp luật; e) Yêu cầu cơ quan có thẩm quyền hoặc cơ quan, tổ chức, cá nhân liên quan đến xử lý dữ liệu cá nhân thực hiện các biện pháp, giải pháp bảo vệ dữ liệu cá nhân của mình theo quy định của pháp luật. 2. Nghĩa vụ củ",
+          "excerpt_heading": "### Điều 4. Quyền và nghĩa vụ của chủ thể dữ liệu cá nhân",
           "mode": "articles",
           "articles_found": [
             "4",
@@ -1380,6 +2413,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/248/2026/ND-CP?dieu=5",
           "excerpt": "### Điều 5. Chính sách bảo mật 1. Chính sách bảo mật bao gồm ít nhất các nội dung sau đây: a) Mục đích, phạm vi thu thập thông tin của người sử dụng; b) Phạm vi sử dụng thông tin; c) Thời gian lưu trữ thông tin hoặc phương pháp xác định thời gian lưu trữ thông tin; d) Tổ chức, cá nhân có thể được tiếp cận thông tin cá nhân; đ) Biện pháp bảo mật thông tin, dữ liệu của người sử dụng; e) Phương thức, quy trình để chủ thể dữ liệu xem, chỉnh sửa hoặc yêu cầu chỉnh sửa dữ liệu của mình trên nền tảng; g) Phương thức, quy trình tiếp nhận yêu cầu của chủ thể dữ liệu trong việc xóa, hủy hoặc hạn chế xử lý dữ liệu của mình đã cung cấp; h) Phương thức, quy trình tiếp nhận và giải quyết các khiếu nại, yê",
+          "excerpt_heading": "### Điều 5. Chính sách bảo mật",
           "mode": "articles",
           "articles_found": [
             "5"
@@ -1391,7 +2425,119 @@
         "fail": "Thiếu chính sách hoặc thiếu kênh thực hiện quyền.",
         "unknown": "Chưa có bản chính sách để đối chiếu."
       },
-      "procedures": []
+      "procedures": [],
+      "discover": [
+        {
+          "key": "330/2026/ND-CP",
+          "doc": "Nghị định số 330/2026/NĐ-CP quy định xử phạt vi phạm hành chính trong lĩnh vực an ninh mạn",
+          "issued": "2026-08-19",
+          "status": "Chưa thấy văn bản làm hết hiệu lực",
+          "cls": "chua-xac-dinh",
+          "dieu": "45",
+          "heading": "Điều 45. Vi phạm quy định về quyền rút lại sự đồng ý và quyền hạn",
+          "url": "https://tainguyenluat.com/doc/330/2026/ND-CP?dieu=45",
+          "newer_than": "Vi phạm quy định về quyền rút lại sự đồng ý và quy"
+        },
+        {
+          "key": "277/2026/ND-CP",
+          "doc": "Nghị định số 277/2026/NĐ-CP về Hạ tầng văn hóa số",
+          "issued": "2026-07-09",
+          "status": "Chưa thấy văn bản làm hết hiệu lực",
+          "cls": "chua-xac-dinh",
+          "dieu": "13",
+          "heading": "Điều 13. Công nghệ số ưu tiên phát triển trong lĩnh vực văn hóa",
+          "url": "https://tainguyenluat.com/doc/277/2026/ND-CP?dieu=13",
+          "newer_than": "Bảo vệ dữ liệu cá nhân trong xử lý dữ liệu lớn, tr"
+        },
+        {
+          "key": "356/2025/ND-CP",
+          "doc": "Nghị định số 356/2025/NĐ-CP Quy định chi tiết một số điều và biện pháp thi hành Luật Bảo v",
+          "issued": "2025-12-31",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "9",
+          "heading": "Điều 9. Bảo vệ dữ liệu cá nhân trong xử lý dữ liệu lớn",
+          "url": "https://tainguyenluat.com/doc/356/2025/ND-CP?dieu=9",
+          "newer_than": "Bảo vệ dữ liệu cá nhân trong xử lý dữ liệu lớn"
+        },
+        {
+          "key": "142/2025/QH15",
+          "doc": "Luật Phục hồi, phá sản số 142/2025/QH15",
+          "issued": "2025-12-11",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "15",
+          "heading": "Điều 15. Trách nhiệm, nghĩa vụ của cơ quan, tổ chức, cá nhân có liên quan đến vụ việc phục",
+          "url": "https://tainguyenluat.com/doc/142/2025/QH15?dieu=15",
+          "newer_than": "Quyền và nghĩa vụ của chủ thể dữ liệu cá nhân"
+        },
+        {
+          "key": "132/2025/QH15",
+          "doc": "Luật sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, tiêu cực số 132/2025/Q",
+          "issued": "2025-12-10",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "2",
+          "heading": "Điều 2. Sửa đổi, bổ sung một số điều của Luật Khiếu nại",
+          "url": "https://tainguyenluat.com/doc/132/2025/QH15?dieu=2",
+          "newer_than": "Vi phạm quy định về quyền rút lại sự đồng ý và quy"
+        },
+        {
+          "key": "136/2025/QH15",
+          "doc": "Luật sửa đổi, bổ sung một số điều của Luật Tiếp công dân, Luật Khiếu nại, Luật Tố cáo số 1",
+          "issued": "2025-12-10",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "2",
+          "heading": "Điều 2. Sửa đổi, bổ sung một số điều của Luật Khiếu nại",
+          "url": "https://tainguyenluat.com/doc/136/2025/QH15?dieu=2",
+          "newer_than": "Vi phạm quy định về quyền rút lại sự đồng ý và quy"
+        },
+        {
+          "key": "269/2025/ND-CP",
+          "doc": "Nghị định số 269/2025/NĐ-CP Về phát triển đô thị thông minh",
+          "issued": "2025-10-14",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "16",
+          "heading": "Điều 16. Phân loại và bảo vệ dữ liệu, hệ thống thông tin",
+          "url": "https://tainguyenluat.com/doc/269/2025/ND-CP?dieu=16",
+          "newer_than": "Bảo vệ dữ liệu cá nhân trong xử lý dữ liệu lớn"
+        },
+        {
+          "key": "262/2025/ND-CP",
+          "doc": "Nghị định số 262/2025/NĐ-CP quy định chi tiết và hướng dẫn thi hành một số điều của Luật K",
+          "issued": "2025-10-14",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "56",
+          "heading": "Điều 56. Ứng dụng trí tuệ nhân tạo và dữ liệu lớn trong hoạt động khoa học, công nghệ và đ",
+          "url": "https://tainguyenluat.com/doc/262/2025/ND-CP?dieu=56",
+          "newer_than": "Bảo vệ dữ liệu cá nhân trong xử lý dữ liệu lớn, tr"
+        },
+        {
+          "key": "187/2025/ND-CP",
+          "doc": "Nghị định số 187/2025/NĐ-CP Sửa đổi, bổ sung một số điều của Nghị định số 78/2025/NĐ-CP ng",
+          "issued": "2025-07-01",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "59a",
+          "heading": "Điều 59a. Trình tự, thủ tục rút gọn trong xây dựng, ban hành nghị quyết của Hội đồng nhân ",
+          "url": "https://tainguyenluat.com/doc/187/2025/ND-CP?dieu=59a",
+          "newer_than": "Vi phạm quy định về quyền rút lại sự đồng ý và quy"
+        },
+        {
+          "key": "64/2025/QH15",
+          "doc": "Ban hành văn bản quy phạm pháp luật",
+          "issued": "2025-02-19",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "51",
+          "heading": "Điều 51. Trình tự, thủ tục rút gọn trong xây dựng văn bản quy phạm pháp luật",
+          "url": "https://tainguyenluat.com/doc/64/2025/QH15?dieu=51",
+          "newer_than": "Vi phạm quy định về quyền rút lại sự đồng ý và quy"
+        }
+      ]
     },
     {
       "id": "W13",
@@ -1490,6 +2636,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/91/2025/QH15?dieu=21",
           "excerpt": "### Điều 21. Đánh giá tác động xử lý dữ liệu cá nhân 1. Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân lập, lưu trữ hồ sơ đánh giá tác động xử lý dữ liệu cá nhân và gửi 01 bản chính cho cơ quan chuyên trách bảo vệ dữ liệu cá nhân trong thời gian 60 ngày kể từ ngày đầu tiên xử lý dữ liệu cá nhân, trừ trường hợp quy định tại khoản 6 Điều này. 2. Đánh giá tác động xử lý dữ liệu cá nhân được thực hiện 01 lần cho suốt thời gian hoạt động của bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân và được cập nhật theo quy định tại Điều 22 của Luật này. 3. Bên xử lý dữ liệu cá nhân lập và lưu trữ hồ sơ đánh giá tác động xử lý dữ liệu cá nhân theo thỏa thuận với",
+          "excerpt_heading": "### Điều 21. Đánh giá tác động xử lý dữ liệu cá nhân",
           "mode": "articles",
           "articles_found": [
             "21",
@@ -1510,6 +2657,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/356/2025/ND-CP?dieu=19",
           "excerpt": "### Điều 19. Điều kiện, trình tự, thủ tục, thành phần hồ sơ đánh giá tác động xử lý dữ liệu cá nhân 1. Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân, bên xử lý dữ liệu cá nhân lập và lưu giữ hồ sơ đánh giá tác động xử lý dữ liệu cá nhân của mình kể từ thời điểm bắt đầu xử lý dữ liệu cá nhân. 2. Hồ sơ đánh giá tác động xử lý dữ liệu cá nhân của bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân, bên xử lý dữ liệu cá nhân bao gồm: a) Báo cáo đánh giá tác động xử lý dữ liệu cá nhân theo Mẫu số 10 tại Phụ lục của Nghị định này; b) Bản sao hợp đồng hoặc thỏa thuận về việc xử lý dữ liệu cá nhân, thể hiện sự ràng buộc, trách nhiệm giữa các tổ chức, cá nhân",
+          "excerpt_heading": "### Điều 19. Điều kiện, trình tự, thủ tục, thành phần hồ sơ đánh giá tác động xử lý dữ liệu cá nhân",
           "mode": "articles",
           "articles_found": [
             "19"
@@ -1521,7 +2669,75 @@
         "fail": "Không thoả điều kiện miễn mà chưa có hồ sơ / nhân sự.",
         "unknown": "Điều kiện miễn cần dữ kiện (doanh thu, số lao động, loại dữ liệu) mà sản phẩm chưa cung cấp."
       },
-      "procedures": []
+      "procedures": [],
+      "discover": [
+        {
+          "key": "330/2026/ND-CP",
+          "doc": "Nghị định số 330/2026/NĐ-CP quy định xử phạt vi phạm hành chính trong lĩnh vực an ninh mạn",
+          "issued": "2026-08-19",
+          "status": "Chưa thấy văn bản làm hết hiệu lực",
+          "cls": "chua-xac-dinh",
+          "dieu": "55",
+          "heading": "Điều 55. Vi phạm quy định về đánh giá tác động xử lý dữ liệu cá nhân",
+          "url": "https://tainguyenluat.com/doc/330/2026/ND-CP?dieu=55",
+          "newer_than": "Đánh giá tác động xử lý dữ liệu cá nhân"
+        },
+        {
+          "key": "57/2026/ND-CP",
+          "doc": "Cơ cấu lại vốn nhà nước tại doanh nghiệp",
+          "issued": "2026-02-12",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "94",
+          "heading": "Điều 94. Trình tự, thủ tục chuyển giao",
+          "url": "https://tainguyenluat.com/doc/57/2026/ND-CP?dieu=94",
+          "newer_than": "Điều kiện, trình tự, thủ tục, thành phần hồ sơ đán"
+        },
+        {
+          "key": "130/2025/QH15",
+          "doc": "Luật Hàng không dân dụng Việt Nam số 130/2025/QH15",
+          "issued": "2025-12-10",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "82",
+          "heading": "Điều 82. Hệ thống thu thập, đánh giá và xử lý dữ liệu an toàn hàng không",
+          "url": "https://tainguyenluat.com/doc/130/2025/QH15?dieu=82",
+          "newer_than": "Đánh giá tác động xử lý dữ liệu cá nhân"
+        },
+        {
+          "key": "116/2025/QH15",
+          "doc": "LUẬT AN NINH MẠNG SỐ 116/2025/QH15",
+          "issued": "2025-12-10",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "30",
+          "heading": "Điều 30. Lực lượng bảo vệ an ninh mạng",
+          "url": "https://tainguyenluat.com/doc/116/2025/QH15?dieu=30",
+          "newer_than": "Lực lượng bảo vệ dữ liệu cá nhân"
+        },
+        {
+          "key": "39/2019/ND-CP",
+          "doc": "Nghị định số 39/2019/NĐ-CP Về tổ chức và hoạt động của Quỹ Phát triển doanh nghiệp nhỏ và ",
+          "issued": "2019-05-10",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "",
+          "heading": "Nghị định số 39/2019/NĐ-CP Về tổ chức và hoạt động của Quỹ Phát triển doanh nghiệp nhỏ và ",
+          "url": "https://tainguyenluat.com/doc/39/2019/ND-CP",
+          "newer_than": "Sửa đổi, bổ sung một số điều của Nghị định số 39/2"
+        },
+        {
+          "key": "23/2018/QH14",
+          "doc": "Cạnh tranh",
+          "issued": "2018-06-12",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "31",
+          "heading": "Điều 31. Đánh giá tác động hoặc khả năng gây tác động hạn chế cạnh tranh một cách đáng kể ",
+          "url": "https://tainguyenluat.com/doc/23/2018/QH14?dieu=31",
+          "newer_than": "Cập nhật hồ sơ đánh giá tác động xử lý dữ liệu cá "
+        }
+      ]
     },
     {
       "id": "W14",
@@ -1619,6 +2835,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/91/2025/QH15?dieu=2",
           "excerpt": "### Điều 2. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau: 1. Dữ liệu cá nhân là dữ liệu số hoặc thông tin dưới dạng khác xác định hoặc giúp xác định một con người cụ thể, bao gồm: dữ liệu cá nhân cơ bản và dữ liệu cá nhân nhạy cảm. Dữ liệu cá nhân sau khi khử nhận dạng không còn là dữ liệu cá nhân. 2. Dữ liệu cá nhân cơ bản là dữ liệu cá nhân phản ánh các yếu tố nhân thân, lai lịch phổ biến, thường xuyên sử dụng trong các giao dịch, quan hệ xã hội, thuộc danh mục do Chính phủ ban hành. 3. Dữ liệu cá nhân nhạy cảm là dữ liệu cá nhân gắn liền với quyền riêng tư của cá nhân, khi bị xâm phạm sẽ gây ảnh hưởng trực tiếp đến quyền, lợi ích hợp pháp của cơ quan, tổ chức, c",
+          "excerpt_heading": "### Điều 2. Giải thích từ ngữ",
           "mode": "articles",
           "articles_found": [
             "2",
@@ -1638,6 +2855,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/356/2025/ND-CP?dieu=4",
           "excerpt": "### Điều 4. Danh mục dữ liệu cá nhân nhạy cảm 1. Dữ liệu cá nhân nhạy cảm bao gồm: a) Dữ liệu tiết lộ nguồn gốc chủng tộc, nguồn gốc dân tộc; b) Quan điểm về chính trị, tôn giáo, tín ngưỡng; c) Thông tin về đời sống riêng tư, bí mật cá nhân, bí mật gia đình; d) Tình trạng sức khỏe; đ) Dữ liệu sinh trắc học, đặc điểm di truyền; e) Dữ liệu tiết lộ đời sống tình dục, xu hướng tình dục của cá nhân; g) Dữ liệu về tội phạm, vi phạm pháp luật được thu thập, lưu trữ bởi các cơ quan thực thi pháp luật; h) Vị trí của cá nhân được xác định qua dịch vụ định vị; i) Thông tin tên đăng nhập và mật khẩu truy cập tài khoản định danh điện tử của cá nhân; hình ảnh thẻ căn cước, thẻ căn cước công dân, chứng min",
+          "excerpt_heading": "### Điều 4. Danh mục dữ liệu cá nhân nhạy cảm",
           "mode": "articles",
           "articles_found": [
             "4"
@@ -1656,6 +2874,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/330/2026/ND-CP?dieu=60",
           "excerpt": "### Điều 60. Vi phạm quy định về bảo vệ dữ liệu cá nhân của trẻ em, người bị mất hoặc hạn chế năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi 1. Phạt tiền từ 30.000.000 đồng đến 50.000.000 đồng đối với một trong các hành vi sau: a) Không thực hiện quy trình xác minh tuổi của trẻ em trước khi xử lý dữ liệu cá nhân của trẻ em; b) Xử lý dữ liệu cá nhân của trẻ em dưới 07 tuổi, người bị mất hoặc hạn chế năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi mà không có sự đồng ý của người đại diện theo pháp luật, trừ trường hợp quy định tại khoản 1 Điều 19 Luật Bảo vệ dữ liệu cá nhân; c) Xử lý dữ liệu cá nhân của trẻ em từ đủ 07 tuổi trở lên mà kh",
+          "excerpt_heading": "### Điều 60. Vi phạm quy định về bảo vệ dữ liệu cá nhân của trẻ em, người",
           "mode": "articles",
           "articles_found": [
             "60"
@@ -1667,7 +2886,53 @@
         "fail": "Thu dữ liệu thuộc danh mục / của trẻ em mà không có biện pháp riêng.",
         "unknown": "Chưa biết sản phẩm có thu không, hoặc không xác định được tuổi người dùng."
       },
-      "procedures": []
+      "procedures": [],
+      "discover": [
+        {
+          "key": "160/2026/ND-CP",
+          "doc": "Nghị định số 160/2026/NĐ-CP Quy định cơ sở dữ liệu về thi hành án hình sự",
+          "issued": "2026-05-15",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "13",
+          "heading": "Điều 13. Khai thác và sử dụng thông tin, dữ liệu trong cơ sở dữ liệu về thi hành án hình s",
+          "url": "https://tainguyenluat.com/doc/160/2026/ND-CP?dieu=13",
+          "newer_than": "Danh mục dữ liệu cá nhân nhạy cảm"
+        },
+        {
+          "key": "15/2023/TT-NHNN",
+          "doc": "Thông tư số 15/2023/TT-NHNN Quy định về hoạt động thông tin tín dụng của Ngân hàng Nhà nướ",
+          "issued": "2023-12-05",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "5",
+          "heading": "Điều 5. Nguyên tắc hoạt động thông tin tín dụng",
+          "url": "https://tainguyenluat.com/doc/15/2023/TT-NHNN?dieu=5",
+          "newer_than": "Bảo vệ dữ liệu cá nhân trong hoạt động tài chính, "
+        },
+        {
+          "key": "08/2022/QH15",
+          "doc": "Luật Kinh doanh bảo hiểm số 08/2022/QH15",
+          "issued": "2022-06-16",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "153",
+          "heading": "Điều 153. Quyền yêu cầu cung cấp thông tin của Bộ Tài chính trong thanh tra, kiểm tra, xử ",
+          "url": "https://tainguyenluat.com/doc/08/2022/QH15?dieu=153",
+          "newer_than": "Bảo vệ dữ liệu cá nhân trong hoạt động tài chính, "
+        },
+        {
+          "key": "19/2011/ND-CP",
+          "doc": "Nghị định số 19/2011/NĐ-CP Quy định chi tiết thi hành một số điều của Luật Nuôi con nuôi",
+          "issued": "2011-03-21",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "",
+          "heading": "Nghị định số 19/2011/NĐ-CP Quy định chi tiết thi hành một số điều của Luật Nuôi con nuôi",
+          "url": "https://tainguyenluat.com/doc/19/2011/ND-CP",
+          "newer_than": "Sửa đổi, bổ sung một số điều của Nghị định số 19/2"
+        }
+      ]
     },
     {
       "id": "W15",
@@ -1749,6 +3014,42 @@
           "replaced_by": null,
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/09/2017/QH14?dieu=49"
+        },
+        {
+          "query": "lưu trữ dữ liệu, đặt chi nhánh hoặc văn phòng đại diện chịu trách nhiệm pháp lý tại Việt Nam của doanh nghiệp",
+          "key": "333/2026/ND-CP",
+          "dieu": "19",
+          "heading": "Điều 19. Lưu trữ dữ liệu, đặt chi nhánh hoặc văn phòng đại diện chịu",
+          "doc": "Nghị định số 333/2026/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật An ni",
+          "status": "Chưa thấy văn bản làm hết hiệu lực",
+          "cls": "chua-xac-dinh",
+          "replaced_by": null,
+          "partial_by": null,
+          "url": "https://tainguyenluat.com/doc/333/2026/ND-CP?dieu=19"
+        },
+        {
+          "query": "lưu trữ dữ liệu, đặt chi nhánh hoặc văn phòng đại diện chịu trách nhiệm pháp lý tại Việt Nam của doanh nghiệp",
+          "key": "46/2023/ND-CP",
+          "dieu": "3",
+          "heading": "Điều 3. Giấy phép điều chỉnh này được lập thành 5 bản chính: 1 bản cấp cho [tên của doanh nghiệp bảo hiểm/doan",
+          "doc": "Nghị định số 46/2023/NĐ-CP Quy định chi tiết thi hành một số điều của Luật Kinh doanh bảo ",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "replaced_by": null,
+          "partial_by": null,
+          "url": "https://tainguyenluat.com/doc/46/2023/ND-CP?dieu=3"
+        },
+        {
+          "query": "lưu trữ dữ liệu, đặt chi nhánh hoặc văn phòng đại diện chịu trách nhiệm pháp lý tại Việt Nam của doanh nghiệp",
+          "key": "97/2026/ND-CP",
+          "dieu": "3",
+          "heading": "Điều 3. Giấy phép điều chỉnh này được lập thành 5 bản chính: 1 bản cấp cho [tên của doanh nghiệp bảo hiểm/doan",
+          "doc": "Nghị định 97/2026/NĐ-CP Sửa đổi, bổ sung một số điều của Nghị định số 46/2023/NĐ-CP ngày 0",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "replaced_by": null,
+          "partial_by": null,
+          "url": "https://tainguyenluat.com/doc/97/2026/ND-CP?dieu=3"
         }
       ],
       "start": [
@@ -1765,6 +3066,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/91/2025/QH15?dieu=20",
           "excerpt": "### Điều 20. Chuyển dữ liệu cá nhân xuyên biên giới 1. Các trường hợp chuyển dữ liệu cá nhân xuyên biên giới bao gồm: a) Chuyển dữ liệu cá nhân đang lưu trữ tại Việt Nam đến hệ thống lưu trữ dữ liệu đặt ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam; b) Cơ quan, tổ chức, cá nhân tại Việt Nam chuyển dữ liệu cá nhân cho tổ chức, cá nhân ở nước ngoài; c) Cơ quan, tổ chức, cá nhân tại Việt Nam hoặc ở nước ngoài sử dụng nền tảng ở ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam để xử lý dữ liệu cá nhân được thu thập tại Việt Nam. 2. Cơ quan, tổ chức, cá nhân chuyển dữ liệu cá nhân xuyên biên giới thực hiện các hoạt động quy định tại khoản 1 Điều này phải lập hồ sơ đánh giá tác động",
+          "excerpt_heading": "### Điều 20. Chuyển dữ liệu cá nhân xuyên biên giới",
           "mode": "articles",
           "articles_found": [
             "20"
@@ -1783,6 +3085,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/116/2025/QH15?dieu=44",
           "excerpt": "### Điều 44. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026. 2. Luật An toàn thông tin mạng số 86/2015/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 35/2018/QH14; Luật An ninh mạng số 24/2018/QH14 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành.",
+          "excerpt_heading": "### Điều 44. Hiệu lực thi hành",
           "mode": "articles",
           "articles_found": [
             "44"
@@ -1801,6 +3104,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/333/2026/ND-CP?dieu=19",
           "excerpt": "### Điều 19. Lưu trữ dữ liệu, đặt chi nhánh hoặc văn phòng đại diện chịu trách nhiệm pháp lý tại Việt Nam 1. Dữ liệu phải lưu trữ tại Việt Nam: a) Thông tin cá nhân của người sử dụng dịch vụ tại Việt Nam; b) Dữ liệu do người sử dụng dịch vụ tại Việt Nam tạo ra: Tên tài khoản sử dụng dịch vụ, thời gian sử dụng dịch vụ, thông tin thẻ tín dụng, địa chỉ thư điện tử, địa chỉ mạng (IP) đăng nhập, đăng xuất gần nhất, số điện thoại đăng ký được gắn với tài khoản hoặc dữ liệu. 2. Doanh nghiệp trong nước lưu trữ dữ liệu quy định tại khoản 1 Điều này tại Việt Nam. 3. Việc lưu trữ dữ liệu, đặt chi nhánh hoặc văn phòng đại diện chịu trách nhiệm pháp lý tại Việt Nam của doanh nghiệp nước ngoài: a) Doanh n",
+          "excerpt_heading": "### Điều 19. Lưu trữ dữ liệu, đặt chi nhánh hoặc văn phòng đại diện chịu",
           "mode": "articles",
           "articles_found": [
             "19"
@@ -1810,9 +3114,121 @@
       "criteria": {
         "pass": "Không có luồng dữ liệu ra nước ngoài, hoặc có hồ sơ đúng yêu cầu; hoặc nghĩa vụ lưu trữ tại Việt Nam tra được không áp cho đối tượng như sản phẩm.",
         "fail": "Có luồng dữ liệu ra nước ngoài mà chưa có hồ sơ theo Điều tra được.",
-        "unknown": "Quan hệ giữa nghị định cũ về lưu trữ dữ liệu và luật mới chưa rõ trong kho (kho có thể vẫn ghi nghị định cũ 'còn hiệu lực' dù luật mẹ đã hết). Ghi cả hai, đừng chốt."
+        "unknown": "Có nhiều văn bản cùng chủ đề (cũ và mới) mà quan hệ thay thế không rõ trong kho (kho có thể ghi văn bản hướng dẫn cũ 'còn hiệu lực' dù luật mẹ đã hết). Ghi cả hai, đừng chốt."
       },
-      "procedures": []
+      "procedures": [],
+      "discover": [
+        {
+          "key": "392/2026/ND-CP",
+          "doc": "Nghị định số 392/2026/NĐ-CP sửa đổi, bổ sung các Nghị định có liên quan đến thủ tục hành c",
+          "issued": "2026-10-20",
+          "status": "Chưa có hiệu lực",
+          "cls": "chua-co",
+          "dieu": "43",
+          "heading": "Điều 43. Sửa đổi, bổ sung khoản 4, khoản 5, khoản 6 Điều 18",
+          "url": "https://tainguyenluat.com/doc/392/2026/ND-CP?dieu=43",
+          "newer_than": "Điều kiện, trình tự, thủ tục, thành phần hồ sơ đán"
+        },
+        {
+          "key": "330/2026/ND-CP",
+          "doc": "Nghị định số 330/2026/NĐ-CP quy định xử phạt vi phạm hành chính trong lĩnh vực an ninh mạn",
+          "issued": "2026-08-19",
+          "status": "Chưa thấy văn bản làm hết hiệu lực",
+          "cls": "chua-xac-dinh",
+          "dieu": "56",
+          "heading": "Điều 56. Vi phạm quy định về chuyển dữ liệu cá nhân xuyên biên giới",
+          "url": "https://tainguyenluat.com/doc/330/2026/ND-CP?dieu=56",
+          "newer_than": "Chuyển dữ liệu cá nhân xuyên biên giới"
+        },
+        {
+          "key": "97/2026/ND-CP",
+          "doc": "Nghị định 97/2026/NĐ-CP Sửa đổi, bổ sung một số điều của Nghị định số 46/2023/NĐ-CP ngày 0",
+          "issued": "2026-03-31",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "3",
+          "heading": "Điều 3. Giấy phép điều chỉnh này được lập thành 8 bản chính: 1 bản cấp cho [tên doanh nghi",
+          "url": "https://tainguyenluat.com/doc/97/2026/ND-CP?dieu=3",
+          "newer_than": "Giấy phép điều chỉnh này được lập thành 5 bản chín"
+        },
+        {
+          "key": "356/2025/ND-CP",
+          "doc": "Nghị định số 356/2025/NĐ-CP Quy định chi tiết một số điều và biện pháp thi hành Luật Bảo v",
+          "issued": "2025-12-31",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "17",
+          "heading": "Điều 17. Chuyển dữ liệu cá nhân xuyên biên giới",
+          "url": "https://tainguyenluat.com/doc/356/2025/ND-CP?dieu=17",
+          "newer_than": "Chuyển dữ liệu cá nhân xuyên biên giới"
+        },
+        {
+          "key": "324/2025/ND-CP",
+          "doc": "Nghị định 324/2025/NĐ-CP Về chính sách tài chính trong Trung tâm tài chính quốc tế tại Việ",
+          "issued": "2025-12-18",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "5",
+          "heading": "Điều 5. Giấy phép này được lập thành năm bốn (04) bản gốc; một (01) bản cấp cho Công ty ..",
+          "url": "https://tainguyenluat.com/doc/324/2025/ND-CP?dieu=5",
+          "newer_than": "Giấy phép điều chỉnh này được lập thành 5 bản chín"
+        },
+        {
+          "key": "21/2025/TT-BNNMT",
+          "doc": "Thông tư số 21/2025/TT-BNNMT quy định phân cấp, phân định thẩm quyền quản lý nhà nước tron",
+          "issued": "2025-06-19",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "3",
+          "heading": "Điều 3. Thành phần hồ sơ, biểu mẫu thực hiện thủ tục xin phép trao đổi thông tin, dữ liệu ",
+          "url": "https://tainguyenluat.com/doc/21/2025/TT-BNNMT?dieu=3",
+          "newer_than": "Điều kiện, trình tự, thủ tục, thành phần hồ sơ đán"
+        },
+        {
+          "key": "113/2025/ND-CP",
+          "doc": "Nghị định số 113/2025/NĐ-CP Quy định chi tiết một số điều của Luật Lưu trữ",
+          "issued": "2025-06-03",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "37",
+          "heading": "Điều 37. Điều kiện kinh doanh hạ tầng kỹ thuật để lưu trữ hồ sơ, tài liệu lưu trữ số và cơ",
+          "url": "https://tainguyenluat.com/doc/113/2025/ND-CP?dieu=37",
+          "newer_than": "Điều kiện kinh doanh hạ tầng kỹ thuật để lưu trữ h"
+        },
+        {
+          "key": "05/2025/TT-BNV",
+          "doc": "Thông tư số 05/2025/TT-BNV Quy định nghiệp vụ lưu trữ tài liệu lưu trữ số",
+          "issued": "2025-05-14",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "28",
+          "heading": "Điều 28. Cấu trúc hồ sơ, tài liệu lưu trữ số dùng để bảo quản",
+          "url": "https://tainguyenluat.com/doc/05/2025/TT-BNV?dieu=28",
+          "newer_than": "Điều kiện kinh doanh hạ tầng kỹ thuật để bảo quản "
+        },
+        {
+          "key": "33/2024/QH15",
+          "doc": "Luật Lưu trữ số 33/2024/QH15",
+          "issued": "2024-06-21",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "53",
+          "heading": "Điều 53. Các hoạt động dịch vụ lưu trữ",
+          "url": "https://tainguyenluat.com/doc/33/2024/QH15?dieu=53",
+          "newer_than": "Điều kiện kinh doanh hạ tầng kỹ thuật để lưu trữ h"
+        },
+        {
+          "key": "46/2023/ND-CP",
+          "doc": "Nghị định số 46/2023/NĐ-CP Quy định chi tiết thi hành một số điều của Luật Kinh doanh bảo ",
+          "issued": "2023-07-01",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "3",
+          "heading": "Điều 3. Giấy phép điều chỉnh này được lập thành 5 bản chính: 1 bản cấp cho [tên của doanh ",
+          "url": "https://tainguyenluat.com/doc/46/2023/ND-CP?dieu=3",
+          "newer_than": "Giấy phép điều chỉnh này được lập thành 5 bản chín"
+        }
+      ]
     },
     {
       "id": "W16",
@@ -1910,6 +3326,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/252/2026/ND-CP?dieu=43",
           "excerpt": "### Điều 43. Khấu trừ, nộp thay số thuế đã khấu trừ đối với hoạt động kinh doanh trên nền tảng thương mại điện tử 1. Chủ quản nền tảng thương mại điện tử có chức năng đặt hàng trực tuyến và chức năng thanh toán (trong nước và ngoài nước), bao gồm chủ sở hữu trực tiếp quản lý nền tảng hoặc tổ chức, cá nhân được ủy quyền quản lý nền tảng hoặc tổ chức tại Việt Nam có hoạt động kinh tế số khác thay mặt chủ quản nền tảng thương mại điện tử ở nước ngoài thực hiện chi trả thu nhập cho hộ kinh doanh, cá nhân kinh doanh từ sản phẩm, dịch vụ nội dung thông tin số theo quy định pháp luật về công nghệ thông tin có trách nhiệm thực hiện khấu trừ, khai thay và nộp thay số thuế đã khấu trừ đối với hoạt độn",
+          "excerpt_heading": "### Điều 43. Khấu trừ, nộp thay số thuế đã khấu trừ đối với hoạt động kinh doanh trên nền tảng thương mại điện tử",
           "mode": "articles",
           "articles_found": [
             "43",
@@ -1929,6 +3346,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/248/2026/ND-CP?dieu=26",
           "excerpt": "### Điều 26. Điều kiện về quản lý và vận hành nền tảng thương mại điện tử trung gian, mạng xã hội hoạt động thương mại điện tử, nền tảng thương mại điện tử tích hợp 1. Điều kiện về quản lý và vận hành nền tảng thương mại điện tử trung gian không có chức năng đặt hàng trực tuyến, mạng xã hội hoạt động thương mại điện tử không có chức năng đặt hàng trực tuyến, nền tảng thương mại điện tử tích hợp: a) Có nhân sự chuyên trách quản lý hoạt động thương mại điện tử; b) Có Đề án hoạt động thương mại điện tử theo quy định tại Điều 30 của Nghị định này. 2. Điều kiện về quản lý và vận hành nền tảng thương mại điện tử trung gian có chức năng đặt hàng trực tuyến, livestream bán hàng, mạng xã hội hoạt độn",
+          "excerpt_heading": "### Điều 26. Điều kiện về quản lý và vận hành nền tảng thương mại điện tử trung gian, mạng xã hội hoạt động thương mại điện tử, nền tảng thương mại điện tử tích hợp",
           "mode": "articles",
           "articles_found": [
             "26"
@@ -1940,7 +3358,119 @@
         "fail": "Có thu hộ mà chưa có cơ chế theo Điều tra được.",
         "unknown": "Chưa biết sản phẩm có thu hộ không."
       },
-      "procedures": []
+      "procedures": [],
+      "discover": [
+        {
+          "key": "11/2026/QH16",
+          "doc": "Luật số 11/2026/QH16 luật Sửa đổi, bổ sung một số điều của Luật Hải quan",
+          "issued": "2026-08-23",
+          "status": "Chưa có hiệu lực",
+          "cls": "chua-co",
+          "dieu": "1",
+          "heading": "Điều 1. Sửa đổi, bổ sung một số điều của Luật Hải quan",
+          "url": "https://tainguyenluat.com/doc/11/2026/QH16?dieu=1",
+          "newer_than": "Trách nhiệm của chủ quản nền tảng thương mại điện "
+        },
+        {
+          "key": "90/2026/TT-BTC",
+          "doc": "Thông tư số 90/2026/TT-BTC Quy định về đăng ký thuế",
+          "issued": "2026-06-30",
+          "status": "Chưa thấy văn bản làm hết hiệu lực",
+          "cls": "chua-xac-dinh",
+          "dieu": "4",
+          "heading": "Điều 4. Đối tượng đăng ký thuế",
+          "url": "https://tainguyenluat.com/doc/90/2026/TT-BTC?dieu=4",
+          "newer_than": "Trách nhiệm của chủ quản nền tảng thương mại điện "
+        },
+        {
+          "key": "89/2026/TT-BTC",
+          "doc": "Thông tư số 89/2026/TT-BTC Quy định chi tiết một số điều của Luật Quản lý thuế và Nghị địn",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "31",
+          "heading": "Điều 31. Khai, nộp thuế của nhà cung cấp nước ngoài; hồ sơ khai thuế của cá nhân không cư ",
+          "url": "https://tainguyenluat.com/doc/89/2026/TT-BTC?dieu=31",
+          "newer_than": "Trực tiếp khai thuế, tính thuế, nộp thuế của cá nh"
+        },
+        {
+          "key": "91/2026/TT-BTC",
+          "doc": "Thông tư số 91/2026/TT-BTC Quy định một số điều của Luật Quản lý thuế và Nghị định số 254/",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "25",
+          "heading": "Điều 25. Hiệu lực thi hành",
+          "url": "https://tainguyenluat.com/doc/91/2026/TT-BTC?dieu=25",
+          "newer_than": "Trực tiếp khai thuế, tính thuế, nộp thuế của cá nh"
+        },
+        {
+          "key": "17/2026/TT-BCT",
+          "doc": "Thông tư số 17/2026/TT-BCT Hướng dẫn thực hiện một số nội dung tiêu chí thuộc Bộ tiêu chí ",
+          "issued": "2026-03-31",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "10",
+          "heading": "Điều 10. Nội dung tiêu chí",
+          "url": "https://tainguyenluat.com/doc/17/2026/TT-BCT?dieu=10",
+          "newer_than": "Điều kiện về quản lý và vận hành nền tảng thương m"
+        },
+        {
+          "key": "68/2026/ND-CP",
+          "doc": "Nghị định 68/2026/NĐ-CP Quy định về chính sách thuế và quản lý thuế đối với hộ kinh doanh,",
+          "issued": "2026-03-05",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "11",
+          "heading": "Điều 11. Khai thuế, khấu trừ thuế đối với hoạt động kinh doanh trên nền tảng thương mại đi",
+          "url": "https://tainguyenluat.com/doc/68/2026/ND-CP?dieu=11",
+          "newer_than": "Trực tiếp khai thuế, tính thuế, nộp thuế của cá nh"
+        },
+        {
+          "key": "108/2025/QH15",
+          "doc": "Luật Quản lý thuế số 108/2025/QH15",
+          "issued": "2025-12-10",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "13",
+          "heading": "Điều 13. Khai thuế, khoản thu khác; tính thuế, khoản thu khác; khấu trừ thuế đối với hộ ki",
+          "url": "https://tainguyenluat.com/doc/108/2025/QH15?dieu=13",
+          "newer_than": "Trách nhiệm của chủ quản nền tảng thương mại điện "
+        },
+        {
+          "key": "122/2025/QH15",
+          "doc": "Luật số 122/2025/QH15 Luật Thương mại điện tử",
+          "issued": "2025-12-10",
+          "status": "Chưa thấy văn bản làm hết hiệu lực",
+          "cls": "chua-xac-dinh",
+          "dieu": "21",
+          "heading": "Điều 21. Trách nhiệm của người bán trên nền tảng thương mại điện tử trung gian, mạng xã hộ",
+          "url": "https://tainguyenluat.com/doc/122/2025/QH15?dieu=21",
+          "newer_than": "Điều kiện về quản lý và vận hành nền tảng thương m"
+        },
+        {
+          "key": "78/2025/QH15",
+          "doc": "Luật sửa đổi, bổ sung một số điều của Luật Chất lượng sản phẩm, hàng hóa số 78/2025/QH15",
+          "issued": "2025-06-18",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "34b",
+          "heading": "Điều 34b. Bảo đảm chất lượng hàng hóa kinh doanh trên nền tảng số phục vụ giao dịch điện t",
+          "url": "https://tainguyenluat.com/doc/78/2025/QH15?dieu=34b",
+          "newer_than": "Trực tiếp khai thuế, tính thuế, nộp thuế của cá nh"
+        },
+        {
+          "key": "24/2025/ND-CP",
+          "doc": "Nghị định số 24/2025/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 98/2020/NĐ-CP ngà",
+          "issued": "2025-02-21",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "53a",
+          "heading": "Điều 53a. Hành vi vi phạm trong giao dịch trên không gian mạng",
+          "url": "https://tainguyenluat.com/doc/24/2025/ND-CP?dieu=53a",
+          "newer_than": "Điều kiện về quản lý và vận hành nền tảng thương m"
+        }
+      ]
     },
     {
       "id": "W17",
@@ -2037,6 +3567,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/98/2020/ND-CP?dieu=62",
           "excerpt": "### Điều 62. Hành vi vi phạm về thiết lập website thương mại điện tử hoặc ứng dụng thương mại điện tử trên nền tảng di động (gọi tắt là ứng dụng di động) 1. Phạt tiền từ 1.000.000 đồng đến 5.000.000 đồng đối với một trong các hành vi vi phạm sau đây: a) Không bổ sung hồ sơ thông báo liên quan đến website thương mại điện tử bán hàng hoặc ứng dụng bán hàng trên nền tảng di động (sau đây gọi là ứng dụng bán hàng) theo quy định; b) Không bổ sung hồ sơ đăng ký liên quan đến website cung cấp dịch vụ thương mại điện tử hoặc ứng dụng cung cấp dịch vụ thương mại điện tử trên nền tảng di động (sau đây gọi là ứng dụng dịch vụ thương mại điện tử) theo quy định; c) Không thông báo sửa đổi, bổ sung theo q",
+          "excerpt_heading": "### Điều 62. Hành vi vi phạm về thiết lập website thương mại điện tử hoặc ứng dụng thương mại điện tử trên nền tảng di động (gọi tắt là ứng dụng di động)",
           "mode": "articles",
           "articles_found": [
             "62"
@@ -2055,6 +3586,7 @@
           "partial_by": null,
           "url": "https://tainguyenluat.com/doc/330/2026/ND-CP?dieu=2",
           "excerpt": "### Điều 2. Đối tượng, nguyên tắc áp dụng 1. Cá nhân, tổ chức Việt Nam; cá nhân, tổ chức nước ngoài có hành vi vi phạm hành chính trong lĩnh vực an ninh mạng và bảo vệ dữ liệu cá nhân trong phạm vi lãnh thổ, vùng nội thủy, lãnh hải, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế và thềm lục địa của nước Cộng hòa xã hội chủ nghĩa Việt Nam; trên tàu bay mang quốc tịch Việt Nam, tàu biển mang cờ quốc tịch Việt Nam (sau đây gọi là cá nhân, tổ chức), trừ trường hợp điều ước quốc tế mà nước Cộng hoà xã hội chủ nghĩa Việt Nam là thành viên có quy định khác. 2. Tổ chức quy định tại khoản 1 Điều này bao gồm: a) Doanh nghiệp tư nhân, Công ty cổ phần, Công ty trách nhiệm hữu hạn, Công ty hợp danh, các",
+          "excerpt_heading": "### Điều 2. Đối tượng, nguyên tắc áp dụng",
           "mode": "articles",
           "articles_found": [
             "2",
@@ -2067,7 +3599,119 @@
         "fail": "Không dùng ở bước này.",
         "unknown": "Nghị định xử phạt cho thương mại điện tử theo luật mới có thể chưa có trong kho; nếu vậy ghi 'kho chưa có nghị định xử phạt tương ứng' và đừng nêu số tiền."
       },
-      "procedures": []
+      "procedures": [],
+      "discover": [
+        {
+          "key": "341/2026/ND-CP",
+          "doc": "Nghị định số 341/2026/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật An ni",
+          "issued": "2026-09-01",
+          "status": "Chưa thấy văn bản làm hết hiệu lực",
+          "cls": "chua-xac-dinh",
+          "dieu": "2",
+          "heading": "Điều 2. Đối tượng và nguyên tắc áp dụng",
+          "url": "https://tainguyenluat.com/doc/341/2026/ND-CP?dieu=2",
+          "newer_than": "Đối tượng, nguyên tắc áp dụng"
+        },
+        {
+          "key": "275/2026/ND-CP",
+          "doc": "Nghị định số 275/2026/NĐ-CP Quy định xử phạt vi phạm hành chính trong lĩnh vực hóa chất và",
+          "issued": "2026-07-08",
+          "status": "Chưa thấy văn bản làm hết hiệu lực",
+          "cls": "chua-xac-dinh",
+          "dieu": "4",
+          "heading": "Điều 4. Quy định về mức phạt tiền và thẩm quyền xử phạt đối với cá nhân, tổ chức",
+          "url": "https://tainguyenluat.com/doc/275/2026/ND-CP?dieu=4",
+          "newer_than": "Mức phạt tiền; thẩm quyền xử phạt đối với cá nhân,"
+        },
+        {
+          "key": "254/2026/ND-CP",
+          "doc": "Nghị định số 254/2026/NĐ-CP Quy định chi tiết một số điều và biện pháp để tổ chức, hướng d",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "45",
+          "heading": "Điều 45. Trách nhiệm thi hành",
+          "url": "https://tainguyenluat.com/doc/254/2026/ND-CP?dieu=45",
+          "newer_than": "Hành vi vi phạm về thiết lập website thương mại đi"
+        },
+        {
+          "key": "252/2026/ND-CP",
+          "doc": "Nghị định số 252/2026/NĐ-CP Quy định chi tiết một số điều và biện pháp để tổ chức, hướng d",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "42",
+          "heading": "Điều 42. Trực tiếp khai thuế, tính thuế, nộp thuế của cá nhân không cư trú có hoạt động ki",
+          "url": "https://tainguyenluat.com/doc/252/2026/ND-CP?dieu=42",
+          "newer_than": "Hành vi vi phạm về thiết lập website thương mại đi"
+        },
+        {
+          "key": "89/2026/TT-BTC",
+          "doc": "Thông tư số 89/2026/TT-BTC Quy định chi tiết một số điều của Luật Quản lý thuế và Nghị địn",
+          "issued": "2026-06-30",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "32",
+          "heading": "Điều 32. Hồ sơ kê khai và nộp thay số thuế đã khấu trừ của tổ chức kinh doanh tại Việt Nam",
+          "url": "https://tainguyenluat.com/doc/89/2026/TT-BTC?dieu=32",
+          "newer_than": "Hành vi vi phạm về thiết lập website thương mại đi"
+        },
+        {
+          "key": "109/2026/ND-CP",
+          "doc": "Nghị định 109/2026/NĐ-CP Quy định xử phạt vi phạm hành chính trong lĩnh vực bổ trợ tư pháp",
+          "issued": "2026-04-01",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "4",
+          "heading": "Điều 4. Quy định về mức phạt tiền, thẩm quyền phạt tiền đối với cá nhân, tổ chức",
+          "url": "https://tainguyenluat.com/doc/109/2026/ND-CP?dieu=4",
+          "newer_than": "Mức phạt tiền; thẩm quyền xử phạt đối với cá nhân,"
+        },
+        {
+          "key": "87/2026/ND-CP",
+          "doc": "Nghị định số 87/2026/NĐ-CP quy định xử phạt vi phạm hành chính trong lĩnh vực văn hóa và q",
+          "issued": "2026-03-27",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "9",
+          "heading": "Điều 9. Nguyên tắc xử phạt vi phạm hành chính trong lĩnh vực văn hóa và quảng cáo đối với ",
+          "url": "https://tainguyenluat.com/doc/87/2026/ND-CP?dieu=9",
+          "newer_than": "Mức phạt tiền và thẩm quyền phạt tiền đối với hành"
+        },
+        {
+          "key": "68/2026/ND-CP",
+          "doc": "Nghị định 68/2026/NĐ-CP Quy định về chính sách thuế và quản lý thuế đối với hộ kinh doanh,",
+          "issued": "2026-03-05",
+          "status": "Hết hiệu lực một phần",
+          "cls": "mot-phan",
+          "dieu": "11",
+          "heading": "Điều 11. Khai thuế, khấu trừ thuế đối với hoạt động kinh doanh trên nền tảng thương mại đi",
+          "url": "https://tainguyenluat.com/doc/68/2026/ND-CP?dieu=11",
+          "newer_than": "Hành vi vi phạm về thiết lập website thương mại đi"
+        },
+        {
+          "key": "31/2026/ND-CP",
+          "doc": "Nghị định số 31/2026/NĐ-CP Quy định xử phạt vi phạm hành chính trong lĩnh vực lưu trữ",
+          "issued": "2026-01-21",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "4",
+          "heading": "Điều 4. Mức phạt tiền; thẩm quyền xử phạt đối với cá nhân, tổ chức",
+          "url": "https://tainguyenluat.com/doc/31/2026/ND-CP?dieu=4",
+          "newer_than": "Mức phạt tiền; thẩm quyền xử phạt đối với cá nhân,"
+        },
+        {
+          "key": "341/2025/ND-CP",
+          "doc": "Nghị định số 341/2025/NĐ-CP Quy định xử phạt vi phạm hành chính về quyền tác giả, quyền li",
+          "issued": "2025-12-26",
+          "status": "Còn hiệu lực",
+          "cls": "con",
+          "dieu": "5",
+          "heading": "Điều 5. Mức phạt tiền, thẩm quyền phạt tiền đối với cá nhân, tổ chức và xác định số lợi bấ",
+          "url": "https://tainguyenluat.com/doc/341/2025/ND-CP?dieu=5",
+          "newer_than": "Mức phạt tiền và thẩm quyền phạt tiền đối với hành"
+        }
+      ]
     }
   ],
   "warnings": [

@@ -51,3 +51,7 @@ Lưu ý hiệu lực: Luật 122/2025/QH15 và Nghị định 248/2026/NĐ-CP đ
 ## Giới hạn
 
 Báo cáo chỉ phản ánh dữ kiện giả định trong `facts.json` và những Điều ghi ở cột căn cứ; Điều nào ghi "chưa đọc" thì chưa được kiểm. Không thay thế tư vấn của luật sư. Tra lại nguồn gốc ở [vbpl.vn](https://vbpl.vn) hoặc Công báo trước khi quyết định.
+
+## Về việc tìm văn bản hướng dẫn mới nhất (kết quả mẫu chạy ngày 08/12/2026, phải tra lại)
+
+NĐ 333/2026/NĐ-CP (hướng dẫn Luật An ninh mạng 2025) có trong kho. Chạy lại với `--no-seed` (bỏ hết văn bản gợi ý), runner vẫn tìm ra nó qua các truy vấn theo câu chữ nghĩa vụ ("lưu trữ tại Việt Nam", "xác thực tài khoản"), nên bước tìm văn bản hướng dẫn không phụ thuộc vào việc người viết workflow nhớ số hiệu. Tìm theo tên văn bản thì kho không trả đúng, cần truy vấn theo nội dung nghĩa vụ; vẫn phải đọc lại theo mục 4b của SKILL.md.

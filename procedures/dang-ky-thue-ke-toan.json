@@ -46,7 +46,9 @@
           "dieu": "75",
           "evidence": "Chủ sở hữu công ty phải góp vốn cho công ty đủ và đúng loại tài sản đã cam kết khi đăng ký thành lập doanh nghiệp trong thời hạn 90 ngày kể từ ngày được cấp Giấy chứng nhận đăng ký doanh nghiệp"
         }
-      ]
+      ],
+      "recheck_query": "Đăng ký thành lập công ty TNHH một thành viên",
+      "checked_on": "2026-12-08"
     },
     {
       "id": "dk-02",
@@ -87,7 +89,9 @@
           "dieu": "5",
           "evidence": "Trường hợp đơn vị hành chính cấp xã không thành lập phòng chuyên môn thì cơ quan đăng ký kinh doanh giải quyết thủ tục đăng ký hộ kinh doanh là Ủy ban nhân dân cấp xã"
         }
-      ]
+      ],
+      "recheck_query": "Đăng ký thành lập hộ kinh doanh",
+      "checked_on": "2026-12-08"
     },
     {
       "id": "dk-03",
@@ -133,7 +137,9 @@
           "dieu": "11",
           "evidence": "Trong thời gian tạm ngừng kinh doanh, khi có thay đổi thông tin đăng ký doanh nghiệp theo quy định tại Điều 30 và Điều 31 Luật Doanh nghiệp"
         }
-      ]
+      ],
+      "recheck_query": "Đăng ký thay đổi nội dung đăng ký",
+      "checked_on": "2026-12-08"
     },
     {
       "id": "dk-04",
@@ -184,7 +190,9 @@
           "dieu": "8",
           "evidence": "Trong thời gian tạm ngừng hoạt động, hộ kinh doanh, cá nhân kinh doanh không phải nộp hồ sơ khai thuế, trừ trường hợp tạm ngừng không trọn tháng nếu khai thuế theo tháng hoặc tạm ngừng không trọn quý nếu khai thuế theo quý"
         }
-      ]
+      ],
+      "recheck_query": "Tạm ngừng kinh doanh",
+      "checked_on": "2026-12-08"
     },
     {
       "id": "dk-05",
@@ -220,7 +228,9 @@
           "dieu": "104",
           "evidence": "Trong thời hạn 05 ngày làm việc kể từ ngày thanh toán hết các khoản nợ của hộ kinh doanh, hộ kinh doanh gửi hồ sơ đăng ký chấm dứt hoạt động đến Cơ quan đăng ký kinh doanh cấp xã"
         }
-      ]
+      ],
+      "recheck_query": "Giải thể doanh nghiệp / đăng ký chấm dứt hoạt động hộ kinh doanh",
+      "checked_on": "2026-12-08"
     },
     {
       "id": "dk-06",
@@ -251,7 +261,9 @@
           "dieu": "27",
           "evidence": "Hộ kinh doanh không được hoạt động kể từ thời điểm doanh nghiệp chuyển đổi từ hộ kinh doanh được cấp Giấy chứng nhận đăng ký doanh nghiệp"
         }
-      ]
+      ],
+      "recheck_query": "Chuyển hộ kinh doanh thành doanh nghiệp",
+      "checked_on": "2026-12-08"
     },
     {
       "id": "th-01",
@@ -267,7 +279,9 @@
           "dieu": "10",
           "evidence": "Chấm dứt việc thu, nộp lệ phí môn bài từ ngày 01 tháng 01 năm 2026"
         }
-      ]
+      ],
+      "recheck_query": "Lệ phí môn bài",
+      "checked_on": "2026-12-08"
     },
     {
       "id": "th-02",
@@ -328,7 +342,9 @@
           "dieu": "10",
           "evidence": "Thời hạn nộp hồ sơ khai thuế đối với hộ kinh doanh, cá nhân kinh doanh thực hiện theo quy định tại Nghị định số 68/2026/NĐ-CP của Chính phủ"
         }
-      ]
+      ],
+      "recheck_query": "Thuế của hộ kinh doanh sau khi bỏ thuế khoán",
+      "checked_on": "2026-12-08"
     },
     {
       "id": "th-03",
@@ -359,7 +375,9 @@
           "dieu": "1",
           "evidence": "Hộ kinh doanh, cá nhân kinh doanh đăng ký sử dụng hóa đơn điện tử trong thời gian 30 ngày kể từ ngày cuối cùng của kỳ tính thuế có doanh thu lũy kế trên 01 tỷ đồng"
         }
-      ]
+      ],
+      "recheck_query": "Hóa đơn điện tử của hộ kinh doanh",
+      "checked_on": "2026-12-08"
     },
     {
       "id": "th-04",
@@ -395,7 +413,9 @@
           "dieu": "10",
           "evidence": "Hộ kinh doanh, cá nhân kinh doanh thuộc đối tượng nộp thuế thu nhập cá nhân theo phương pháp thu nhập tính thuế nhân (x) thuế suất thực hiện khai tạm nộp thuế thu nhập cá nhân theo tháng, quý trên cùng hồ sơ khai thuế giá trị gia tăng"
         }
-      ]
+      ],
+      "recheck_query": "Khai quyết toán thuế hằng năm",
+      "checked_on": "2026-12-08"
     },
     {
       "id": "kt-01",
@@ -431,7 +451,9 @@
           "dieu": "13",
           "evidence": "Hộ kinh doanh, cá nhân kinh doanh có trách nhiệm sử dụng sổ kế toán theo quy định của pháp luật kế toán và hướng dẫn của Bộ trưởng Bộ Tài chính"
         }
-      ]
+      ],
+      "recheck_query": "Chế độ kế toán áp dụng",
+      "checked_on": "2026-12-08"
     },
     {
       "id": "tm-01",
@@ -477,7 +499,9 @@
           "dieu": "25",
           "evidence": "chỉ được vận hành nền tảng khi đáp ứng các điều kiện về quản lý, vận hành nền tảng thương mại điện tử và sau khi được Bộ Công Thương xác nhận đăng ký"
         }
-      ]
+      ],
+      "recheck_query": "Thông báo hoặc đăng ký website / ứng dụng bán hàng với cơ quan quản lý",
+      "checked_on": "2026-12-08"
     }
   ],
   "skipped": [
@@ -501,5 +525,6 @@
       "topic": "Thông báo / đăng ký website thương mại điện tử theo Thông tư 47/2014/TT-BCT",
       "reason": "Kho ghi 'Hết hiệu lực một phần' (và các bản hợp nhất 09/VBHN-BCT, 41/VBHN-BCT có tình trạng 'Chưa xác định' / 'Chưa thấy văn bản làm hết hiệu lực') nên không dùng làm căn cứ; chưa kiểm xem Luật 122/2025/QH15 và Nghị định 248/2026/NĐ-CP đã thay thế hoàn toàn chưa."
     }
-  ]
+  ],
+  "note": "Số hiệu và Điều ở 'basis' là kết quả tra ngày 'verified_on', KHÔNG phải kiến thức nền. Mỗi dòng có 'recheck_query' để tra lại hiệu lực và tìm văn bản hướng dẫn / sửa đổi mới hơn trước khi dùng."
 }

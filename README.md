@@ -6,7 +6,7 @@ Khác với các skill pháp lý khác, skill này **không nhúng điều luậ
 
 1. **Cách tra và cách đọc hiệu lực**: bảng xử lý từng nhãn ("Còn hiệu lực", "Hết hiệu lực một phần", "Chưa thấy văn bản làm hết hiệu lực"...). Văn bản mới ban hành thường chưa chắc hiệu lực; skill bắt agent nói đúng như vậy thay vì khẳng định.
 2. **Workflow rà soát** dạng dữ liệu (`workflows/*.json`): từng bước nói kiểm gì, hỏi sản phẩm dữ kiện nào, tra truy vấn nào, khi nào xếp Đạt / Chưa đạt / Chưa xác định. Kết luận lấy từ kho lúc chạy, không viết sẵn.
-3. **Bảng thủ tục** (`procedures/`): ai làm, khi nào, nộp ở đâu, căn cứ. Mỗi dòng kèm đoạn trích nguyên văn từ Điều căn cứ; một script kiểm lại với kho (chạy hằng tuần trong CI).
+3. **Bảng thủ tục** (`procedures/`): ai làm, khi nào, nộp ở đâu, căn cứ. Số hiệu trong bảng là kết quả tra có ghi ngày (không phải kiến thức nền), mỗi dòng kèm truy vấn tra lại và đoạn trích nguyên văn từ Điều căn cứ; một script kiểm lại với kho (chạy hằng tuần trong CI).
 
 > Không phải tư vấn pháp lý. Xem [DISCLAIMER.md](DISCLAIMER.md).
 
@@ -53,10 +53,11 @@ Hướng dẫn gốc và giới hạn (60 lượt/phút/IP): https://tainguyenlu
 # 1. dữ kiện (hỏi người dùng hoặc quét code), lưu facts.json: xem examples/website-audit/facts.json
 # 2. gom bằng chứng từ kho (chưa có kết luận)
 node scripts/run-workflow.mjs workflows/website-audit.json --facts facts.json --out out/
+# (thêm --no-seed để bỏ mọi văn bản gợi ý ghi sẵn, chỉ chạy bằng truy vấn)
 # 3. agent đọc toàn văn từng Điều trong out/evidence.md, chấm từng bước, viết báo cáo theo references/audit-report-template.md
 ```
 
-Kết quả mẫu chạy thật từ đầu đến cuối (sản phẩm giả định, ngày 08/12/2026): [`examples/website-audit/`](examples/website-audit/): `facts.json` (đầu vào), `run/evidence.md` (bằng chứng thô từ kho), [`audit-report.md`](examples/website-audit/audit-report.md) (báo cáo: 1 Đạt, 8 Chưa đạt, 7 Chưa xác định, 1 Không áp dụng, kèm căn cứ và link từng Điều).
+Kết quả mẫu chạy thật từ đầu đến cuối (sản phẩm giả định, ngày 08/12/2026; luật đổi nên phải tra lại, đừng dùng như kết luận): [`examples/website-audit/`](examples/website-audit/): `facts.json` (đầu vào), `run/evidence.md` (bằng chứng thô từ kho), [`audit-report.md`](examples/website-audit/audit-report.md) (báo cáo: 1 Đạt, 8 Chưa đạt, 7 Chưa xác định, 1 Không áp dụng, kèm căn cứ và link từng Điều).
 
 Mỗi bước trả một trong bốn kết quả: **Đạt**, **Chưa đạt**, **Chưa xác định**, **Không áp dụng**. Không có căn cứ đã đọc thì chỉ được "Chưa xác định": skill thà nói chưa biết còn hơn điền từ trí nhớ.
 
@@ -79,6 +80,7 @@ Skill đọc kho, nên lỗi thường nằm ở kho hoặc ở một dòng th�
 
 - Phiên bản 0.1.0. Workflow `website-audit` đã chạy từ đầu đến cuối; `solo-business` mới chạy thử phần gom bằng chứng (chưa có báo cáo mẫu).
 - Các văn bản mới ban hành (2026) trong kho thường mang nhãn "Chưa thấy văn bản làm hết hiệu lực" (chưa xác định được). Báo cáo ghi đúng như vậy và khuyên đối chiếu Công báo.
+- Tìm văn bản hướng dẫn mới nhất là việc khó: kho tìm theo nội dung nghĩa vụ chứ không theo tên văn bản, nên đã có lần một nghị định hướng dẫn mới bị bỏ sót. Runner dò "ứng viên văn bản mới hơn" nhưng chưa bảo đảm bắt hết; xem SKILL.md mục 4b.
 - Văn bản gốc trong kho thường chưa gộp văn bản sửa đổi; workflow nhắc đọc cả hai, nhưng việc tìm hết chuỗi sửa đổi vẫn phải làm tay.
 - Xếp hạng tìm kiếm của kho chưa hoàn hảo (có khi không ra Điều gốc khi hỏi bằng ý); [`references/api.md`](references/api.md) ghi cách vòng qua.
 - Chưa có dự thảo luật, chưa có điều ước, văn bản địa phương không đầy đủ.

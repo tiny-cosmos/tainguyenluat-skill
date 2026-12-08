@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0 - 2026-12-08
+
+- Đổi `start` thành `seed` (gợi ý có ngày, không phải kiến thức nền); thêm `seed_note`, cờ `--no-seed`.
+- Runner tự dò văn bản hướng dẫn / sửa đổi mới theo tiêu đề Điều; thêm truy vấn theo câu chữ nghĩa vụ.
+- Bảng thủ tục: mỗi dòng có `recheck_query`, `checked_on`, `note`; thêm cột "Tra lại".
+- SKILL.md mục 4b: luôn tìm văn bản hướng dẫn mới nhất.
+
 ## 0.1.0 (2026-12-08)
 
 Bản đầu tiên.

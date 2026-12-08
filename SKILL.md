@@ -13,8 +13,8 @@ Kho công khai, miễn phí, không cần khoá: https://tainguyenluat.com. Skil
 
 ```bash
 node scripts/tnl-cli.mjs search "thời hiệu khởi kiện hợp đồng" 5
-node scripts/tnl-cli.mjs fetch 91/2025/QH15 9        # đúng Điều 9
-node scripts/tnl-cli.mjs fetch 122/2025/QH15 "14,41" # nhiều Điều
+node scripts/tnl-cli.mjs fetch <khoá> 9          # đúng Điều 9 (khoá lấy từ kết quả search)
+node scripts/tnl-cli.mjs fetch <khoá> "14,41"    # nhiều Điều
 ```
 
 Hoặc `POST /api/search`, `POST /api/fetch`, `GET /doc/<khoá>.md?dieu=N`: xem `references/api.md`. Giới hạn 60 lượt/phút/IP; quá thì HTTP 429 kèm `retry_after`. Windows: đừng gõ chữ có dấu vào `curl -d`, dùng script hoặc `--data-binary @file`.
@@ -45,7 +45,7 @@ Văn bản gốc trong kho thường CHƯA gộp văn bản sửa đổi. Điề
 
 ## 4. Quy trình rà soát (workflow)
 
-Workflow là dữ liệu: `workflows/*.json`. Mỗi bước có: việc cần kiểm, dữ kiện cần hỏi (`ask`), truy vấn tra (`queries`), văn bản mở trước (`start`, chỉ là điểm xuất phát, KHÔNG phải kết luận), tiêu chí Đạt / Chưa đạt / Chưa xác định.
+Workflow là dữ liệu: `workflows/*.json`. Mỗi bước có: việc cần kiểm, dữ kiện cần hỏi (`ask`), truy vấn tra (`queries`), văn bản gợi ý mở trước (`seed`, ghi từ lần chạy mẫu có ngày, KHÔNG phải kiến thức nền và không phải kết luận; bỏ qua được bằng `--no-seed`), tiêu chí Đạt / Chưa đạt / Chưa xác định.
 
 | Người dùng muốn | Workflow |
 |---|---|
@@ -56,15 +56,25 @@ Cách chạy:
 
 1. **Dữ kiện.** Đọc mục `facts` của workflow. Quét code / nội dung thực tế nếu có thể; còn thiếu thì hỏi người dùng gọn (tối đa 5 câu một lượt, nhóm câu theo ảnh hưởng). Không hỏi cái đọc được từ code. Lưu thành `facts.json`.
 2. **Gom bằng chứng.** `node scripts/run-workflow.mjs workflows/website-audit.json --facts facts.json --out out/`. Script gọi search / fetch theo từng bước, ghi `out/evidence.md` + `evidence.json` (số hiệu, Điều, tình trạng, link, trích đoạn) và danh sách cảnh báo hiệu lực. Chưa có kết luận nào ở bước này.
-3. **Đọc và chấm.** Với mỗi bước: đọc toàn văn Điều trong `start` và kết quả truy vấn (`node scripts/tnl-cli.mjs fetch ...` khi cần đọc thêm), rút nghĩa vụ cụ thể, đối chiếu với dữ kiện, xếp Đạt / Chưa đạt / Chưa xác định / Không áp dụng theo tiêu chí của bước. Mỗi dòng Đạt hoặc Chưa đạt cần ít nhất một căn cứ đã đọc. Thiếu căn cứ hoặc thiếu dữ kiện: "Chưa xác định", ghi dữ kiện còn thiếu.
+3. **Đọc và chấm.** Với mỗi bước: đọc toàn văn Điều trong `seed` và kết quả truy vấn (`node scripts/tnl-cli.mjs fetch ...` khi cần đọc thêm), rút nghĩa vụ cụ thể, đối chiếu với dữ kiện, xếp Đạt / Chưa đạt / Chưa xác định / Không áp dụng theo tiêu chí của bước. Mỗi dòng Đạt hoặc Chưa đạt cần ít nhất một căn cứ đã đọc. Thiếu căn cứ hoặc thiếu dữ kiện: "Chưa xác định", ghi dữ kiện còn thiếu.
 4. **Báo cáo.** Theo mẫu `references/audit-report-template.md`: tóm tắt đếm, 2-3 việc nên làm trước (theo phụ thuộc: cái nào chặn cái nào), bảng audit có cột căn cứ, danh sách "kho còn thiếu / đáng ngờ", giới hạn. Ví dụ đầy đủ: `examples/website-audit/audit-report.md`.
 5. **Báo kho thiếu.** Văn bản không có trong kho, tình trạng đáng ngờ, văn bản gốc chưa gộp sửa đổi: ghi vào báo cáo; người dùng có thể mở issue theo mẫu "Báo sai dữ liệu" của repo.
 
 Khi người dùng chỉ hỏi một việc nhỏ trong workflow, không chạy cả quy trình: chạy đúng bước liên quan.
 
+## 4b. Luôn tìm văn bản hướng dẫn / sửa đổi MỚI NHẤT (bắt buộc ở mỗi bước)
+
+Đã có lần một agent viết theo trí nhớ bỏ sót nghị định hướng dẫn mới ban hành, dù kho có sẵn. Quy tắc:
+
+1. Không bao giờ lấy số hiệu từ trí nhớ hay từ `seed` mà không tra lại. Seed chỉ để khỏi bắt đầu từ số không.
+2. Với mỗi luật / nghị định dùng làm căn cứ: tìm xem đã có nghị định, thông tư HƯỚNG DẪN và văn bản SỬA ĐỔI chưa. Chạy ít nhất 3 cách hỏi: (a) theo ý của nghĩa vụ; (b) theo đúng cách văn bản hướng dẫn hay viết ("quy định chi tiết ...", "hướng dẫn ...", tên Điều của luật mẹ); (c) kèm năm hiện tại. Tìm theo tên văn bản thường KHÔNG ra, tìm theo nội dung nghĩa vụ mới ra.
+3. Đọc phần "Ứng viên văn bản MỚI HƠN" trong `evidence.md` (runner dò theo tên Điều): văn bản nào ban hành sau căn cứ mà cùng chủ đề thì mở ra đọc; chỉ bỏ qua khi đã đọc và thấy không liên quan.
+4. Văn bản mới hơn cùng chủ đề đã tìm thấy: dùng nó làm căn cứ chính, ghi văn bản cũ là nền; nếu hai văn bản có vẻ mâu thuẫn mà kho không nói quan hệ, ghi cả hai và đánh "Chưa xác định".
+5. Không tìm thấy văn bản hướng dẫn: ghi "chưa thấy văn bản hướng dẫn trong kho (đã thử <các truy vấn>)", không khẳng định "chưa có".
+
 ## 5. Bảng thủ tục
 
-`procedures/BANG-THU-TUC.md` (sinh từ `procedures/*.json`): tên thủ tục, ai làm, khi nào, nộp ở đâu, căn cứ. Mỗi dòng đã có căn cứ đọc từ kho vào ngày ghi, nhưng luật đổi: trước khi dùng, chạy `node scripts/verify-procedures.mjs procedures/*.json` (kiểm đoạn trích căn cứ còn nguyên trong kho, in tình trạng hiệu lực hiện tại). Dòng nào lệch hoặc căn cứ hết hiệu lực thì tra lại bằng `search`, đừng dùng nguyên dòng cũ. Thủ tục không có trong bảng: tra bằng `search` rồi trả lời theo quy tắc mục 3; đừng "đoán cho giống".
+`procedures/BANG-THU-TUC.md` (sinh từ `procedures/*.json`): tên thủ tục, ai làm, khi nào, nộp ở đâu, căn cứ. Số hiệu trong bảng là KẾT QUẢ TRA ngày ghi (không phải kiến thức nền); mỗi dòng có `recheck_query` để tra lại. Luật đổi: trước khi dùng, chạy `node scripts/verify-procedures.mjs procedures/*.json` (kiểm đoạn trích căn cứ còn nguyên trong kho, in tình trạng hiệu lực hiện tại). Dòng nào lệch hoặc căn cứ hết hiệu lực thì tra lại bằng `search`, đừng dùng nguyên dòng cũ. Thủ tục không có trong bảng: tra bằng `search` rồi trả lời theo quy tắc mục 3; đừng "đoán cho giống".
 
 ## 6. Thêm workflow / dòng thủ tục
 
