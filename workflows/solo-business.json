@@ -1,5 +1,14 @@
 {
   "id": "solo-business",
+  "short": "Hộ kinh doanh / doanh nghiệp một người",
+  "who": "người mới mở hoặc đang chạy hộ kinh doanh, công ty một người",
+  "order": 2,
+  "summary": "Các việc cần kiểm: hình thức kinh doanh, đăng ký, thuế và kế toán, bán online, thuê người, thay đổi và chấm dứt.",
+  "related_topics": [
+    "dang-ky-ho-kinh-doanh",
+    "thue-ho-kinh-doanh-cuoi-nam",
+    "thanh-lap-cong-ty-tnhh-mot-thanh-vien"
+  ],
   "title": "Hộ kinh doanh / doanh nghiệp một người: đăng ký, thuế, kế toán, lao động",
   "version": "0.1.0",
   "principle": "Giống website-audit: checklist chỉ nói kiểm gì và tra ở đâu, KHÔNG chứa kết luận pháp lý. Cột 'procedures' trỏ tới dòng trong bảng thủ tục (procedures/*.json): dòng đó đã được kiểm với kho ngày ghi trong file, nhưng luật đổi thường xuyên nên khi chạy phải chạy lại `node scripts/verify-procedures.mjs` hoặc tra lại bằng 'seed' / 'queries'.",
@@ -12,7 +21,13 @@
         "ho-kinh-doanh",
         "tnhh-mot-thanh-vien",
         "doanh-nghiep-tu-nhan"
-      ]
+      ],
+      "value_labels": {
+        "chua-dang-ky": "Chưa đăng ký",
+        "ho-kinh-doanh": "Hộ kinh doanh",
+        "tnhh-mot-thanh-vien": "TNHH một thành viên",
+        "doanh-nghiep-tu-nhan": "Doanh nghiệp tư nhân"
+      }
     },
     {
       "id": "f_sector",
@@ -35,7 +50,11 @@
       "values": [
         "co",
         "khong"
-      ]
+      ],
+      "value_labels": {
+        "co": "Có",
+        "khong": "Không"
+      }
     },
     {
       "id": "f_province",
@@ -122,11 +141,15 @@
       "seed": [
         {
           "key": "168/2025/ND-CP",
-          "dieu": "32,94"
+          "dieu": "20,32,88,94"
+        },
+        {
+          "key": "296/2026/ND-CP",
+          "dieu": "5"
         },
         {
           "key": "59/2020/QH14",
-          "dieu": "75"
+          "dieu": "26,75"
         }
       ],
       "seed_dated": "2026-12-08"
@@ -161,15 +184,23 @@
         },
         {
           "key": "68/2026/ND-CP",
-          "dieu": "3,4,8"
+          "dieu": "3,4,8,10"
+        },
+        {
+          "key": "141/2026/ND-CP",
+          "dieu": "1"
         },
         {
           "key": "254/2026/ND-CP",
           "dieu": "6"
         },
         {
-          "key": "141/2026/ND-CP",
-          "dieu": "1"
+          "key": "252/2026/ND-CP",
+          "dieu": "10"
+        },
+        {
+          "key": "398/2026/ND-CP",
+          "dieu": "2"
         }
       ],
       "seed_dated": "2026-12-08"
@@ -198,8 +229,16 @@
           "dieu": "2"
         },
         {
+          "key": "133/2016/TT-BTC",
+          "dieu": "2"
+        },
+        {
           "key": "58/2026/TT-BTC",
           "dieu": "2,4"
+        },
+        {
+          "key": "152/2025/TT-BTC",
+          "dieu": "1,2,3"
         }
       ],
       "seed_dated": "2026-12-08"
@@ -207,7 +246,7 @@
     {
       "id": "S6",
       "group": "4. Bán online",
-      "check": "Bán qua website / app riêng: có phải thông báo / đăng ký với Bộ Công Thương không?",
+      "check": "Bán qua website / app riêng: có phải thông báo hoặc đăng ký với cơ quan quản lý không?",
       "ask": [
         "f_online",
         "f_form"
@@ -224,11 +263,11 @@
       "seed": [
         {
           "key": "122/2025/QH15",
-          "dieu": "14"
+          "dieu": "3,14"
         },
         {
           "key": "248/2026/ND-CP",
-          "dieu": "23,24"
+          "dieu": "23,24,53"
         }
       ],
       "seed_dated": "2026-12-08"
@@ -253,17 +292,25 @@
         "ld-06",
         "bh-01"
       ],
-      "pass": "Từng người lao động có hợp đồng đúng hình thức và đã đăng ký bảo hiểm trong thời hạn tra được; nội quy / thang bảng lương có khi ngưỡng số lao động tra được đã tới.",
+      "pass": "Từng người lao động có hợp đồng đúng hình thức và đã đăng ký bảo hiểm trong thời hạn tra được; nội quy, thang bảng lương đã làm theo đúng Điều tra được (nội quy có ngưỡng số người lao động).",
       "fail": "Có người làm việc mà thiếu hợp đồng / đăng ký bảo hiểm theo Điều tra được.",
       "unknown": "Chưa rõ quan hệ làm việc là lao động hay dịch vụ / cộng tác viên: đó là câu hỏi dữ kiện, không phải câu hỏi tra luật.",
       "seed": [
         {
           "key": "45/2019/QH14",
-          "dieu": "14,24,25,118,93"
+          "dieu": "12,14,24,25,93,118,119"
         },
         {
           "key": "41/2024/QH15",
-          "dieu": "27,28"
+          "dieu": "2,27,28"
+        },
+        {
+          "key": "318/2025/ND-CP",
+          "dieu": "5"
+        },
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "81"
         }
       ],
       "seed_dated": "2026-12-08"
@@ -290,11 +337,23 @@
       "unknown": "Nhiều văn bản báo cáo ghi tên cơ quan cũ trong kho; xác nhận nơi nộp hiện hành với cổng dịch vụ công của địa phương. Xem thêm /chu-de/bao-cao-lao-dong trên tainguyenluat.com.",
       "seed": [
         {
+          "key": "129/2025/ND-CP",
+          "dieu": "45,71"
+        },
+        {
           "key": "145/2020/ND-CP",
           "dieu": "4"
         },
         {
           "key": "07/2016/TT-BLDTBXH",
+          "dieu": "10"
+        },
+        {
+          "key": "39/2016/ND-CP",
+          "dieu": "24"
+        },
+        {
+          "key": "19/2016/TT-BYT",
           "dieu": "10"
         }
       ],
@@ -318,11 +377,19 @@
       ],
       "pass": "Mỗi thay đổi thực tế đã được đăng ký trong thời hạn tra được.",
       "fail": "Thay đổi thực tế quá hạn đăng ký.",
-      "unknown": "Nghị định sửa đổi mới (kho ghi 'chưa thấy văn bản làm hết hiệu lực') có thể đã đổi thời hạn: đọc văn bản sửa đổi cùng văn bản gốc.",
+      "unknown": "Nghị định 296/2026/NĐ-CP (từ 23-07-2026) đã sửa một số Điều của Nghị định 168/2025 về tạm ngừng và giải thể: đọc văn bản sửa đổi cùng văn bản gốc.",
       "seed": [
         {
           "key": "168/2025/ND-CP",
-          "dieu": "60,100,103,104"
+          "dieu": "60,64,100,103,104"
+        },
+        {
+          "key": "296/2026/ND-CP",
+          "dieu": "11,13,16"
+        },
+        {
+          "key": "59/2020/QH14",
+          "dieu": "30,31,208"
         }
       ],
       "seed_dated": "2026-12-08"

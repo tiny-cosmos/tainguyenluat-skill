@@ -1,5 +1,13 @@
 {
   "id": "website-audit",
+  "short": "Rà pháp lý website / app",
+  "who": "người tự làm website, app hay nền tảng đăng tin, bán hàng online",
+  "order": 1,
+  "summary": "Các việc cần kiểm: loại nền tảng, đăng ký với cơ quan quản lý, người bán, dữ liệu cá nhân, tiền và thuế.",
+  "related_topics": [
+    "tu-lam-website-app",
+    "thong-bao-website-ung-dung-thuong-mai-dien-tu"
+  ],
   "title": "Rà pháp lý một website / ứng dụng (lấy tình huống: nền tảng đăng tin trao đổi đồ cũ, chạy beta miễn phí)",
   "version": "0.1.0",
   "principle": "Checklist này KHÔNG chứa kết luận pháp lý. Nó chỉ nói (1) cần kiểm gì, (2) hỏi sản phẩm dữ kiện nào, (3) tra kho bằng truy vấn nào và mở văn bản nào để bắt đầu, (4) khi nào xếp Đạt / Chưa đạt / Chưa xác định. Nghĩa vụ cụ thể, số Điều, thời hạn đều phải đọc từ kho ở thời điểm chạy. Mục 'seed' là điểm xuất phát để tra, không phải căn cứ đã chốt: văn bản nào kho báo hết hiệu lực thì bỏ, đi tìm văn bản thay.",
@@ -12,7 +20,13 @@
         "trung-gian",
         "mang-xa-hoi",
         "tich-hop"
-      ]
+      ],
+      "value_labels": {
+        "truc-tiep": "Tự bán hàng",
+        "trung-gian": "Cho người khác đăng bán",
+        "mang-xa-hoi": "Mạng xã hội có bán hàng",
+        "tich-hop": "Tích hợp nhiều nền tảng"
+      }
     },
     {
       "id": "f_order",
@@ -20,7 +34,11 @@
       "values": [
         "co",
         "khong"
-      ]
+      ],
+      "value_labels": {
+        "co": "Có",
+        "khong": "Không"
+      }
     },
     {
       "id": "f_pay",
@@ -28,7 +46,11 @@
       "values": [
         "co",
         "khong"
-      ]
+      ],
+      "value_labels": {
+        "co": "Có",
+        "khong": "Không"
+      }
     },
     {
       "id": "f_entity",
@@ -37,7 +59,12 @@
         "ca-nhan",
         "ho-kinh-doanh",
         "cong-ty"
-      ]
+      ],
+      "value_labels": {
+        "ca-nhan": "Cá nhân",
+        "ho-kinh-doanh": "Hộ kinh doanh",
+        "cong-ty": "Công ty"
+      }
     },
     {
       "id": "f_fee",
@@ -46,7 +73,12 @@
         "co",
         "khong",
         "sap-thu"
-      ]
+      ],
+      "value_labels": {
+        "co": "Có",
+        "khong": "Không",
+        "sap-thu": "Sắp thu"
+      }
     },
     {
       "id": "f_data",
@@ -65,7 +97,12 @@
         "co",
         "khong",
         "khong-biet"
-      ]
+      ],
+      "value_labels": {
+        "co": "Có",
+        "khong": "Không",
+        "khong-biet": "Không biết"
+      }
     },
     {
       "id": "f_goods",
@@ -141,6 +178,10 @@
         {
           "key": "122/2025/QH15",
           "dieu": "1,2"
+        },
+        {
+          "key": "248/2026/ND-CP",
+          "dieu": "1,2"
         }
       ],
       "seed_dated": "2026-12-08"
@@ -180,8 +221,8 @@
         "điều kiện về quản lý và vận hành nền tảng thương mại điện tử trung gian"
       ],
       "pass": "Đã có xác nhận thông báo / đăng ký đúng loại (dẫn số xác nhận), hoặc sản phẩm chưa vận hành chính thức và đã lên lịch làm thủ tục trước ngày vận hành.",
-      "fail": "Sản phẩm đã vận hành (kể cả beta mở cho người ngoài) mà chưa có xác nhận, trong khi Điều tra được nói phải có trước khi vận hành.",
-      "unknown": "Chưa rõ beta có tính là vận hành không, hoặc chưa rõ loại nền tảng.",
+      "fail": "Sản phẩm đã vận hành mà chưa có xác nhận, trong khi Điều tra được nói phải có trước khi vận hành.",
+      "unknown": "Chưa rõ bản beta mở cho người ngoài có tính là vận hành không (văn bản đã đọc không nói riêng về beta), hoặc chưa rõ loại nền tảng.",
       "seed": [
         {
           "key": "122/2025/QH15",
@@ -189,7 +230,7 @@
         },
         {
           "key": "248/2026/ND-CP",
-          "dieu": "25,26,27,53"
+          "dieu": "23,24,25,26,27,53"
         }
       ],
       "seed_dated": "2026-12-08"
@@ -216,7 +257,7 @@
         },
         {
           "key": "122/2025/QH15",
-          "dieu": "15"
+          "dieu": "11,15"
         }
       ],
       "seed_dated": "2026-12-08"
@@ -224,7 +265,7 @@
     {
       "id": "W6",
       "group": "3. Người dùng và người bán",
-      "check": "Phải xác thực danh tính người bán trước khi cho đăng bán không; từ khi nào; xác thực kiểu gì?",
+      "check": "Phải xác thực danh tính người bán trước khi cho đăng bán không; xác thực tài khoản người dùng thế nào; từ khi nào?",
       "ask": [
         "f_model",
         "f_order",
@@ -237,7 +278,7 @@
       ],
       "pass": "Có cơ chế xác thực khớp phương thức mà Điều tra được chấp nhận, hoặc mốc áp dụng chưa tới và có kế hoạch.",
       "fail": "Mốc áp dụng đã tới mà sản phẩm cho bán không xác thực; hoặc mốc chưa tới nhưng sản phẩm chưa có kế hoạch (xếp Chưa đạt, ghi 'chưa tới hạn' kèm ngày).",
-      "unknown": "Mốc áp dụng chỉ thấy ở nguồn thứ cấp, không thấy trong văn bản kho. Ghi rõ nguồn.",
+      "unknown": "Chưa chốt được loại nền tảng ở W1, hoặc mốc áp dụng chỉ thấy ở nguồn ngoài kho. Ghi rõ nguồn, đừng đoán ngày.",
       "seed": [
         {
           "key": "122/2025/QH15",
@@ -245,7 +286,15 @@
         },
         {
           "key": "248/2026/ND-CP",
-          "dieu": "18"
+          "dieu": "18,52"
+        },
+        {
+          "key": "116/2025/QH15",
+          "dieu": "25"
+        },
+        {
+          "key": "333/2026/ND-CP",
+          "dieu": "16"
         }
       ],
       "seed_dated": "2026-12-08"
@@ -294,7 +343,7 @@
       "seed": [
         {
           "key": "122/2025/QH15",
-          "dieu": "17"
+          "dieu": "16,17"
         }
       ],
       "seed_dated": "2026-12-08"
@@ -340,7 +389,7 @@
       ],
       "pass": "Có biểu mẫu tin đăng và điều khoản người bán khớp từng thông tin bắt buộc tra được cho nhóm hàng của sản phẩm.",
       "fail": "Cho đăng nhóm hàng mà Điều tra được yêu cầu giấy tờ / thông tin riêng nhưng biểu mẫu không hỏi.",
-      "unknown": "Kho không có quy định riêng về hàng đã qua sử dụng. Đừng bịa; ghi 'kho chưa có'.",
+      "unknown": "Không tìm thấy quy định riêng về hàng đã qua sử dụng: ghi \"kho chưa thấy\", đừng bịa.",
       "seed": [
         {
           "key": "122/2025/QH15",
@@ -448,7 +497,7 @@
       "seed": [
         {
           "key": "91/2025/QH15",
-          "dieu": "2,24"
+          "dieu": "2,24,31"
         },
         {
           "key": "356/2025/ND-CP",
@@ -483,12 +532,16 @@
           "dieu": "20"
         },
         {
+          "key": "356/2025/ND-CP",
+          "dieu": "17,18"
+        },
+        {
           "key": "116/2025/QH15",
-          "dieu": "44"
+          "dieu": "25"
         },
         {
           "key": "333/2026/ND-CP",
-          "dieu": "19"
+          "dieu": "19,20"
         }
       ],
       "seed_dated": "2026-12-08"
@@ -514,8 +567,12 @@
           "dieu": "43,46"
         },
         {
+          "key": "68/2026/ND-CP",
+          "dieu": "11"
+        },
+        {
           "key": "248/2026/ND-CP",
-          "dieu": "26"
+          "dieu": "10"
         }
       ],
       "seed_dated": "2026-12-08"
