@@ -1,0 +1,109 @@
+{
+  "id": "solo-business",
+  "title": "Hộ kinh doanh / doanh nghiệp một người: đăng ký, thuế, kế toán, lao động",
+  "version": "0.1.0",
+  "principle": "Giống website-audit: checklist chỉ nói kiểm gì và tra ở đâu, KHÔNG chứa kết luận pháp lý. Cột 'procedures' trỏ tới dòng trong bảng thủ tục (procedures/*.json): dòng đó đã được kiểm với kho ngày ghi trong file, nhưng luật đổi thường xuyên nên khi chạy phải chạy lại `node scripts/verify-procedures.mjs` hoặc tra lại bằng 'start' / 'queries'.",
+  "facts": [
+    { "id": "f_form", "ask": "Hiện kinh doanh dưới hình thức nào, hay đang cân nhắc: cá nhân chưa đăng ký / hộ kinh doanh / công ty TNHH một thành viên / doanh nghiệp tư nhân?", "values": ["chua-dang-ky", "ho-kinh-doanh", "tnhh-mot-thanh-vien", "doanh-nghiep-tu-nhan"] },
+    { "id": "f_sector", "ask": "Ngành nghề chính; có thuộc ngành đầu tư kinh doanh có điều kiện (thực phẩm, thuốc, dịch vụ ăn uống, lưu trú...) không?", "values": [] },
+    { "id": "f_revenue", "ask": "Doanh thu năm gần nhất (hoặc dự kiến năm đầu) đại khái bao nhiêu?", "values": [] },
+    { "id": "f_staff", "ask": "Có thuê người không (đã có / sắp có / không), bao nhiêu người, loại hợp đồng?", "values": [] },
+    { "id": "f_online", "ask": "Có bán qua website / app / sàn không?", "values": ["co", "khong"] },
+    { "id": "f_province", "ask": "Tỉnh / thành nơi đặt địa điểm kinh doanh (ảnh hưởng nơi nộp hồ sơ, nhất là sau sáp nhập đơn vị hành chính)?", "values": [] }
+  ],
+  "steps": [
+    {
+      "id": "S1", "group": "1. Hình thức", "check": "Hình thức kinh doanh nào hợp tình huống; chuyển từ hộ lên công ty khi nào và thủ tục gì?",
+      "ask": ["f_form", "f_revenue", "f_staff"],
+      "queries": ["hộ kinh doanh chuyển đổi thành doanh nghiệp", "công ty trách nhiệm hữu hạn một thành viên chủ sở hữu chịu trách nhiệm trong phạm vi vốn điều lệ"],
+      "start": [{ "key": "168/2025/ND-CP", "dieu": "27" }, { "key": "59/2020/QH14", "dieu": "74" }],
+      "procedures": ["dk-01", "dk-02", "dk-06"],
+      "pass": "Lựa chọn được ghi kèm trách nhiệm tài sản của từng hình thức (trích Điều) và lý do theo dữ kiện (doanh thu, thuê người, rủi ro nợ).",
+      "fail": "Không dùng ở bước này.",
+      "unknown": "Thiếu dữ kiện doanh thu / kế hoạch thuê người. Đưa 2-3 phương án kèm đánh đổi, không chọn thay người dùng."
+    },
+    {
+      "id": "S2", "group": "1. Hình thức", "check": "Ngành nghề có thuộc nhóm đầu tư kinh doanh có điều kiện; cần giấy phép / điều kiện nào trước khi mở?",
+      "ask": ["f_sector"],
+      "queries": ["ngành nghề đầu tư kinh doanh có điều kiện danh mục", "điều kiện kinh doanh phải được đáp ứng trong suốt quá trình hoạt động"],
+      "start": [{ "key": "143/2025/QH15", "dieu": "7" }],
+      "pass": "Đã đối chiếu ngành nghề với danh mục trong văn bản đang hiệu lực và ghi giấy phép / điều kiện cần có (hoặc ghi 'không thuộc danh mục').",
+      "fail": "Ngành thuộc danh mục mà chưa có điều kiện / giấy phép tương ứng.",
+      "unknown": "Danh mục nằm ở phụ lục mà kho không tách thành Điều (hoặc kho chưa có). Ghi rõ và dẫn người dùng tra danh mục ở nguồn chính thức."
+    },
+    {
+      "id": "S3", "group": "2. Đăng ký", "check": "Nộp hồ sơ đăng ký ở đâu, thời hạn giải quyết, sửa hồ sơ trong bao lâu, góp vốn trong bao lâu?",
+      "ask": ["f_form", "f_province"],
+      "queries": ["cơ quan đăng ký kinh doanh cấp xã đăng ký hộ kinh doanh", "thời hạn góp vốn điều lệ công ty trách nhiệm hữu hạn một thành viên"],
+      "start": [{ "key": "168/2025/ND-CP", "dieu": "32,94" }, { "key": "59/2020/QH14", "dieu": "75" }],
+      "procedures": ["dk-01", "dk-02", "dk-03"],
+      "pass": "Có biên nhận / giấy chứng nhận đăng ký đúng loại hình, thông tin khớp thực tế.",
+      "fail": "Đang kinh doanh thường xuyên mà chưa đăng ký, hoặc thông tin đăng ký lệch thực tế quá hạn thay đổi.",
+      "unknown": "Nơi nộp cụ thể sau sáp nhập đơn vị hành chính: hỏi cổng dịch vụ công của tỉnh, đừng đoán tên cơ quan."
+    },
+    {
+      "id": "S4", "group": "3. Thuế và kế toán", "check": "Thuế của hộ kinh doanh / doanh nghiệp: ngưỡng, kê khai, lệ phí môn bài, hoá đơn, quyết toán?",
+      "ask": ["f_form", "f_revenue", "f_online"],
+      "queries": ["hộ kinh doanh cá nhân kinh doanh nộp thuế theo kê khai ngưỡng doanh thu", "hóa đơn điện tử của hộ kinh doanh", "lệ phí môn bài chấm dứt thu"],
+      "start": [{ "key": "198/2025/QH15", "dieu": "10" }, { "key": "68/2026/ND-CP", "dieu": "3,4,8" }, { "key": "254/2026/ND-CP", "dieu": "6" }, { "key": "141/2026/ND-CP", "dieu": "1" }],
+      "procedures": ["th-01", "th-02", "th-03", "th-04"],
+      "pass": "Mỗi nghĩa vụ thuế tra được đều có hạn, kênh nộp và người phụ trách; ngưỡng áp dụng đã đối chiếu với doanh thu thật.",
+      "fail": "Có doanh thu vượt ngưỡng mà chưa làm nghĩa vụ tương ứng.",
+      "unknown": "Kho có thể ghi nghị định thuế 'hết hiệu lực một phần' mà không nói phần nào, hoặc văn bản gốc chưa gộp sửa đổi (ví dụ ngưỡng đã được nghị định khác sửa). Đọc cả văn bản sửa đổi và ghi rõ."
+    },
+    {
+      "id": "S5", "group": "3. Thuế và kế toán", "check": "Chế độ kế toán nào áp dụng cho quy mô và hình thức này; ai làm sổ sách?",
+      "ask": ["f_form", "f_revenue"],
+      "queries": ["chế độ kế toán doanh nghiệp siêu nhỏ", "chế độ kế toán áp dụng cho hộ kinh doanh"],
+      "start": [{ "key": "99/2025/TT-BTC", "dieu": "2" }, { "key": "58/2026/TT-BTC", "dieu": "2,4" }],
+      "procedures": ["kt-01"],
+      "pass": "Chế độ được chọn khớp điều kiện áp dụng tra được, có sổ sách / người phụ trách.",
+      "fail": "Không áp dụng chế độ nào hoặc áp dụng sai đối tượng.",
+      "unknown": "Mốc áp dụng theo năm tài chính: hỏi năm tài chính của đơn vị rồi mới chốt."
+    },
+    {
+      "id": "S6", "group": "4. Bán online", "check": "Bán qua website / app riêng: có phải thông báo / đăng ký với Bộ Công Thương không?",
+      "ask": ["f_online", "f_form"],
+      "queries": ["thông báo nền tảng thương mại điện tử kinh doanh trực tiếp có chức năng đặt hàng trực tuyến"],
+      "start": [{ "key": "122/2025/QH15", "dieu": "14" }, { "key": "248/2026/ND-CP", "dieu": "23,24" }],
+      "procedures": ["tm-01"],
+      "pass": "Không có chức năng đặt hàng trực tuyến trên nền tảng riêng (nêu rõ), hoặc đã có xác nhận thông báo.",
+      "fail": "Có chức năng đặt hàng trực tuyến mà chưa thông báo.",
+      "unknown": "Bán qua sàn của người khác: nghĩa vụ phía người bán nằm ở Điều khác (người bán trên nền tảng). Tra thêm, đừng dùng cùng kết luận với nền tảng riêng."
+    },
+    {
+      "id": "S7", "group": "5. Lao động và bảo hiểm", "check": "Thuê người đầu tiên: hợp đồng, thử việc, nội quy, thang bảng lương, khai trình, đăng ký bảo hiểm xã hội?",
+      "ask": ["f_staff"],
+      "queries": ["hợp đồng lao động phải được giao kết bằng văn bản", "đăng ký tham gia bảo hiểm xã hội bắt buộc thời hạn", "khai trình việc sử dụng lao động"],
+      "start": [{ "key": "45/2019/QH14", "dieu": "14,24,25,118,93" }, { "key": "41/2024/QH15", "dieu": "27,28" }],
+      "procedures": ["ld-01", "ld-03", "ld-04", "ld-05", "ld-06", "bh-01"],
+      "pass": "Từng người lao động có hợp đồng đúng hình thức và đã đăng ký bảo hiểm trong thời hạn tra được; nội quy / thang bảng lương có khi ngưỡng số lao động tra được đã tới.",
+      "fail": "Có người làm việc mà thiếu hợp đồng / đăng ký bảo hiểm theo Điều tra được.",
+      "unknown": "Chưa rõ quan hệ làm việc là lao động hay dịch vụ / cộng tác viên: đó là câu hỏi dữ kiện, không phải câu hỏi tra luật."
+    },
+    {
+      "id": "S8", "group": "5. Lao động và bảo hiểm", "check": "Báo cáo định kỳ về lao động và an toàn lao động: loại nào, hạn nào, nộp ở đâu?",
+      "ask": ["f_staff"],
+      "queries": ["báo cáo định kỳ tình hình thay đổi lao động trước ngày 05 tháng 6", "báo cáo công tác an toàn vệ sinh lao động hằng năm"],
+      "start": [{ "key": "145/2020/ND-CP", "dieu": "4" }, { "key": "07/2016/TT-BLDTBXH", "dieu": "10" }],
+      "procedures": ["ld-02", "an-01", "an-02", "an-05"],
+      "pass": "Lịch báo cáo được lập từ các Điều tra được và có người phụ trách.",
+      "fail": "Quá hạn một báo cáo tra được.",
+      "unknown": "Nhiều văn bản báo cáo ghi tên cơ quan cũ trong kho; xác nhận nơi nộp hiện hành với cổng dịch vụ công của địa phương. Xem thêm /chu-de/bao-cao-lao-dong trên tainguyenluat.com."
+    },
+    {
+      "id": "S9", "group": "6. Thay đổi và chấm dứt", "check": "Đổi địa chỉ / ngành / chủ hộ; tạm ngừng; giải thể: báo ai, trước / trong bao lâu?",
+      "ask": ["f_form"],
+      "queries": ["tạm ngừng kinh doanh thông báo trước", "giải thể doanh nghiệp thanh toán nợ chấm dứt hoạt động hộ kinh doanh"],
+      "start": [{ "key": "168/2025/ND-CP", "dieu": "60,100,103,104" }],
+      "procedures": ["dk-03", "dk-04", "dk-05"],
+      "pass": "Mỗi thay đổi thực tế đã được đăng ký trong thời hạn tra được.",
+      "fail": "Thay đổi thực tế quá hạn đăng ký.",
+      "unknown": "Nghị định sửa đổi mới (kho ghi 'chưa thấy văn bản làm hết hiệu lực') có thể đã đổi thời hạn: đọc văn bản sửa đổi cùng văn bản gốc."
+    }
+  ],
+  "report": {
+    "columns": ["#", "Việc cần kiểm", "Kết quả (Đạt / Chưa đạt / Chưa xác định / Không áp dụng)", "Căn cứ (số hiệu, Điều, tình trạng hiệu lực, link)", "Việc cần làm / hạn"],
+    "rule": "Giống website-audit."
+  }
+}

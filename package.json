@@ -1,0 +1,14 @@
+{
+  "name": "tainguyenluat-skill",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Skill tra luật Việt Nam thật (tainguyenluat.com) kèm workflow rà soát và bảng thủ tục",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "verify": "node scripts/verify-procedures.mjs procedures/dang-ky-thue-ke-toan.json procedures/lao-dong-bao-hiem.json",
+    "render": "node scripts/render-procedures.mjs",
+    "example": "node scripts/run-workflow.mjs workflows/website-audit.json --facts examples/website-audit/facts.json --out examples/website-audit/run"
+  },
+  "license": "MIT"
+}

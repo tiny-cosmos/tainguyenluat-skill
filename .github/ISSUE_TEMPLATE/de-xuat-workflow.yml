@@ -1,0 +1,31 @@
+name: Đề nghị workflow hoặc thủ tục mới
+description: Một quy trình rà soát hoặc một thủ tục nên có trong skill.
+title: "[workflow] "
+labels: ["de-xuat"]
+body:
+  - type: textarea
+    id: tinhhuong
+    attributes:
+      label: Tình huống
+      description: Ai (hộ kinh doanh, startup, kế toán, dev...) cần rà cái gì, vào lúc nào.
+    validations:
+      required: true
+  - type: textarea
+    id: viec
+    attributes:
+      label: Các việc cần kiểm (danh sách)
+      description: Mỗi việc một dòng. Chỉ nêu việc cần kiểm, đừng nêu kết luận pháp lý: kết luận lấy từ kho lúc chạy.
+    validations:
+      required: true
+  - type: textarea
+    id: vanban
+    attributes:
+      label: Văn bản dự kiến phải tra (nếu biết)
+      description: Số hiệu hoặc chủ đề. Không biết thì bỏ trống.
+  - type: checkboxes
+    id: cam
+    attributes:
+      label: Xác nhận
+      options:
+        - label: Tôi không dán nội dung có bản quyền của người khác; nếu lấy ý từ skill khác, tôi ghi nguồn.
+          required: true

@@ -1,0 +1,45 @@
+name: Báo sai dữ liệu luật hoặc dòng thủ tục
+description: Kho trả sai tình trạng hiệu lực, thiếu văn bản, tách sai Điều; hoặc một dòng trong bảng thủ tục không còn đúng.
+title: "[dữ liệu] "
+labels: ["du-lieu"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Skill không chứa điều luật, nó đọc từ kho tainguyenluat.com. Issue này giúp tìm ra chỗ kho hoặc dòng thủ tục sai. Hãy dán lệnh tái hiện được (ví dụ `node scripts/tnl-cli.mjs fetch 122/2025/QH15 14`). Đừng nộp thông tin cá nhân hay hồ sơ thật của doanh nghiệp.
+  - type: dropdown
+    id: loai
+    attributes:
+      label: Loại lỗi
+      options:
+        - Tình trạng hiệu lực sai (còn / hết / một phần / chưa có)
+        - Kho thiếu văn bản
+        - Văn bản gốc chưa gộp văn bản sửa đổi
+        - Điều bị tách sai hoặc thiếu nội dung
+        - Truy vấn tìm không ra Điều đúng
+        - Dòng trong bảng thủ tục sai hoặc lỗi thời
+        - Workflow hỏi hoặc kiểm sai
+        - Khác
+    validations:
+      required: true
+  - type: input
+    id: vanban
+    attributes:
+      label: Số hiệu văn bản (và Điều)
+      placeholder: "ví dụ 248/2026/NĐ-CP, Điều 52 khoản 2"
+    validations:
+      required: true
+  - type: textarea
+    id: thay
+    attributes:
+      label: Skill / kho trả gì
+      description: Dán đầu ra (status, trích đoạn) hoặc mã dòng thủ tục (ví dụ dk-02).
+    validations:
+      required: true
+  - type: textarea
+    id: dung
+    attributes:
+      label: Theo bạn đúng là gì, nguồn nào
+      description: Link văn bản chính thức (vbpl.vn, congbao.chinhphu.vn, trang của bộ). Ưu tiên bản gốc, không dùng bài báo.
+    validations:
+      required: true

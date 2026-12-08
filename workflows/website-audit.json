@@ -1,0 +1,541 @@
+{
+  "id": "website-audit",
+  "title": "Rà pháp lý một website / ứng dụng (lấy tình huống: nền tảng đăng tin trao đổi đồ cũ, chạy beta miễn phí)",
+  "version": "0.1.0",
+  "principle": "Checklist này KHÔNG chứa kết luận pháp lý. Nó chỉ nói (1) cần kiểm gì, (2) hỏi sản phẩm dữ kiện nào, (3) tra kho bằng truy vấn nào và mở văn bản nào để bắt đầu, (4) khi nào xếp Đạt / Chưa đạt / Chưa xác định. Nghĩa vụ cụ thể, số Điều, thời hạn đều phải đọc từ kho ở thời điểm chạy. Cột 'start' là điểm xuất phát để tra, không phải căn cứ đã chốt: văn bản nào kho báo hết hiệu lực thì bỏ, đi tìm văn bản thay.",
+  "facts": [
+    {
+      "id": "f_model",
+      "ask": "Mô hình: tự bán hàng / cho người khác đăng bán (trung gian) / mạng xã hội có bán hàng / tích hợp nhiều nền tảng?",
+      "values": [
+        "truc-tiep",
+        "trung-gian",
+        "mang-xa-hoi",
+        "tich-hop"
+      ]
+    },
+    {
+      "id": "f_order",
+      "ask": "Có chức năng đặt hàng trực tuyến (hai bên chốt đơn / giao kết hợp đồng ngay trên nền tảng) không?",
+      "values": [
+        "co",
+        "khong"
+      ]
+    },
+    {
+      "id": "f_pay",
+      "ask": "Nền tảng có giữ tiền / thu hộ tiền của người bán không?",
+      "values": [
+        "co",
+        "khong"
+      ]
+    },
+    {
+      "id": "f_entity",
+      "ask": "Chủ quản hiện là ai: cá nhân / hộ kinh doanh / công ty?",
+      "values": [
+        "ca-nhan",
+        "ho-kinh-doanh",
+        "cong-ty"
+      ]
+    },
+    {
+      "id": "f_fee",
+      "ask": "Có thu phí (đăng tin, hoa hồng, quảng cáo) không, kể cả sắp thu?",
+      "values": [
+        "co",
+        "khong",
+        "sap-thu"
+      ]
+    },
+    {
+      "id": "f_data",
+      "ask": "Thu những dữ liệu cá nhân nào (SĐT, email, CCCD, ảnh khuôn mặt, vị trí, địa chỉ giao hàng)?",
+      "values": []
+    },
+    {
+      "id": "f_server",
+      "ask": "Máy chủ, nhà cung cấp đám mây, công cụ phân tích đặt ở nước nào?",
+      "values": []
+    },
+    {
+      "id": "f_kids",
+      "ask": "Có cho người dưới 18 tuổi dùng không, có hỏi tuổi không?",
+      "values": [
+        "co",
+        "khong",
+        "khong-biet"
+      ]
+    },
+    {
+      "id": "f_goods",
+      "ask": "Nhóm hàng cho phép đăng (đồ điện tử, xe, đồ gia dụng, thuốc, vũ khí, hàng cấm bị chặn thế nào)?",
+      "values": []
+    },
+    {
+      "id": "f_scale",
+      "ask": "Quy mô: số người dùng đăng ký, số tin/tháng?",
+      "values": []
+    },
+    {
+      "id": "f_policy",
+      "ask": "Đã có chính sách bảo mật / điều khoản sử dụng chưa; nội dung gồm gì?",
+      "values": []
+    },
+    {
+      "id": "f_kyc",
+      "ask": "Đăng ký tài khoản thế nào (email, OTP số điện thoại, giấy tờ tuỳ thân)? Có xác thực danh tính người bán không?",
+      "values": []
+    },
+    {
+      "id": "f_complaint",
+      "ask": "Người dùng gửi phản ánh / khiếu nại bằng cách nào; có công bố quy trình và thời hạn phản hồi không?",
+      "values": []
+    },
+    {
+      "id": "f_retention",
+      "ask": "Tin đăng và dữ liệu giao dịch được lưu bao lâu; có tự xoá không?",
+      "values": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "W1",
+      "group": "1. Phân loại",
+      "check": "Mình thuộc loại nền tảng thương mại điện tử nào (quyết định mọi nghĩa vụ phía sau)?",
+      "ask": [
+        "f_model",
+        "f_order",
+        "f_pay"
+      ],
+      "queries": [
+        "nền tảng thương mại điện tử trung gian là nền tảng cho phép tổ chức cá nhân khác đăng ký tài khoản bán hàng"
+      ],
+      "start": [
+        {
+          "key": "122/2025/QH15",
+          "dieu": "3"
+        }
+      ],
+      "pass": "Gán được đúng một loại, trích định nghĩa của loại đó từ Điều đã tra, và nêu chức năng nào của sản phẩm khớp với từng yếu tố trong định nghĩa.",
+      "fail": "Không dùng ở bước này (phân loại chỉ có Đạt hoặc Chưa xác định).",
+      "unknown": "Dữ kiện về chức năng đặt hàng / liên lạc / thanh toán chưa rõ, hoặc sản phẩm khớp hai loại. Ghi loại có thể có và hỏi thêm."
+    },
+    {
+      "id": "W2",
+      "group": "1. Phân loại",
+      "check": "Chạy beta, miễn phí, không thu phí có nằm ngoài luật không?",
+      "ask": [
+        "f_fee",
+        "f_scale"
+      ],
+      "queries": [
+        "phạm vi điều chỉnh hoạt động thương mại điện tử tổ chức cá nhân tham gia",
+        "nền tảng thương mại điện tử không thu phí miễn đăng ký thử nghiệm"
+      ],
+      "start": [
+        {
+          "key": "122/2025/QH15",
+          "dieu": "1,2"
+        }
+      ],
+      "pass": "Tìm thấy Điều quy định ngưỡng hoặc ngoại lệ về phí / thử nghiệm / quy mô, và sản phẩm nằm đúng trong ngoại lệ đó.",
+      "fail": "Điều tra được nói rõ sản phẩm thuộc phạm vi áp dụng (ví dụ áp dụng cho mọi tổ chức, cá nhân tham gia hoạt động) và không có ngoại lệ nào khớp.",
+      "unknown": "Không tìm thấy Điều nào nói về miễn phí / thử nghiệm. Đừng suy 'không thấy thì được miễn'; ghi 'Chưa xác định' kèm các Điều đã đọc."
+    },
+    {
+      "id": "W3",
+      "group": "2. Tư cách và đăng ký",
+      "check": "Chủ quản có phải đứng tên pháp nhân (công ty) để vận hành loại nền tảng này không?",
+      "ask": [
+        "f_entity",
+        "f_model"
+      ],
+      "queries": [
+        "chủ quản nền tảng thương mại điện tử là pháp nhân được thành lập theo quy định của pháp luật"
+      ],
+      "start": [
+        {
+          "key": "122/2025/QH15",
+          "dieu": "14"
+        }
+      ],
+      "pass": "Điều áp dụng cho loại nền tảng của sản phẩm không đòi pháp nhân, hoặc chủ quản hiện đã là pháp nhân.",
+      "fail": "Điều áp dụng cho loại nền tảng của sản phẩm đòi pháp nhân mà chủ quản đang là cá nhân hoặc hộ kinh doanh.",
+      "unknown": "Chưa chốt được loại nền tảng ở W1."
+    },
+    {
+      "id": "W4",
+      "group": "2. Tư cách và đăng ký",
+      "check": "Phải thông báo hay đăng ký với cơ quan quản lý; trước khi vận hành hay sau; hồ sơ gồm gì; có điều kiện về nhân sự, đề án không?",
+      "ask": [
+        "f_model",
+        "f_order"
+      ],
+      "queries": [
+        "hồ sơ đăng ký nền tảng thương mại điện tử trung gian",
+        "điều kiện về quản lý và vận hành nền tảng thương mại điện tử trung gian"
+      ],
+      "start": [
+        {
+          "key": "122/2025/QH15",
+          "dieu": "14,41"
+        },
+        {
+          "key": "248/2026/ND-CP",
+          "dieu": "25,26,27,53"
+        }
+      ],
+      "pass": "Đã có xác nhận thông báo / đăng ký đúng loại (dẫn số xác nhận), hoặc sản phẩm chưa vận hành chính thức và đã lên lịch làm thủ tục trước ngày vận hành.",
+      "fail": "Sản phẩm đã vận hành (kể cả beta mở cho người ngoài) mà chưa có xác nhận, trong khi Điều tra được nói phải có trước khi vận hành.",
+      "unknown": "Chưa rõ beta có tính là vận hành không, hoặc chưa rõ loại nền tảng."
+    },
+    {
+      "id": "W5",
+      "group": "2. Tư cách và đăng ký",
+      "check": "Trên nền tảng đã công khai những thông tin mà luật yêu cầu chưa (chủ quản, quyền nghĩa vụ các bên, cách khiếu nại, chính sách bảo mật...)?",
+      "ask": [
+        "f_model",
+        "f_policy"
+      ],
+      "queries": [
+        "thông tin về chủ quản nền tảng thương mại điện tử công khai",
+        "chính sách bảo mật quyền và nghĩa vụ của các bên phương thức tiếp nhận khiếu nại"
+      ],
+      "start": [
+        {
+          "key": "248/2026/ND-CP",
+          "dieu": "4,5,6,7"
+        },
+        {
+          "key": "122/2025/QH15",
+          "dieu": "15"
+        }
+      ],
+      "pass": "Mỗi mục công khai tra được đều có trang / đoạn tương ứng trên sản phẩm (dẫn URL hoặc ảnh chụp), đặt ở chỗ dễ thấy.",
+      "fail": "Có mục công khai mà sản phẩm chưa có.",
+      "unknown": "Không có quyền xem sản phẩm thật hoặc chưa quét được trang chính sách."
+    },
+    {
+      "id": "W6",
+      "group": "3. Người dùng và người bán",
+      "check": "Phải xác thực danh tính người bán trước khi cho đăng bán không; từ khi nào; xác thực kiểu gì?",
+      "ask": [
+        "f_model",
+        "f_order",
+        "f_kyc"
+      ],
+      "queries": [
+        "xác thực điện tử danh tính người bán trước khi cho phép bán hàng",
+        "thời điểm áp dụng xác thực điện tử người bán nền tảng thương mại điện tử"
+      ],
+      "start": [
+        {
+          "key": "122/2025/QH15",
+          "dieu": "17"
+        },
+        {
+          "key": "248/2026/ND-CP",
+          "dieu": "18"
+        }
+      ],
+      "pass": "Có cơ chế xác thực khớp phương thức mà Điều tra được chấp nhận, hoặc mốc áp dụng chưa tới và có kế hoạch.",
+      "fail": "Mốc áp dụng đã tới mà sản phẩm cho bán không xác thực; hoặc mốc chưa tới nhưng sản phẩm chưa có kế hoạch (xếp Chưa đạt, ghi 'chưa tới hạn' kèm ngày).",
+      "unknown": "Mốc áp dụng chỉ thấy ở nguồn thứ cấp, không thấy trong văn bản kho. Ghi rõ."
+    },
+    {
+      "id": "W7",
+      "group": "3. Người dùng và người bán",
+      "check": "Có kiểm duyệt, gỡ bỏ tin đăng hàng cấm / hàng giả / hàng vi phạm không; kịp thời hạn nào khi cơ quan yêu cầu?",
+      "ask": [
+        "f_goods"
+      ],
+      "queries": [
+        "kiểm duyệt nội dung thông tin về hàng hóa trước khi hiển thị trên nền tảng",
+        "ngăn chặn gỡ bỏ thông tin hàng hóa vi phạm pháp luật nền tảng thương mại điện tử",
+        "các hành vi bị cấm trong hoạt động thương mại điện tử"
+      ],
+      "start": [
+        {
+          "key": "122/2025/QH15",
+          "dieu": "6,17"
+        },
+        {
+          "key": "248/2026/ND-CP",
+          "dieu": "21"
+        }
+      ],
+      "pass": "Có quy trình (tự động hoặc người) khớp từng nghĩa vụ tra được, có cách gỡ khi cơ quan yêu cầu.",
+      "fail": "Cho đăng tự do không kiểm / không có cách gỡ, trong khi Điều tra được yêu cầu.",
+      "unknown": "Nghĩa vụ phụ thuộc loại nền tảng hoặc quy mô (ví dụ 'nền tảng số lớn') chưa xác định được."
+    },
+    {
+      "id": "W8",
+      "group": "3. Người dùng và người bán",
+      "check": "Phải lưu thông tin tin đăng và giao dịch bao lâu; có công cụ cho người bán tải dữ liệu không?",
+      "ask": [
+        "f_order",
+        "f_retention"
+      ],
+      "queries": [
+        "bảo đảm khả năng truy cập thông tin dữ liệu về hàng hóa đã đăng tải trong thời gian ít nhất"
+      ],
+      "start": [
+        {
+          "key": "122/2025/QH15",
+          "dieu": "17"
+        }
+      ],
+      "pass": "Thời gian lưu thực tế của hệ thống không ngắn hơn mức Điều tra được cho đúng loại tin / hợp đồng.",
+      "fail": "Có cơ chế tự xoá sớm hơn mức Điều tra được.",
+      "unknown": "Chưa biết hệ thống lưu / xoá thế nào."
+    },
+    {
+      "id": "W9",
+      "group": "3. Người dùng và người bán",
+      "check": "Người mua / người bán gửi phản ánh, khiếu nại ở đâu; nền tảng phải làm gì khi có tranh chấp?",
+      "ask": [
+        "f_order",
+        "f_scale",
+        "f_complaint"
+      ],
+      "queries": [
+        "phương thức tiếp nhận và giải quyết phản ánh yêu cầu khiếu nại",
+        "hệ thống tiếp nhận giải quyết phản ánh khiếu nại trực tuyến trên nền tảng"
+      ],
+      "start": [
+        {
+          "key": "248/2026/ND-CP",
+          "dieu": "7,18"
+        },
+        {
+          "key": "122/2025/QH15",
+          "dieu": "17"
+        }
+      ],
+      "pass": "Có kênh tiếp nhận công khai đúng hình thức tra được và có quy trình xử lý.",
+      "fail": "Không có kênh, hoặc chỉ có kênh mà Điều tra được không chấp nhận.",
+      "unknown": "Nghĩa vụ (hệ thống trực tuyến, người giám sát) gắn với 'nền tảng số lớn' hoặc có chức năng đặt hàng: chưa xác định sản phẩm có thuộc không."
+    },
+    {
+      "id": "W10",
+      "group": "3. Người dùng và người bán",
+      "check": "Hàng đã qua sử dụng, hàng kinh doanh có điều kiện, nhãn hàng, an toàn sản phẩm: người bán và nền tảng phải công khai / bảo đảm gì?",
+      "ask": [
+        "f_goods"
+      ],
+      "queries": [
+        "người bán trên nền tảng thương mại điện tử công khai thông tin nhãn hàng hóa",
+        "bảo đảm chất lượng hàng hóa kinh doanh trên nền tảng số"
+      ],
+      "start": [
+        {
+          "key": "122/2025/QH15",
+          "dieu": "21"
+        },
+        {
+          "key": "37/2026/ND-CP",
+          "dieu": "41"
+        }
+      ],
+      "pass": "Có biểu mẫu tin đăng và điều khoản người bán khớp từng thông tin bắt buộc tra được cho nhóm hàng của sản phẩm.",
+      "fail": "Cho đăng nhóm hàng mà Điều tra được yêu cầu giấy tờ / thông tin riêng nhưng biểu mẫu không hỏi.",
+      "unknown": "Kho không có quy định riêng về hàng đã qua sử dụng. Đừng bịa; ghi 'kho chưa có'."
+    },
+    {
+      "id": "W11",
+      "group": "4. Dữ liệu cá nhân",
+      "check": "Mỗi lần thu dữ liệu có cơ sở hợp pháp chưa; nếu dựa vào đồng ý thì đồng ý có đúng hình thức không?",
+      "ask": [
+        "f_data"
+      ],
+      "queries": [
+        "sự đồng ý của chủ thể dữ liệu cá nhân điều kiện có hiệu lực",
+        "xử lý dữ liệu cá nhân không cần sự đồng ý của chủ thể dữ liệu"
+      ],
+      "start": [
+        {
+          "key": "91/2025/QH15",
+          "dieu": "9,19"
+        }
+      ],
+      "pass": "Với từng loại dữ liệu ở f_data có nêu cơ sở xử lý và, nếu là đồng ý, giao diện xin đồng ý khớp các điều kiện tra được.",
+      "fail": "Có loại dữ liệu thu mà không có cơ sở nào, hoặc đồng ý kiểu mà Điều tra được nói không được coi là đồng ý.",
+      "unknown": "Chưa biết luồng thu dữ liệu thật (cần quét code hoặc hỏi sản phẩm)."
+    },
+    {
+      "id": "W12",
+      "group": "4. Dữ liệu cá nhân",
+      "check": "Chính sách bảo mật / thông báo xử lý dữ liệu có đủ nội dung; người dùng thực hiện được quyền (xem, sửa, xoá, rút đồng ý) ở đâu?",
+      "ask": [
+        "f_data",
+        "f_policy"
+      ],
+      "queries": [
+        "quyền của chủ thể dữ liệu cá nhân yêu cầu xóa rút lại sự đồng ý",
+        "chính sách bảo mật nội dung thông báo xử lý dữ liệu cá nhân"
+      ],
+      "start": [
+        {
+          "key": "91/2025/QH15",
+          "dieu": "4,10"
+        },
+        {
+          "key": "248/2026/ND-CP",
+          "dieu": "5"
+        }
+      ],
+      "pass": "Có chính sách và kênh thực hiện quyền, nội dung khớp danh mục tra được.",
+      "fail": "Thiếu chính sách hoặc thiếu kênh thực hiện quyền.",
+      "unknown": "Chưa có bản chính sách để đối chiếu."
+    },
+    {
+      "id": "W13",
+      "group": "4. Dữ liệu cá nhân",
+      "check": "Có phải lập hồ sơ đánh giá tác động, chỉ định nhân sự bảo vệ dữ liệu; đơn vị nhỏ / mới thành lập có được miễn tạm thời không?",
+      "ask": [
+        "f_entity",
+        "f_scale",
+        "f_data"
+      ],
+      "queries": [
+        "đánh giá tác động xử lý dữ liệu cá nhân",
+        "doanh nghiệp nhỏ doanh nghiệp khởi nghiệp được miễn nghĩa vụ bảo vệ dữ liệu cá nhân"
+      ],
+      "start": [
+        {
+          "key": "91/2025/QH15",
+          "dieu": "21,33,38"
+        },
+        {
+          "key": "356/2025/ND-CP",
+          "dieu": "19"
+        }
+      ],
+      "pass": "Điều kiện miễn tra được đang thoả (dẫn từng điều kiện và dữ kiện chứng minh), hoặc đã có hồ sơ / nhân sự đúng yêu cầu.",
+      "fail": "Không thoả điều kiện miễn mà chưa có hồ sơ / nhân sự.",
+      "unknown": "Điều kiện miễn cần dữ kiện (doanh thu, số lao động, loại dữ liệu) mà sản phẩm chưa cung cấp."
+    },
+    {
+      "id": "W14",
+      "group": "4. Dữ liệu cá nhân",
+      "check": "Có dữ liệu nhạy cảm (CCCD, khuôn mặt, vị trí) hoặc dữ liệu trẻ em không; xử lý đặc biệt ra sao?",
+      "ask": [
+        "f_data",
+        "f_kids"
+      ],
+      "queries": [
+        "dữ liệu cá nhân nhạy cảm danh mục",
+        "bảo vệ dữ liệu cá nhân của trẻ em người dưới 16 tuổi đồng ý của cha mẹ"
+      ],
+      "start": [
+        {
+          "key": "91/2025/QH15",
+          "dieu": "2,24"
+        },
+        {
+          "key": "356/2025/ND-CP",
+          "dieu": "4"
+        },
+        {
+          "key": "330/2026/ND-CP",
+          "dieu": "60"
+        }
+      ],
+      "pass": "Không thu dữ liệu thuộc danh mục, hoặc có biện pháp riêng đúng theo Điều tra được.",
+      "fail": "Thu dữ liệu thuộc danh mục / của trẻ em mà không có biện pháp riêng.",
+      "unknown": "Chưa biết sản phẩm có thu không, hoặc không xác định được tuổi người dùng."
+    },
+    {
+      "id": "W15",
+      "group": "4. Dữ liệu cá nhân",
+      "check": "Máy chủ / đám mây / công cụ phân tích đặt ngoài Việt Nam: (a) có phải lập hồ sơ chuyển dữ liệu ra nước ngoài không; (b) có phải lưu dữ liệu trong nước không? Chấm riêng hai phần.",
+      "ask": [
+        "f_server",
+        "f_scale"
+      ],
+      "queries": [
+        "chuyển dữ liệu cá nhân xuyên biên giới hồ sơ đánh giá tác động",
+        "lưu trữ dữ liệu tại Việt Nam doanh nghiệp trong nước điều kiện yêu cầu"
+      ],
+      "start": [
+        {
+          "key": "91/2025/QH15",
+          "dieu": "20"
+        },
+        {
+          "key": "116/2025/QH15",
+          "dieu": "44"
+        },
+        {
+          "key": "333/2026/ND-CP",
+          "dieu": "19"
+        }
+      ],
+      "pass": "Không có luồng dữ liệu ra nước ngoài, hoặc có hồ sơ đúng yêu cầu; hoặc nghĩa vụ lưu trữ tại Việt Nam tra được không áp cho đối tượng như sản phẩm.",
+      "fail": "Có luồng dữ liệu ra nước ngoài mà chưa có hồ sơ theo Điều tra được.",
+      "unknown": "Quan hệ giữa nghị định cũ về lưu trữ dữ liệu và luật mới chưa rõ trong kho (kho có thể vẫn ghi nghị định cũ 'còn hiệu lực' dù luật mẹ đã hết). Ghi cả hai, đừng chốt."
+    },
+    {
+      "id": "W16",
+      "group": "5. Tiền và thuế",
+      "check": "Nếu nền tảng thu hộ / giữ tiền: cơ chế đối soát, hợp đồng với người bán; nghĩa vụ khấu trừ, kê khai thuế thay người bán cá nhân?",
+      "ask": [
+        "f_pay",
+        "f_order"
+      ],
+      "queries": [
+        "chủ quản nền tảng thương mại điện tử khấu trừ nộp thay thuế đối với cá nhân kinh doanh",
+        "giữ tiền của người bán đối soát thanh toán nền tảng thương mại điện tử"
+      ],
+      "start": [
+        {
+          "key": "252/2026/ND-CP",
+          "dieu": "43,46"
+        },
+        {
+          "key": "248/2026/ND-CP",
+          "dieu": "26"
+        }
+      ],
+      "pass": "Không giữ tiền / không thu hộ (và nêu rõ), hoặc có cơ chế và đăng ký thuế đúng theo Điều tra được.",
+      "fail": "Có thu hộ mà chưa có cơ chế theo Điều tra được.",
+      "unknown": "Chưa biết sản phẩm có thu hộ không."
+    },
+    {
+      "id": "W17",
+      "group": "6. Tham chiếu mức phạt (chỉ khi hỏi)",
+      "check": "Nếu vi phạm một mục ở trên thì bị xử phạt theo văn bản nào, mức nào, áp cho cá nhân hay tổ chức?",
+      "ask": [
+        "f_entity"
+      ],
+      "queries": [
+        "xử phạt vi phạm hành chính thiết lập website ứng dụng thương mại điện tử",
+        "mức phạt tiền đối với tổ chức gấp hai lần cá nhân vi phạm hành chính"
+      ],
+      "start": [
+        {
+          "key": "98/2020/ND-CP",
+          "dieu": "62"
+        },
+        {
+          "key": "330/2026/ND-CP",
+          "dieu": "2,7"
+        }
+      ],
+      "pass": "Không dùng ở bước này (mức phạt chỉ ghi khi đã đọc đúng Điều và đúng chủ thể).",
+      "fail": "Không dùng ở bước này.",
+      "unknown": "Nghị định xử phạt cho thương mại điện tử theo luật mới có thể chưa có trong kho; nếu vậy ghi 'kho chưa có nghị định xử phạt tương ứng' và đừng nêu số tiền."
+    }
+  ],
+  "report": {
+    "columns": [
+      "#",
+      "Việc cần kiểm",
+      "Kết quả (Đạt / Chưa đạt / Chưa xác định / Không áp dụng)",
+      "Căn cứ (số hiệu, Điều, tình trạng hiệu lực, link)",
+      "Việc cần làm"
+    ],
+    "rule": "Mỗi dòng 'Chưa đạt' hoặc 'Đạt' phải có ít nhất một căn cứ đã đọc toàn văn Điều. Không có căn cứ ⇒ chỉ được ghi 'Chưa xác định'."
+  }
+}

@@ -1,0 +1,18 @@
+name: verify-procedures
+# Kiểm hằng tuần: mọi căn cứ trong bảng thủ tục còn khớp kho tainguyenluat.com không.
+# Đỏ = luật hoặc kho đã đổi; mở issue "Báo sai dữ liệu" hoặc sửa dòng tương ứng.
+on:
+  schedule:
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
+  pull_request:
+    paths: ['procedures/**', 'scripts/**', 'workflows/**']
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/verify-procedures.mjs procedures/dang-ky-thue-ke-toan.json procedures/lao-dong-bao-hiem.json

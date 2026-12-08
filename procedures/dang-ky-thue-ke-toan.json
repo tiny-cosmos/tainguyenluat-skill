@@ -1,0 +1,505 @@
+{
+  "scope": "dang-ky-thue-ke-toan",
+  "verified_on": "2026-12-08",
+  "procedures": [
+    {
+      "id": "dk-01",
+      "group": "Đăng ký",
+      "name": "Đăng ký thành lập công ty TNHH một thành viên (và góp vốn sau khi được cấp giấy)",
+      "who": "Người thành lập công ty (chủ sở hữu duy nhất) hoặc người được ủy quyền.",
+      "when": "Cơ quan đăng ký có 03 ngày làm việc kể từ ngày nhận hồ sơ để xem xét và cấp đăng ký doanh nghiệp. Hồ sơ phải sửa thì có 60 ngày kể từ ngày có thông báo yêu cầu sửa, quá hạn hồ sơ không còn giá trị. Sau khi được cấp giấy chứng nhận, chủ sở hữu phải góp đủ vốn đã cam kết trong 90 ngày.",
+      "where": "Cơ quan đăng ký kinh doanh thuộc Sở Tài chính tỉnh, thành phố nơi đặt trụ sở (trường hợp trụ sở trong khu công nghệ cao thì Ban quản lý khu công nghệ cao). Nộp trực tiếp, qua bưu chính hoặc qua mạng tại Cổng thông tin quốc gia về đăng ký doanh nghiệp.",
+      "note": "Công ty TNHH một thành viên không phải nộp danh sách thành viên. Doanh nghiệp được kinh doanh từ ngày được cấp giấy (ngành nghề có điều kiện thì phải đủ điều kiện). Nếu không góp đủ vốn trong 90 ngày thì phải đăng ký giảm vốn điều lệ xuống bằng số vốn đã góp trong 30 ngày kể từ ngày cuối cùng phải góp đủ (Đ75 khoản 3 Luật DN). Kho ghi 168/2025/NĐ-CP 'Còn hiệu lực', nhưng Nghị định 296/2026/NĐ-CP (hiệu lực 23-07-2026) đã sửa nhiều Điều của nó; kho ghi 296 là 'Chưa thấy văn bản làm hết hiệu lực', các Điều dùng ở dòng này (20 khoản 1, 24, 32) không thấy trong danh sách Điều 296 sửa, trừ Điều 24 (296 thêm khoản 6, chưa đọc nội dung). Luật DN 59/2020 đã được Luật 76/2025/QH15 sửa; các Điều 26 (khoản 2, 5) và 75 dùng ở đây không nằm trong phần sửa đã đọc.",
+      "basis": [
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "20",
+          "evidence": "Cơ quan đăng ký kinh doanh thuộc Sở Tài chính tỉnh, thành phố trực thuộc trung ương cấp đăng ký doanh nghiệp đối với doanh nghiệp, chi nhánh, văn phòng đại diện"
+        },
+        {
+          "key": "59/2020/QH14",
+          "dieu": "26",
+          "evidence": "Trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ, Cơ quan đăng ký kinh doanh có trách nhiệm xem xét tính hợp lệ của hồ sơ đăng ký doanh nghiệp và cấp đăng ký doanh nghiệp"
+        },
+        {
+          "key": "59/2020/QH14",
+          "dieu": "26",
+          "evidence": "nộp hồ sơ đăng ký doanh nghiệp qua mạng thông tin điện tử tại Cổng thông tin quốc gia về đăng ký doanh nghiệp"
+        },
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "24",
+          "evidence": "Trường hợp đăng ký công ty trách nhiệm hữu hạn một thành viên thì hồ sơ không bao gồm danh sách thành viên"
+        },
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "32",
+          "evidence": "Thời hạn để doanh nghiệp sửa đổi, bổ sung hồ sơ đăng ký doanh nghiệp là 60 ngày kể từ ngày Cơ quan đăng ký kinh doanh cấp tỉnh ra thông báo yêu cầu sửa đổi, bổ sung hồ sơ"
+        },
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "33",
+          "evidence": "Doanh nghiệp có quyền hoạt động kinh doanh kể từ ngày được cấp Giấy chứng nhận đăng ký doanh nghiệp, trừ trường hợp kinh doanh ngành, nghề đầu tư kinh doanh có điều kiện"
+        },
+        {
+          "key": "59/2020/QH14",
+          "dieu": "75",
+          "evidence": "Chủ sở hữu công ty phải góp vốn cho công ty đủ và đúng loại tài sản đã cam kết khi đăng ký thành lập doanh nghiệp trong thời hạn 90 ngày kể từ ngày được cấp Giấy chứng nhận đăng ký doanh nghiệp"
+        }
+      ]
+    },
+    {
+      "id": "dk-02",
+      "group": "Đăng ký",
+      "name": "Đăng ký thành lập hộ kinh doanh",
+      "who": "Chủ hộ kinh doanh, hoặc người được ủy quyền. Nếu hộ do các thành viên hộ gia đình lập thì các thành viên ủy quyền cho một người làm chủ hộ.",
+      "when": "Cơ quan đăng ký cấp xã cấp Giấy chứng nhận đăng ký hộ kinh doanh trong 03 ngày làm việc kể từ ngày nhận hồ sơ; hồ sơ không đủ điều kiện thì cũng trả lời bằng văn bản trong 03 ngày làm việc, nêu lý do. Hồ sơ phải sửa thì có 60 ngày kể từ ngày có thông báo, quá hạn hồ sơ không còn giá trị.",
+      "where": "Cơ quan đăng ký kinh doanh cấp xã nơi hộ đặt trụ sở (phường, xã, đặc khu). Có thể nộp trực tiếp, qua bưu chính hoặc qua mạng; được nộp và nhận kết quả tại cơ quan đăng ký cấp xã bất kỳ trong cùng tỉnh, thành phố, còn việc giải quyết do cơ quan nơi hộ đặt trụ sở làm.",
+      "note": "Hồ sơ gồm giấy đề nghị đăng ký; trường hợp các thành viên hộ gia đình cùng lập thì kèm văn bản ủy quyền đã công chứng hoặc chứng thực. Tên cơ quan ở cấp xã đã được sửa bởi Nghị định 296/2026/NĐ-CP (hiệu lực 23-07-2026): là phòng chuyên môn thuộc UBND xã nếu có, không có thì chính UBND xã; kho ghi 296 'Chưa thấy văn bản làm hết hiệu lực', còn text 168/2025 trong kho vẫn ghi tên phòng Kinh tế / Kinh tế, Hạ tầng và Đô thị.",
+      "basis": [
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "94",
+          "evidence": "Chủ hộ kinh doanh hoặc người được ủy quyền đăng ký hộ kinh doanh với Cơ quan đăng ký kinh doanh cấp xã theo một trong các phương thức sau đây"
+        },
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "88",
+          "evidence": "Người thành lập hộ kinh doanh, hộ kinh doanh có thể nộp hồ sơ đăng ký hộ kinh doanh và nhận kết quả tại Cơ quan đăng ký kinh doanh cấp xã bất kỳ trong phạm vi tỉnh, thành phố trực thuộc trung ương nơi hộ kinh doanh đặt trụ sở"
+        },
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "99",
+          "evidence": "cấp Giấy chứng nhận đăng ký hộ kinh doanh và gửi thông báo về Cơ quan thuế quản lý trực tiếp hộ kinh doanh cho hộ kinh doanh trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ"
+        },
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "99",
+          "evidence": "Bản sao văn bản ủy quyền của thành viên hộ gia đình cho một thành viên làm chủ hộ kinh doanh đối với trường hợp hộ kinh doanh do các thành viên hộ gia đình đăng ký thành lập"
+        },
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "95",
+          "evidence": "Thời hạn để hộ kinh doanh sửa đổi, bổ sung hồ sơ đăng ký hộ kinh doanh là 60 ngày kể từ ngày Cơ quan đăng ký kinh doanh cấp xã ra thông báo yêu cầu sửa đổi, bổ sung hồ sơ"
+        },
+        {
+          "key": "296/2026/ND-CP",
+          "dieu": "5",
+          "evidence": "Trường hợp đơn vị hành chính cấp xã không thành lập phòng chuyên môn thì cơ quan đăng ký kinh doanh giải quyết thủ tục đăng ký hộ kinh doanh là Ủy ban nhân dân cấp xã"
+        }
+      ]
+    },
+    {
+      "id": "dk-03",
+      "group": "Đăng ký",
+      "name": "Đăng ký thay đổi nội dung đăng ký (doanh nghiệp hoặc hộ kinh doanh)",
+      "who": "Doanh nghiệp (qua người đại diện) hoặc chủ hộ kinh doanh.",
+      "when": "Doanh nghiệp: đăng ký thay đổi nội dung Giấy chứng nhận đăng ký doanh nghiệp, hoặc thông báo thay đổi nội dung đăng ký, trong 10 ngày kể từ ngày có thay đổi; cơ quan đăng ký xử lý trong 03 ngày làm việc kể từ ngày nhận hồ sơ. Hộ kinh doanh: đăng ký thay đổi trong 10 ngày kể từ ngày có thay đổi (tên, địa chỉ trụ sở, chủ hộ, thành viên hộ gia đình, vốn, ngành nghề, nội dung đăng ký thuế); cơ quan xử lý trong 03 ngày làm việc kể từ ngày nhận hồ sơ.",
+      "where": "Doanh nghiệp: Cơ quan đăng ký kinh doanh (cấp tỉnh). Hộ kinh doanh: Cơ quan đăng ký kinh doanh cấp xã.",
+      "note": "Luật DN tách hai loại: Điều 30 (đăng ký thay đổi nội dung Giấy chứng nhận, quy định tại Điều 28) và Điều 31 (thông báo thay đổi ngành nghề, nội dung khác); Điều 28 chưa đọc nên dòng này không liệt kê chi tiết từng nội dung của doanh nghiệp. Hộ kinh doanh đổi trụ sở mà dẫn đến đổi cơ quan thuế quản lý thì phải làm thủ tục chuyển với cơ quan thuế trước. Nghị định 296/2026/NĐ-CP (kho ghi 'Chưa thấy văn bản làm hết hiệu lực') nói thêm: đang tạm ngừng mà có thay đổi thông tin vẫn phải đăng ký / thông báo thay đổi. Luật 76/2025/QH15 sửa Điều 31 khoản 1 (thêm thông tin chủ sở hữu hưởng lợi); khoản 2 (10 ngày) không thấy bị sửa.",
+      "basis": [
+        {
+          "key": "59/2020/QH14",
+          "dieu": "30",
+          "evidence": "Doanh nghiệp chịu trách nhiệm đăng ký thay đổi nội dung Giấy chứng nhận đăng ký doanh nghiệp trong thời hạn 10 ngày kể từ ngày có thay đổi"
+        },
+        {
+          "key": "59/2020/QH14",
+          "dieu": "30",
+          "evidence": "Trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ, Cơ quan đăng ký kinh doanh có trách nhiệm xem xét tính hợp lệ của hồ sơ và cấp Giấy chứng nhận đăng ký doanh nghiệp mới"
+        },
+        {
+          "key": "59/2020/QH14",
+          "dieu": "31",
+          "evidence": "Doanh nghiệp chịu trách nhiệm thông báo thay đổi nội dung đăng ký doanh nghiệp trong thời hạn 10 ngày kể từ ngày có thay đổi"
+        },
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "100",
+          "evidence": "Chủ hộ kinh doanh có trách nhiệm đăng ký thay đổi nội dung đăng ký hộ kinh doanh với Cơ quan đăng ký kinh doanh cấp xã trong thời hạn 10 ngày kể từ ngày có thay đổi một trong các nội dung sau đây"
+        },
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "100",
+          "evidence": "Trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ, Cơ quan đăng ký kinh doanh cấp xã xem xét tính hợp lệ của hồ sơ và cập nhật thông tin thay đổi của hộ kinh doanh"
+        },
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "100",
+          "evidence": "hộ kinh doanh phải thực hiện thủ tục với Cơ quan thuế liên quan đến việc chuyển trụ sở theo quy định của pháp luật về thuế trước khi đăng ký thay đổi địa chỉ trụ sở"
+        },
+        {
+          "key": "296/2026/ND-CP",
+          "dieu": "11",
+          "evidence": "Trong thời gian tạm ngừng kinh doanh, khi có thay đổi thông tin đăng ký doanh nghiệp theo quy định tại Điều 30 và Điều 31 Luật Doanh nghiệp"
+        }
+      ]
+    },
+    {
+      "id": "dk-04",
+      "group": "Đăng ký",
+      "name": "Tạm ngừng kinh doanh (doanh nghiệp hoặc hộ kinh doanh)",
+      "who": "Doanh nghiệp (công ty TNHH một thành viên cần quyết định của chủ sở hữu) hoặc chủ hộ kinh doanh.",
+      "when": "Doanh nghiệp: gửi hồ sơ thông báo chậm nhất 03 ngày làm việc trước ngày tạm ngừng; mỗi lần thông báo không quá 12 tháng, tổng thời gian tạm ngừng liên tiếp không quá 24 tháng; trong 05 ngày làm việc sau khi hết thời hạn đã thông báo, người đại diện phải xác nhận việc kinh doanh trở lại. Hộ kinh doanh: nếu tạm ngừng từ 15 ngày trở lên thì gửi hồ sơ chậm nhất 03 ngày làm việc trước ngày tạm ngừng; mỗi lần đăng ký không quá một năm.",
+      "where": "Doanh nghiệp: Cơ quan đăng ký kinh doanh cấp tỉnh nơi đặt trụ sở. Hộ kinh doanh: Cơ quan đăng ký kinh doanh cấp xã. Cơ quan cấp giấy xác nhận trong 01 ngày làm việc kể từ ngày nhận hồ sơ hợp lệ.",
+      "note": "Văn bản chỉ nêu bắt buộc đăng ký khi hộ tạm ngừng từ 15 ngày trở lên; chưa thấy văn bản đã đọc nói rõ về tạm ngừng dưới 15 ngày. Giới hạn 24 tháng và việc xác nhận kinh doanh trở lại là do Nghị định 296/2026/NĐ-CP (kho ghi 'Chưa thấy văn bản làm hết hiệu lực', hiệu lực 23-07-2026); text 168/2025 trong kho chưa gộp phần sửa này, còn kho hiện chưa thấy Điều 296 sửa thời hạn 'một năm' của hộ kinh doanh. Trong thời gian tạm ngừng hộ kinh doanh có thay đổi thông tin vẫn phải đăng ký thay đổi (296 Điều 16). Về thuế: hộ kinh doanh phải đăng ký kinh doanh thì tạm ngừng theo Nghị định 168; trong thời gian tạm ngừng không phải nộp hồ sơ khai thuế, trừ khi tạm ngừng không trọn tháng (nếu khai theo tháng) hoặc không trọn quý (nếu khai theo quý). Điều 8 Nghị định 68/2026 kho ghi 'Hết hiệu lực một phần', chưa rõ phần nào.",
+      "basis": [
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "60",
+          "evidence": "doanh nghiệp gửi hồ sơ thông báo đến Cơ quan đăng ký kinh doanh cấp tỉnh nơi doanh nghiệp, chi nhánh, văn phòng đại diện, địa điểm kinh doanh đặt trụ sở chậm nhất 03 ngày làm việc trước ngày tạm ngừng kinh doanh"
+        },
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "60",
+          "evidence": "Trong thời hạn 01 ngày làm việc kể từ ngày nhận hồ sơ, Cơ quan đăng ký kinh doanh cấp tỉnh xem xét tính hợp lệ của hồ sơ và cấp giấy xác nhận"
+        },
+        {
+          "key": "296/2026/ND-CP",
+          "dieu": "11",
+          "evidence": "Thời hạn tạm ngừng của mỗi lần thông báo không được quá 12 tháng. Tổng thời gian tạm ngừng kinh doanh liên tiếp không được quá 24 tháng"
+        },
+        {
+          "key": "296/2026/ND-CP",
+          "dieu": "11",
+          "evidence": "Trong thời hạn 05 ngày làm việc kể từ ngày kết thúc thời hạn tạm ngừng kinh doanh đã thông báo, người đại diện theo pháp luật của doanh nghiệp phải xác nhận việc tiếp tục kinh doanh trở lại"
+        },
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "103",
+          "evidence": "Trường hợp hộ kinh doanh tạm ngừng kinh doanh từ 15 ngày trở lên hoặc tiếp tục kinh doanh trước thời hạn đã đăng ký, hộ kinh doanh gửi hồ sơ đăng ký đến Cơ quan đăng ký kinh doanh cấp xã chậm nhất là 03 ngày làm việc trước ngày tạm ngừng kinh doanh"
+        },
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "103",
+          "evidence": "Thời hạn tạm ngừng kinh doanh của mỗi lần đăng ký không được quá một năm"
+        },
+        {
+          "key": "296/2026/ND-CP",
+          "dieu": "16",
+          "evidence": "Trong thời gian tạm ngừng kinh doanh, khi có thay đổi thông tin đăng ký hộ kinh doanh theo quy định tại Điều 100 Nghị định này, hộ kinh doanh phải đăng ký thay đổi nội dung đăng ký hộ kinh doanh theo quy định"
+        },
+        {
+          "key": "68/2026/ND-CP",
+          "dieu": "8",
+          "evidence": "Trong thời gian tạm ngừng hoạt động, hộ kinh doanh, cá nhân kinh doanh không phải nộp hồ sơ khai thuế, trừ trường hợp tạm ngừng không trọn tháng nếu khai thuế theo tháng hoặc tạm ngừng không trọn quý nếu khai thuế theo quý"
+        }
+      ]
+    },
+    {
+      "id": "dk-05",
+      "group": "Đăng ký",
+      "name": "Giải thể doanh nghiệp / đăng ký chấm dứt hoạt động hộ kinh doanh",
+      "who": "Doanh nghiệp (chủ sở hữu, hội đồng thành viên hoặc cổ đông quyết định giải thể; người đại diện theo pháp luật nộp hồ sơ). Hộ kinh doanh (chủ hộ, hoặc người thừa kế nếu chủ hộ là cá nhân duy nhất đã chết).",
+      "when": "Doanh nghiệp: trong 07 ngày làm việc kể từ ngày thông qua quyết định giải thể phải gửi quyết định và biên bản họp đến cơ quan đăng ký kinh doanh, cơ quan thuế, người lao động; trong 05 ngày làm việc kể từ ngày thanh toán hết nợ, người đại diện gửi hồ sơ giải thể. Hộ kinh doanh: trong 05 ngày làm việc kể từ ngày thanh toán hết nợ, gửi hồ sơ đăng ký chấm dứt hoạt động; cơ quan cấp xã cập nhật tình trạng đã chấm dứt trong 05 ngày làm việc kể từ ngày nhận hồ sơ, nếu cơ quan thuế không có ý kiến hoặc xác nhận đã hoàn thành nghĩa vụ thuế.",
+      "where": "Doanh nghiệp: Cơ quan đăng ký kinh doanh (cấp tỉnh), đồng thời gửi cơ quan thuế và người lao động; quyết định giải thể phải đăng trên Cổng thông tin quốc gia về đăng ký doanh nghiệp. Hộ kinh doanh: Cơ quan đăng ký kinh doanh cấp xã.",
+      "note": "Doanh nghiệp chỉ được giải thể khi đã thanh toán hết nợ và nghĩa vụ tài sản, và không đang có tranh chấp tại Tòa án hoặc Trọng tài. Thứ tự trả nợ khi giải thể: lương, trợ cấp, bảo hiểm của người lao động trước, rồi nợ thuế, rồi các khoản nợ khác. Hộ kinh doanh phải trả hết nợ kể cả nợ thuế trước khi nộp hồ sơ, trừ khi thỏa thuận khác với chủ nợ. Dòng này chưa đọc phần hướng dẫn chi tiết hồ sơ giải thể doanh nghiệp trong Nghị định 168/2025/NĐ-CP (chưa đọc Điều tương ứng).",
+      "basis": [
+        {
+          "key": "59/2020/QH14",
+          "dieu": "208",
+          "evidence": "Trong thời hạn 07 ngày làm việc kể từ ngày thông qua, nghị quyết, quyết định giải thể và biên bản họp phải được gửi đến Cơ quan đăng ký kinh doanh, cơ quan thuế, người lao động trong doanh nghiệp"
+        },
+        {
+          "key": "59/2020/QH14",
+          "dieu": "208",
+          "evidence": "Người đại diện theo pháp luật của doanh nghiệp gửi hồ sơ giải thể doanh nghiệp cho Cơ quan đăng ký kinh doanh trong thời hạn 05 ngày làm việc kể từ ngày thanh toán hết các khoản nợ của doanh nghiệp"
+        },
+        {
+          "key": "59/2020/QH14",
+          "dieu": "207",
+          "evidence": "Doanh nghiệp chỉ được giải thể khi bảo đảm thanh toán hết các khoản nợ, nghĩa vụ tài sản khác và không trong quá trình giải quyết tranh chấp tại Tòa án hoặc Trọng tài"
+        },
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "104",
+          "evidence": "Hộ kinh doanh có trách nhiệm thanh toán đầy đủ các khoản nợ, gồm cả nợ thuế và nghĩa vụ tài chính khác trước khi nộp hồ sơ đăng ký chấm dứt hoạt động hộ kinh doanh"
+        },
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "104",
+          "evidence": "Trong thời hạn 05 ngày làm việc kể từ ngày thanh toán hết các khoản nợ của hộ kinh doanh, hộ kinh doanh gửi hồ sơ đăng ký chấm dứt hoạt động đến Cơ quan đăng ký kinh doanh cấp xã"
+        }
+      ]
+    },
+    {
+      "id": "dk-06",
+      "group": "Đăng ký",
+      "name": "Chuyển hộ kinh doanh thành doanh nghiệp",
+      "who": "Chủ hộ kinh doanh muốn thành lập doanh nghiệp trên cơ sở chuyển đổi.",
+      "when": "Nộp hồ sơ thành lập doanh nghiệp theo loại hình chọn. Sau khi doanh nghiệp được cấp giấy chứng nhận, hộ kinh doanh không được hoạt động nữa. Trong 02 ngày làm việc kể từ ngày cấp giấy, cơ quan cấp tỉnh báo cho cơ quan đăng ký cấp xã để chuyển hộ sang tình trạng đang làm thủ tục chấm dứt hoạt động.",
+      "where": "Cơ quan đăng ký kinh doanh cấp tỉnh nơi doanh nghiệp dự định đặt trụ sở chính.",
+      "note": "Hồ sơ gồm bản sao giấy chứng nhận đăng ký hộ kinh doanh và các giấy tờ của loại hình doanh nghiệp chọn (Điều 24 NĐ 168), không cần bản sao Giấy chứng nhận đăng ký đầu tư. Hộ kinh doanh chỉ chuyển sang 'đã chấm dứt hoạt động' sau khi cơ quan thuế báo hộ đã hoàn thành nghĩa vụ thuế (cơ quan cấp xã chuyển tình trạng trong 03 ngày làm việc sau khi nhận thông tin đó). Thời hạn cấp giấy chứng nhận cho doanh nghiệp xem dk-01.",
+      "basis": [
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "27",
+          "evidence": "Việc đăng ký thành lập doanh nghiệp trên cơ sở chuyển đổi từ hộ kinh doanh thực hiện tại Cơ quan đăng ký kinh doanh cấp tỉnh nơi doanh nghiệp dự định đặt trụ sở chính"
+        },
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "27",
+          "evidence": "Hồ sơ đăng ký thành lập doanh nghiệp trên cơ sở chuyển đổi từ hộ kinh doanh bao gồm bản sao giấy chứng nhận đăng ký hộ kinh doanh và các giấy tờ quy định tại Điều 24 Nghị định này"
+        },
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "27",
+          "evidence": "Trong thời hạn 02 ngày làm việc kể từ ngày cấp Giấy chứng nhận đăng ký doanh nghiệp, Cơ quan đăng ký kinh doanh cấp tỉnh gửi thông tin về việc thành lập doanh nghiệp trên cơ sở chuyển đổi từ hộ kinh doanh"
+        },
+        {
+          "key": "168/2025/ND-CP",
+          "dieu": "27",
+          "evidence": "Hộ kinh doanh không được hoạt động kể từ thời điểm doanh nghiệp chuyển đổi từ hộ kinh doanh được cấp Giấy chứng nhận đăng ký doanh nghiệp"
+        }
+      ]
+    },
+    {
+      "id": "th-01",
+      "group": "Thuế",
+      "name": "Lệ phí môn bài",
+      "who": "Doanh nghiệp, hộ kinh doanh (trước đây thuộc diện nộp lệ phí môn bài).",
+      "when": "Từ ngày 01-01-2026 chấm dứt việc thu, nộp lệ phí môn bài; không phải nộp từ năm 2026.",
+      "where": "Không còn thủ tục nộp.",
+      "note": "Căn cứ Nghị quyết 198/2025/QH15 (kho ghi 'Còn hiệu lực', hiệu lực 17-05-2025). Kho vẫn có Thông tư 302/2016/TT-BTC ghi 'Còn hiệu lực' (hướng dẫn thu môn bài trước đây); chưa kiểm xem có văn bản nào thay thế. Lệ phí đăng ký doanh nghiệp là khoản khác, không thuộc dòng này.",
+      "basis": [
+        {
+          "key": "198/2025/QH15",
+          "dieu": "10",
+          "evidence": "Chấm dứt việc thu, nộp lệ phí môn bài từ ngày 01 tháng 01 năm 2026"
+        }
+      ]
+    },
+    {
+      "id": "th-02",
+      "group": "Thuế",
+      "name": "Thuế của hộ kinh doanh sau khi bỏ thuế khoán: ngưỡng doanh thu, thông báo / kê khai",
+      "who": "Hộ kinh doanh, cá nhân kinh doanh.",
+      "when": "Từ 01-01-2026 không còn thuế khoán. Doanh thu năm từ 01 tỷ đồng trở xuống: không chịu thuế GTGT, không nộp thuế TNCN, nhưng phải thông báo doanh thu thực tế với cơ quan thuế chậm nhất ngày 31 tháng 01 của năm sau. Doanh thu năm trên 01 tỷ đồng: tính thuế GTGT theo tỷ lệ % nhân doanh thu và khai thuế; doanh thu năm từ 50 tỷ trở xuống khai GTGT theo quý, hạn nộp là ngày cuối cùng của tháng đầu quý sau.",
+      "where": "Cơ quan thuế; nộp hồ sơ khai thuế bằng phương thức điện tử. Người thuộc diện hoàn cảnh đặc biệt (người cao tuổi, khuyết tật, vùng khó khăn, bất khả kháng...) không giao dịch điện tử được thì nộp trực tiếp hoặc qua bưu chính đến Trung tâm Phục vụ hành chính công cấp xã.",
+      "note": "Ngưỡng 500 triệu trong Nghị định 68/2026/NĐ-CP đã được Nghị định 141/2026/NĐ-CP đổi thành 01 tỷ đồng (141 có hiệu lực từ 01-01-2026, kho ghi 'Còn hiệu lực'); text 68/2026 trong kho vẫn ghi 500 triệu và 68/2026 kho ghi 'Hết hiệu lực một phần' (chưa rõ phần nào ngoài các sửa của 141). Doanh thu trên ngưỡng: thuế TNCN theo thuế suất nhân doanh thu tính thuế (phương pháp này áp dụng cho mức doanh thu đến 03 tỷ đồng theo text 68), hoặc thu nhập tính thuế nhân thuế suất; mức % cụ thể không ghi ở đây vì chưa đọc văn bản quy định. Hộ mới ra kinh doanh có mốc riêng (Điều 9 NĐ 68, chưa đưa vào). Thời hạn khai thuế của hộ kinh doanh được Nghị định 252/2026/NĐ-CP dẫn về Nghị định 68/2026.",
+      "basis": [
+        {
+          "key": "198/2025/QH15",
+          "dieu": "10",
+          "evidence": "Hộ kinh doanh, cá nhân kinh doanh không áp dụng phương pháp khoán thuế từ ngày 01 tháng 01 năm 2026"
+        },
+        {
+          "key": "68/2026/ND-CP",
+          "dieu": "3",
+          "evidence": "có hoạt động sản xuất, kinh doanh có mức doanh thu năm từ 500 triệu đồng trở xuống thuộc đối tượng không chịu thuế giá trị gia tăng"
+        },
+        {
+          "key": "68/2026/ND-CP",
+          "dieu": "4",
+          "evidence": "có mức doanh thu năm từ 500 triệu đồng trở xuống không phải nộp thuế thu nhập cá nhân"
+        },
+        {
+          "key": "141/2026/ND-CP",
+          "dieu": "1",
+          "evidence": "Sửa đổi cụm từ “500 triệu đồng” thành “01 tỷ đồng” tại Điều 3, Điều 4, khoản 1 Điều 8"
+        },
+        {
+          "key": "68/2026/ND-CP",
+          "dieu": "8",
+          "evidence": "thông báo doanh thu thực tế phát sinh trong năm với cơ quan thuế chậm nhất là ngày 31 tháng 01 của năm dương lịch tiếp theo"
+        },
+        {
+          "key": "68/2026/ND-CP",
+          "dieu": "8",
+          "evidence": "Trường hợp khai thuế theo quý thì thời hạn nộp hồ sơ khai thuế chậm nhất là ngày cuối cùng của tháng đầu tiên của quý tiếp theo"
+        },
+        {
+          "key": "68/2026/ND-CP",
+          "dieu": "8",
+          "evidence": "Hộ kinh doanh, cá nhân kinh doanh nộp hồ sơ khai thuế bằng phương thức điện tử"
+        },
+        {
+          "key": "68/2026/ND-CP",
+          "dieu": "10",
+          "evidence": "Trường hợp có doanh thu năm từ 50 tỷ đồng trở xuống thực hiện khai thuế, nộp thuế giá trị gia tăng theo quý"
+        },
+        {
+          "key": "68/2026/ND-CP",
+          "dieu": "4",
+          "evidence": "Phương pháp tính thuế thu nhập cá nhân theo thuế suất nhân (x) doanh thu tính thuế áp dụng đối với cá nhân kinh doanh có doanh thu năm"
+        },
+        {
+          "key": "252/2026/ND-CP",
+          "dieu": "10",
+          "evidence": "Thời hạn nộp hồ sơ khai thuế đối với hộ kinh doanh, cá nhân kinh doanh thực hiện theo quy định tại Nghị định số 68/2026/NĐ-CP của Chính phủ"
+        }
+      ]
+    },
+    {
+      "id": "th-03",
+      "group": "Thuế",
+      "name": "Hóa đơn điện tử của hộ kinh doanh",
+      "who": "Hộ kinh doanh, cá nhân kinh doanh bán hàng hóa, cung cấp dịch vụ.",
+      "when": "Doanh thu năm trên 01 tỷ đồng (hoặc bán tài sản phải đăng ký quyền sở hữu, sử dụng): bắt buộc dùng hóa đơn điện tử có mã của cơ quan thuế, hoặc hóa đơn điện tử khởi tạo từ máy tính tiền có kết nối dữ liệu với cơ quan thuế. Hộ có doanh thu lũy kế vượt 01 tỷ đồng trong năm thì đăng ký sử dụng hóa đơn điện tử trong 30 ngày kể từ ngày cuối cùng của kỳ tính thuế có doanh thu lũy kế trên 01 tỷ đồng. Hộ chưa thuộc diện bắt buộc mà muốn dùng thì đăng ký.",
+      "where": "Đăng ký sử dụng hóa đơn điện tử với cơ quan thuế (văn bản đã đọc không nêu tên cổng cụ thể).",
+      "note": "Điều 6 Nghị định 254/2026/NĐ-CP (hiệu lực 01-07-2026, kho ghi 'Còn hiệu lực') còn nêu hộ kinh doanh bán trực tiếp cho người tiêu dùng trong một số ngành (bán lẻ trừ ô tô, xe máy; ăn uống; nhà hàng; khách sạn; vận tải hành khách; ... ) sử dụng hóa đơn từ máy tính tiền; chưa kiểm xem điểm này có áp dụng cho hộ dưới ngưỡng 01 tỷ không, cần đọc kỹ danh mục ngành trước khi kết luận. Mốc 30 ngày lấy từ Điều 8 khoản 5 Nghị định 68/2026 đã được Nghị định 141/2026 sửa; chưa kiểm xem Nghị định 254/2026 có thay thế nội dung này không.",
+      "basis": [
+        {
+          "key": "254/2026/ND-CP",
+          "dieu": "6",
+          "evidence": "Hộ kinh doanh, cá nhân kinh doanh có doanh thu năm trên 01 tỷ đồng hoặc hộ kinh doanh, cá nhân kinh doanh bán tài sản phải đăng ký quyền sở hữu, quyền sử dụng thì phải áp dụng hóa đơn điện tử có mã của cơ quan thuế"
+        },
+        {
+          "key": "254/2026/ND-CP",
+          "dieu": "6",
+          "evidence": "Hộ kinh doanh, cá nhân kinh doanh không thuộc trường hợp sử dụng hóa đơn điện tử mà có nhu cầu sử dụng hóa đơn điện tử thì đăng ký sử dụng hóa đơn điện tử có mã của cơ quan thuế"
+        },
+        {
+          "key": "254/2026/ND-CP",
+          "dieu": "6",
+          "evidence": "Tổ chức kinh tế, hộ kinh doanh, cá nhân kinh doanh có hoạt động bán hàng hóa, cung cấp dịch vụ, trong đó có bán hàng hóa, cung cấp dịch vụ trực tiếp đến người tiêu dùng"
+        },
+        {
+          "key": "141/2026/ND-CP",
+          "dieu": "1",
+          "evidence": "Hộ kinh doanh, cá nhân kinh doanh đăng ký sử dụng hóa đơn điện tử trong thời gian 30 ngày kể từ ngày cuối cùng của kỳ tính thuế có doanh thu lũy kế trên 01 tỷ đồng"
+        }
+      ]
+    },
+    {
+      "id": "th-04",
+      "group": "Thuế",
+      "name": "Khai quyết toán thuế hằng năm (doanh nghiệp; cá nhân có lương trực tiếp quyết toán; hộ kinh doanh)",
+      "who": "Doanh nghiệp (khai quyết toán thuế); cá nhân có thu nhập từ tiền lương, tiền công trực tiếp quyết toán thuế TNCN; hộ kinh doanh, cá nhân kinh doanh khai quyết toán TNCN theo năm.",
+      "when": "Quyết toán thuế nói chung: chậm nhất ngày cuối cùng của tháng thứ 03 kể từ ngày kết thúc kỳ quyết toán thuế. Chấm dứt hoạt động, giải thể, phá sản...: chậm nhất ngày thứ 45 kể từ ngày có quyết định. Cá nhân có lương trực tiếp quyết toán TNCN: chậm nhất ngày cuối cùng của tháng thứ 04 kể từ ngày kết thúc năm dương lịch. Hộ kinh doanh, cá nhân kinh doanh khai quyết toán TNCN theo năm: chậm nhất ngày 31 tháng 3 của năm dương lịch tiếp theo.",
+      "where": "Cơ quan thuế quản lý (hộ kinh doanh nộp bằng phương thức điện tử, xem th-02).",
+      "note": "Nghị định 252/2026/NĐ-CP (hiệu lực 01-07-2026, hướng dẫn Luật Quản lý thuế 108/2025/QH15) nói 'loại thuế khai quyết toán thuế', không nêu đích danh thuế TNDN; nên dòng này không khẳng định riêng cho TNDN, chỉ nêu rằng quyết toán năm của doanh nghiệp thuộc quy định chung tại khoản 5a. Hộ kinh doanh chỉ khai quyết toán TNCN theo năm khi nộp theo phương pháp thu nhập tính thuế nhân thuế suất (Điều 10 NĐ 68). Văn bản kho ghi Luật Quản lý thuế cũ (bản hợp nhất 29/VBHN-VPQH) 'Chưa xác định' hiệu lực nên không dùng.",
+      "basis": [
+        {
+          "key": "252/2026/ND-CP",
+          "dieu": "10",
+          "evidence": "Chậm nhất là ngày cuối cùng của tháng thứ 03 kể từ ngày kết thúc kỳ quyết toán thuế"
+        },
+        {
+          "key": "252/2026/ND-CP",
+          "dieu": "10",
+          "evidence": "Chậm nhất là ngày thứ 45 kể từ ngày người nộp thuế có quyết định về việc chấm dứt hoạt động, giải thể, phá sản"
+        },
+        {
+          "key": "252/2026/ND-CP",
+          "dieu": "10",
+          "evidence": "Chậm nhất là ngày cuối cùng của tháng thứ 04 kể từ ngày kết thúc năm dương lịch đối với hồ sơ quyết toán thuế thu nhập cá nhân của cá nhân có thu nhập từ tiền lương, tiền công trực tiếp quyết toán thuế"
+        },
+        {
+          "key": "68/2026/ND-CP",
+          "dieu": "8",
+          "evidence": "Trường hợp khai quyết toán thuế thu nhập cá nhân theo năm thì thời hạn nộp hồ sơ khai thuế chậm nhất là ngày 31 tháng 3 của năm dương lịch tiếp theo"
+        },
+        {
+          "key": "68/2026/ND-CP",
+          "dieu": "10",
+          "evidence": "Hộ kinh doanh, cá nhân kinh doanh thuộc đối tượng nộp thuế thu nhập cá nhân theo phương pháp thu nhập tính thuế nhân (x) thuế suất thực hiện khai tạm nộp thuế thu nhập cá nhân theo tháng, quý trên cùng hồ sơ khai thuế giá trị gia tăng"
+        }
+      ]
+    },
+    {
+      "id": "kt-01",
+      "group": "Kế toán",
+      "name": "Chế độ kế toán áp dụng (doanh nghiệp, doanh nghiệp siêu nhỏ, hộ kinh doanh)",
+      "who": "Doanh nghiệp; doanh nghiệp siêu nhỏ; hộ kinh doanh, cá nhân kinh doanh.",
+      "when": "Thông tư 99/2025/TT-BTC (hiệu lực 01-01-2026) áp dụng cho doanh nghiệp mọi lĩnh vực, mọi thành phần kinh tế. Thông tư 58/2026/TT-BTC (hiệu lực 25-05-2026) dành cho doanh nghiệp siêu nhỏ; doanh nghiệp siêu nhỏ có thể chọn chế độ kế toán doanh nghiệp nhỏ và vừa nhưng phải áp dụng nhất quán trong một năm tài chính, đổi chỉ được từ đầu kỳ kế toán năm sau. Hộ kinh doanh có nhu cầu thì được chọn áp dụng Thông tư 58 và cũng phải nhất quán trong năm.",
+      "where": "Tự thực hiện tại đơn vị (không nộp hồ sơ lựa chọn theo các Điều đã đọc).",
+      "note": "Hộ kinh doanh, cá nhân kinh doanh có trách nhiệm sử dụng sổ kế toán theo pháp luật kế toán và hướng dẫn của Bộ Tài chính (Điều 13 khoản 5 NĐ 68/2026, kho ghi 'Hết hiệu lực một phần', chưa rõ phần nào). Tiêu chí 'siêu nhỏ' theo pháp luật hỗ trợ doanh nghiệp nhỏ và vừa, chưa đọc ngưỡng. Kho ghi mục lục Thông tư 58/2026 không có Điều 5 (có thể do lỗi tách văn bản) nhưng Điều 4 và Điều 2 dùng ở đây đọc được.",
+      "basis": [
+        {
+          "key": "99/2025/TT-BTC",
+          "dieu": "2",
+          "evidence": "Thông tư này hướng dẫn kế toán áp dụng cho các doanh nghiệp thuộc mọi lĩnh vực, mọi thành phần kinh tế"
+        },
+        {
+          "key": "58/2026/TT-BTC",
+          "dieu": "2",
+          "evidence": "Đối tượng áp dụng Thông tư này là các doanh nghiệp siêu nhỏ, trong đó, tiêu chí xác định doanh nghiệp siêu nhỏ thực hiện theo quy định của pháp luật về hỗ trợ doanh nghiệp nhỏ và vừa"
+        },
+        {
+          "key": "58/2026/TT-BTC",
+          "dieu": "2",
+          "evidence": "Hộ kinh doanh, cá nhân kinh doanh nếu có nhu cầu thì được lựa chọn áp dụng Thông tư này để thực hiện công tác kế toán"
+        },
+        {
+          "key": "58/2026/TT-BTC",
+          "dieu": "4",
+          "evidence": "Doanh nghiệp siêu nhỏ được lựa chọn áp dụng chế độ kế toán doanh nghiệp nhỏ và vừa cho phù hợp với đặc điểm hoạt động sản xuất kinh doanh và yêu cầu quản lý của đơn vị nhưng phải áp dụng nhất quán trong một năm tài chính"
+        },
+        {
+          "key": "68/2026/ND-CP",
+          "dieu": "13",
+          "evidence": "Hộ kinh doanh, cá nhân kinh doanh có trách nhiệm sử dụng sổ kế toán theo quy định của pháp luật kế toán và hướng dẫn của Bộ trưởng Bộ Tài chính"
+        }
+      ]
+    },
+    {
+      "id": "tm-01",
+      "group": "Thương mại điện tử",
+      "name": "Thông báo hoặc đăng ký website / ứng dụng bán hàng với cơ quan quản lý",
+      "who": "Chủ quản nền tảng thương mại điện tử kinh doanh trực tiếp có chức năng đặt hàng trực tuyến (website, app tự bán hàng cho khách đặt qua mạng): phải thông báo. Chủ quản nền tảng trung gian, mạng xã hội hoạt động thương mại điện tử, nền tảng tích hợp (có người bán khác đăng ký tài khoản bán hàng): phải là pháp nhân và đăng ký.",
+      "when": "Trước khi vận hành nền tảng. Khi đổi tên nền tảng (tên miền, tên ứng dụng), người chịu trách nhiệm, thông tin giấy chứng nhận đăng ký doanh nghiệp / hộ kinh doanh, hoặc nội dung công khai điều kiện giao dịch thì phải làm thủ tục sửa đổi, bổ sung trong 20 ngày làm việc kể từ ngày thay đổi.",
+      "where": "Nền tảng kinh doanh trực tiếp: thông báo, do Ủy ban nhân dân cấp tỉnh xác nhận. Nền tảng trung gian / mạng xã hội / tích hợp: đăng ký, do Bộ Công Thương xác nhận. Hồ sơ thông báo gồm tờ khai theo Mẫu số 01 Phụ lục II Nghị định 248/2026/NĐ-CP, kèm giấy phép / chấp thuận khi bán hàng, dịch vụ có điều kiện.",
+      "note": "Luật Thương mại điện tử 122/2025/QH15 và Nghị định 248/2026/NĐ-CP đều có hiệu lực từ 01-07-2026 và kho ghi 'Chưa thấy văn bản làm hết hiệu lực' (kho nói rõ chưa chắc, đừng khẳng định còn hiệu lực). Văn bản chỉ nói website có chức năng đặt hàng trực tuyến (cho phép giao kết hợp đồng điện tử ngay trên nền tảng); trang chỉ giới thiệu, không có chức năng đặt hàng thì chưa thấy thuộc Điều 14 khoản 1 ở những Điều đã đọc. Chưa thấy ngưỡng miễn cho hộ nhỏ trong các Điều đã đọc nhưng chưa đọc toàn bộ hai văn bản. Nền tảng nước ngoài tuân theo khoản 1 Điều 28 Luật (chưa đọc).",
+      "basis": [
+        {
+          "key": "122/2025/QH15",
+          "dieu": "14",
+          "evidence": "Chủ quản nền tảng thương mại điện tử kinh doanh trực tiếp có chức năng đặt hàng trực tuyến thực hiện thông báo với cơ quan nhà nước có thẩm quyền trước khi vận hành nền tảng"
+        },
+        {
+          "key": "122/2025/QH15",
+          "dieu": "14",
+          "evidence": "Chủ quản nền tảng thương mại điện tử trung gian, mạng xã hội hoạt động thương mại điện tử, nền tảng thương mại điện tử tích hợp là pháp nhân được thành lập theo quy định của pháp luật"
+        },
+        {
+          "key": "122/2025/QH15",
+          "dieu": "3",
+          "evidence": "Nền tảng thương mại điện tử kinh doanh trực tiếp là nền tảng thương mại điện tử do tổ chức, cá nhân thiết lập để trực tiếp bán hàng hóa hoặc cung ứng dịch vụ"
+        },
+        {
+          "key": "122/2025/QH15",
+          "dieu": "3",
+          "evidence": "Chức năng đặt hàng trực tuyến là chức năng của nền tảng thương mại điện tử cho phép thực hiện giao kết hợp đồng điện tử trên nền tảng đó"
+        },
+        {
+          "key": "248/2026/ND-CP",
+          "dieu": "23",
+          "evidence": "phải thực hiện thủ tục sửa đổi, bổ sung thông báo trong thời hạn 20 ngày làm việc kể từ ngày thay đổi một trong những thông tin sau đây"
+        },
+        {
+          "key": "248/2026/ND-CP",
+          "dieu": "24",
+          "evidence": "Ủy ban nhân dân cấp tỉnh thực hiện xác nhận thông báo, xác nhận sửa đổi, bổ sung thông báo và chấm dứt thông báo nền tảng thương mại điện tử kinh doanh trực tiếp có chức năng đặt hàng trực tuyến"
+        },
+        {
+          "key": "248/2026/ND-CP",
+          "dieu": "25",
+          "evidence": "chỉ được vận hành nền tảng khi đáp ứng các điều kiện về quản lý, vận hành nền tảng thương mại điện tử và sau khi được Bộ Công Thương xác nhận đăng ký"
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "topic": "Mức phạt khi chậm đăng ký, chậm khai thuế, vi phạm hóa đơn, vi phạm thông báo website TMĐT",
+      "reason": "Chưa đọc Điều quy định xử phạt tương ứng nên không ghi mức phạt (theo quy tắc 3)."
+    },
+    {
+      "topic": "Đăng ký thuế / mã số thuế riêng cho hộ kinh doanh và doanh nghiệp mới",
+      "reason": "Đã đọc Điều 6 Nghị định 252/2026/NĐ-CP (đăng ký thuế liên thông qua cơ quan đăng ký kinh doanh nên không phải đăng ký riêng) nhưng không đưa thành dòng riêng để giữ bảng khoảng 12 dòng."
+    },
+    {
+      "topic": "Thủ tục thuế khi hộ kinh doanh mới ra kinh doanh (Điều 9 Nghị định 68/2026/NĐ-CP) và thuế qua nền tảng thương mại điện tử (Điều 11)",
+      "reason": "Đã thấy Điều 9 nhưng chưa đọc Điều 11; để dòng th-02 gọn, chưa đưa vào."
+    },
+    {
+      "topic": "Chi tiết hồ sơ và trình tự giải thể doanh nghiệp theo Nghị định 168/2025/NĐ-CP",
+      "reason": "Chưa đọc Điều tương ứng; dk-05 chỉ dựa Luật Doanh nghiệp Điều 207-208."
+    },
+    {
+      "topic": "Thông báo / đăng ký website thương mại điện tử theo Thông tư 47/2014/TT-BCT",
+      "reason": "Kho ghi 'Hết hiệu lực một phần' (và các bản hợp nhất 09/VBHN-BCT, 41/VBHN-BCT có tình trạng 'Chưa xác định' / 'Chưa thấy văn bản làm hết hiệu lực') nên không dùng làm căn cứ; chưa kiểm xem Luật 122/2025/QH15 và Nghị định 248/2026/NĐ-CP đã thay thế hoàn toàn chưa."
+    }
+  ]
+}

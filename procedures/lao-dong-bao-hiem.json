@@ -1,0 +1,455 @@
+{
+  "scope": "lao-dong-bao-hiem",
+  "verified_on": "2026-12-08",
+  "procedures": [
+    {
+      "id": "ld-01",
+      "group": "Lao động",
+      "name": "Khai trình việc sử dụng lao động và lập sổ quản lý lao động",
+      "who": "Người sử dụng lao động (doanh nghiệp, hộ kinh doanh, tổ chức… có thuê người).",
+      "when": "Khai trình trong 30 ngày kể từ ngày bắt đầu hoạt động; sau đó báo cáo định kỳ tình hình thay đổi lao động (xem ld-02). Sổ quản lý lao động phải lập, cập nhật và xuất trình khi cơ quan nhà nước yêu cầu.",
+      "where": "Cơ quan chuyên môn về lao động thuộc Ủy ban nhân dân cấp tỉnh, đồng thời thông báo cho cơ quan bảo hiểm xã hội (theo Bộ luật Lao động; từ khi chính quyền địa phương 2 cấp, Nghị định 129/2025 gọi cơ quan nhận báo cáo lao động là Sở Nội vụ, xem ld-02).",
+      "note": "Bộ luật Lao động 2019 trong kho có tình trạng 'Hết hiệu lực một phần'; kho không nói phần nào, Điều 12 chưa thấy bị nêu là bị ảnh hưởng. Cách khai trình cụ thể: Nghị định 145/2020 Điều 4 khoản 1 dẫn sang Nghị định 122/2020 (kho ghi 'Hết hiệu lực toàn bộ') nên kho chưa cho thấy văn bản hiện hành quy định thủ tục/biểu mẫu khai trình; chỉ ghi được nghĩa vụ và thời hạn theo luật. Chưa đọc mức phạt cho hành vi không khai trình nên không nêu.",
+      "basis": [
+        {
+          "key": "45/2019/QH14",
+          "dieu": "12",
+          "evidence": "Khai trình việc sử dụng lao động trong thời hạn 30 ngày kể từ ngày bắt đầu hoạt động"
+        },
+        {
+          "key": "45/2019/QH14",
+          "dieu": "12",
+          "evidence": "với cơ quan chuyên môn về lao động thuộc Ủy ban nhân dân cấp tỉnh và thông báo cho cơ quan bảo hiểm xã hội"
+        },
+        {
+          "key": "45/2019/QH14",
+          "dieu": "12",
+          "evidence": "Lập, cập nhật, quản lý, sử dụng sổ quản lý lao động bằng bản giấy hoặc bản điện tử"
+        }
+      ]
+    },
+    {
+      "id": "ld-02",
+      "group": "Lao động",
+      "name": "Báo cáo định kỳ tình hình thay đổi lao động (6 tháng và hằng năm)",
+      "who": "Người sử dụng lao động.",
+      "when": "Hai kỳ mỗi năm: 6 tháng (trước ngày 05 tháng 6) và cả năm (trước ngày 05 tháng 12).",
+      "where": "Gửi Sở Nội vụ qua Cổng Dịch vụ công Quốc gia theo Mẫu số 01/PLI; đồng thời thông báo cho cơ quan bảo hiểm xã hội khu vực nơi đặt trụ sở, chi nhánh, văn phòng đại diện. Không báo cáo qua Cổng được thì gửi bản giấy.",
+      "note": "Nghị định 145/2020 Điều 4 khoản 2 (cũ: Sở Lao động - Thương binh và Xã hội, bảo hiểm xã hội cấp huyện) đã được Nghị định 129/2025 Điều 71 viết lại cho chính quyền địa phương 2 cấp (Sở Nội vụ, bảo hiểm xã hội khu vực); dùng bản 129/2025. Lao động làm việc trong khu công nghiệp, khu kinh tế phải báo thêm cho Ban quản lý khu. Cả hai văn bản trong kho ghi 'Hết hiệu lực một phần'; với Nghị định 129/2025 kho nêu hết hiệu lực một phần bởi 418/2026/NĐ-CP và 03/2026/NĐ-CP nhưng hai văn bản này có tên nói về chủ đề khác (bảo hiểm tai nạn lao động tự nguyện, quỹ xã hội/từ thiện), nên chưa khẳng định được Điều 71 còn nguyên. Chưa đọc mức phạt cho hành vi không báo cáo nên không nêu.",
+      "basis": [
+        {
+          "key": "129/2025/ND-CP",
+          "dieu": "71",
+          "evidence": "Định kỳ 06 tháng (trước ngày 05 tháng 6) và hằng năm (trước ngày 05 tháng 12)"
+        },
+        {
+          "key": "129/2025/ND-CP",
+          "dieu": "71",
+          "evidence": "người sử dụng lao động phải báo cáo tình hình thay đổi lao động đến Sở Nội vụ thông qua cổng Dịch vụ công Quốc gia"
+        },
+        {
+          "key": "129/2025/ND-CP",
+          "dieu": "71",
+          "evidence": "thông báo đến cơ quan bảo hiểm xã hội khu vực nơi đặt trụ sở, chi nhánh, văn phòng đại diện"
+        },
+        {
+          "key": "145/2020/ND-CP",
+          "dieu": "4",
+          "evidence": "không thể báo cáo tình hình thay đổi lao động thông qua Cổng Dịch vụ công Quốc gia thì gửi báo cáo bằng bản giấy"
+        }
+      ]
+    },
+    {
+      "id": "ld-03",
+      "group": "Lao động",
+      "name": "Giao kết hợp đồng lao động bằng văn bản",
+      "who": "Người sử dụng lao động và người lao động.",
+      "when": "Khi tuyển người làm việc từ đủ 01 tháng trở lên: làm văn bản, 02 bản (mỗi bên giữ 01 bản). Hợp đồng dưới 01 tháng có thể giao kết bằng lời nói.",
+      "where": "Không nộp cho cơ quan nào (văn bản không nêu nơi nộp); hai bên tự giữ.",
+      "note": "Có thể giao kết bằng phương tiện điện tử dưới dạng thông điệp dữ liệu, có giá trị như văn bản. Ngoại lệ lời nói không áp dụng cho các trường hợp nêu tại khoản 2 Điều 18, điểm a khoản 1 Điều 145 và khoản 1 Điều 162 Bộ luật Lao động. Mức phạt (Nghị định 283/2026 Điều 15 khoản 1, kho ghi 'Chưa thấy văn bản làm hết hiệu lực', hiệu lực từ 2026-09-10 theo kho, dữ liệu chưa chắc): giao kết hợp đồng không bằng văn bản với người làm từ đủ 01 tháng trở lên, hoặc không đúng loại / thiếu nội dung chủ yếu, phạt từ 2.000.000 đến 5.000.000 đồng khi vi phạm từ 01 đến 10 người lao động (mức cao hơn khi số người nhiều hơn). Đây là mức cho cá nhân; Nghị định 283/2026 Điều 7 ghi hộ kinh doanh bị phạt như cá nhân, tổ chức (trong đó có doanh nghiệp) bị phạt gấp 02 lần.",
+      "basis": [
+        {
+          "key": "45/2019/QH14",
+          "dieu": "14",
+          "evidence": "Hợp đồng lao động phải được giao kết bằng văn bản và được làm thành 02 bản"
+        },
+        {
+          "key": "45/2019/QH14",
+          "dieu": "14",
+          "evidence": "Hai bên có thể giao kết hợp đồng lao động bằng lời nói đối với hợp đồng có thời hạn dưới 01 tháng"
+        },
+        {
+          "key": "45/2019/QH14",
+          "dieu": "14",
+          "evidence": "Hợp đồng lao động được giao kết thông qua phương tiện điện tử dưới hình thức thông điệp dữ liệu"
+        },
+        {
+          "key": "283/2026/ND-CP",
+          "dieu": "15",
+          "evidence": "giao kết hợp đồng lao động không bằng văn bản với người lao động làm công việc có thời hạn từ đủ 01 tháng trở lên"
+        },
+        {
+          "key": "283/2026/ND-CP",
+          "dieu": "15",
+          "evidence": "Từ 2.000.000 đồng đến 5.000.000 đồng đối với vi phạm từ 01 người đến 10 người lao động"
+        },
+        {
+          "key": "283/2026/ND-CP",
+          "dieu": "7",
+          "evidence": "Hộ kinh doanh, hộ gia đình có hành vi vi phạm quy định tại Nghị định này bị xử phạt như đối với cá nhân"
+        },
+        {
+          "key": "283/2026/ND-CP",
+          "dieu": "7",
+          "evidence": "Mức phạt tiền đối với tổ chức bằng 02 lần mức phạt tiền đối với cá nhân"
+        }
+      ]
+    },
+    {
+      "id": "ld-04",
+      "group": "Lao động",
+      "name": "Thử việc: thời gian tối đa, lương thử việc, thông báo kết quả",
+      "who": "Người sử dụng lao động và người lao động khi thỏa thuận thử việc.",
+      "when": "Thử việc một lần cho một công việc, tối đa 60 ngày với công việc cần trình độ cao đẳng trở lên, 30 ngày với trung cấp / công nhân kỹ thuật / nhân viên nghiệp vụ, 06 ngày làm việc với công việc khác, 180 ngày với người quản lý doanh nghiệp. Lương thử việc ít nhất 85% lương công việc đó. Hết thử việc phải thông báo kết quả cho người lao động.",
+      "where": "Không nộp cho cơ quan nào (văn bản không nêu nơi nộp); là thỏa thuận ghi trong hợp đồng lao động hoặc hợp đồng thử việc.",
+      "note": "Không áp dụng thử việc nếu hợp đồng lao động có thời hạn dưới 01 tháng. Trong thời gian thử việc mỗi bên được hủy bỏ mà không cần báo trước và không phải bồi thường. Bộ luật Lao động 2019 trong kho ghi 'Hết hiệu lực một phần', chưa thấy Điều 24 - 27 bị nêu là bị ảnh hưởng. Chưa đối chiếu mức phạt vi phạm thử việc nên không nêu.",
+      "basis": [
+        {
+          "key": "45/2019/QH14",
+          "dieu": "25",
+          "evidence": "Không quá 60 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên"
+        },
+        {
+          "key": "45/2019/QH14",
+          "dieu": "25",
+          "evidence": "Không quá 06 ngày làm việc đối với công việc khác"
+        },
+        {
+          "key": "45/2019/QH14",
+          "dieu": "26",
+          "evidence": "ít nhất phải bằng 85% mức lương của công việc đó"
+        },
+        {
+          "key": "45/2019/QH14",
+          "dieu": "24",
+          "evidence": "Không áp dụng thử việc đối với người lao động giao kết hợp đồng lao động có thời hạn dưới 01 tháng"
+        },
+        {
+          "key": "45/2019/QH14",
+          "dieu": "27",
+          "evidence": "người sử dụng lao động phải thông báo kết quả thử việc cho người lao động"
+        }
+      ]
+    },
+    {
+      "id": "ld-05",
+      "group": "Lao động",
+      "name": "Nội quy lao động (ban hành, đăng ký, thông báo)",
+      "who": "Người sử dụng lao động.",
+      "when": "Dưới 10 người lao động: không bắt buộc bằng văn bản nhưng phải thỏa thuận về kỷ luật lao động, trách nhiệm vật chất trong hợp đồng lao động. Từ 10 người trở lên: nội quy phải bằng văn bản và phải nộp hồ sơ đăng ký trong 10 ngày kể từ ngày ban hành; có hiệu lực sau 15 ngày kể từ ngày cơ quan nhận đủ hồ sơ.",
+      "where": "Từ 10 người trở lên: đăng ký tại cơ quan chuyên môn về lao động thuộc Ủy ban nhân dân cấp tỉnh nơi doanh nghiệp đăng ký kinh doanh (tỉnh có thể ủy quyền cho cấp huyện; Nghị định 129/2025 nêu cơ quan nội vụ cấp xã làm việc này khi được ủy quyền). Nội quy sau khi ban hành phải thông báo đến người lao động và niêm yết nội dung chính tại nơi làm việc.",
+      "note": "Bộ luật Lao động 2019 và Nghị định 145/2020, 129/2025 trong kho đều ghi 'Hết hiệu lực một phần'; kho không nói phần nào, chưa thấy các Điều trích bị nêu là bị ảnh hưởng. Chưa đọc điều phạt về nội quy nên không nêu mức phạt.",
+      "basis": [
+        {
+          "key": "45/2019/QH14",
+          "dieu": "118",
+          "evidence": "nếu sử dụng từ 10 người lao động trở lên thì nội quy lao động phải bằng văn bản"
+        },
+        {
+          "key": "45/2019/QH14",
+          "dieu": "118",
+          "evidence": "những nội dung chính phải được niêm yết ở những nơi cần thiết tại nơi làm việc"
+        },
+        {
+          "key": "45/2019/QH14",
+          "dieu": "119",
+          "evidence": "phải đăng ký nội quy lao động tại cơ quan chuyên môn về lao động thuộc Ủy ban nhân dân cấp tỉnh"
+        },
+        {
+          "key": "45/2019/QH14",
+          "dieu": "119",
+          "evidence": "Trong thời hạn 10 ngày kể từ ngày ban hành nội quy lao động, người sử dụng lao động phải nộp hồ sơ đăng ký"
+        },
+        {
+          "key": "45/2019/QH14",
+          "dieu": "121",
+          "evidence": "Nội quy lao động có hiệu lực sau 15 ngày kể từ ngày cơ quan nhà nước có thẩm quyền"
+        },
+        {
+          "key": "145/2020/ND-CP",
+          "dieu": "69",
+          "evidence": "nếu sử dụng dưới 10 người lao động thì không bắt buộc ban hành nội quy lao động bằng văn bản"
+        },
+        {
+          "key": "145/2020/ND-CP",
+          "dieu": "69",
+          "evidence": "phải thỏa thuận nội dung về kỷ luật lao động, trách nhiệm vật chất trong hợp đồng lao động"
+        },
+        {
+          "key": "129/2025/ND-CP",
+          "dieu": "67",
+          "evidence": "thực hiện việc đăng ký nội quy lao động trong trường hợp được ủy quyền của cơ quan chuyên môn"
+        }
+      ]
+    },
+    {
+      "id": "ld-06",
+      "group": "Lao động",
+      "name": "Xây dựng thang lương, bảng lương và định mức lao động",
+      "who": "Người sử dụng lao động.",
+      "when": "Phải xây dựng làm cơ sở tuyển dụng, thỏa thuận lương và trả lương; công bố công khai tại nơi làm việc trước khi thực hiện. Mức lao động phải áp dụng thử trước khi ban hành chính thức.",
+      "where": "Điều 93 không nêu nộp cho cơ quan nào; công bố công khai tại nơi làm việc.",
+      "note": "Nơi có tổ chức đại diện người lao động tại cơ sở thì phải tham khảo ý kiến tổ chức đó khi xây dựng. Bộ luật Lao động 2019 trong kho ghi 'Hết hiệu lực một phần'; chưa thấy Điều 93 bị nêu là bị ảnh hưởng. Chưa đọc mức phạt nên không nêu.",
+      "basis": [
+        {
+          "key": "45/2019/QH14",
+          "dieu": "93",
+          "evidence": "Người sử dụng lao động phải xây dựng thang lương, bảng lương và định mức lao động"
+        },
+        {
+          "key": "45/2019/QH14",
+          "dieu": "93",
+          "evidence": "Thang lương, bảng lương và mức lao động phải được công bố công khai tại nơi làm việc trước khi thực hiện"
+        }
+      ]
+    },
+    {
+      "id": "bh-01",
+      "group": "Bảo hiểm",
+      "name": "Đăng ký tham gia bảo hiểm xã hội bắt buộc cho người lao động (kèm đăng ký lao động)",
+      "who": "Người sử dụng lao động, cho người làm việc theo hợp đồng lao động không xác định thời hạn hoặc xác định thời hạn từ đủ 01 tháng trở lên.",
+      "when": "Trong 30 ngày kể từ ngày người lao động thuộc đối tượng tham gia bảo hiểm xã hội bắt buộc. Cơ quan bảo hiểm xã hội cấp sổ trong 05 ngày làm việc kể từ khi nhận đủ hồ sơ.",
+      "where": "Cơ quan bảo hiểm xã hội (văn bản không nêu tên cổng hay mẫu cụ thể trong các Điều đã đọc). Hồ sơ gồm tờ khai đăng ký của người sử dụng lao động kèm danh sách người lao động, và tờ khai của người lao động. Đăng ký lao động được làm cùng lúc khi nộp hồ sơ này.",
+      "note": "Hợp đồng dưới 01 tháng không thuộc diện bắt buộc theo điểm a khoản 1 Điều 2. Mức phạt (Nghị định 283/2026 Điều 43 khoản 2, kho ghi 'Chưa thấy văn bản làm hết hiệu lực', hiệu lực từ 2026-09-10 theo kho, dữ liệu chưa chắc): không đăng ký hoặc đăng ký không đủ số người phải tham gia trong 60 ngày kể từ ngày hết hạn 30 ngày, phạt từ 5.000.000 đến 10.000.000 đồng khi vi phạm dưới 10 người lao động (mức cao hơn khi nhiều người hơn). Đây là mức cho cá nhân; theo Điều 7 hộ kinh doanh phạt như cá nhân, tổ chức (trong đó có doanh nghiệp) phạt gấp 02 lần. Điều 12 cùng Nghị định có mức phạt riêng khi không đăng ký lao động cho người lao động (người sử dụng lao động 5.000.000 - 10.000.000 đồng với 01 - 50 người, mức cho cá nhân). Chưa đọc đến mức xử phạt chi tiết khác.",
+      "basis": [
+        {
+          "key": "41/2024/QH15",
+          "dieu": "28",
+          "evidence": "trong thời hạn 30 ngày kể từ ngày người lao động thuộc đối tượng tham gia bảo hiểm xã hội bắt buộc"
+        },
+        {
+          "key": "41/2024/QH15",
+          "dieu": "28",
+          "evidence": "Trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy định, cơ quan bảo hiểm xã hội có trách nhiệm cấp sổ"
+        },
+        {
+          "key": "41/2024/QH15",
+          "dieu": "2",
+          "evidence": "hợp đồng lao động xác định thời hạn có thời hạn từ đủ 01 tháng trở lên"
+        },
+        {
+          "key": "41/2024/QH15",
+          "dieu": "27",
+          "evidence": "Tờ khai đăng ký tham gia bảo hiểm xã hội của người sử dụng lao động kèm theo danh sách người lao động tham gia bảo hiểm xã hội"
+        },
+        {
+          "key": "318/2025/ND-CP",
+          "dieu": "5",
+          "evidence": "Người sử dụng lao động đăng ký, điều chỉnh thông tin đăng ký lao động cho người lao động khi nộp hồ sơ đăng ký"
+        },
+        {
+          "key": "283/2026/ND-CP",
+          "dieu": "43",
+          "evidence": "không đăng ký hoặc đăng ký không đầy đủ số người phải tham gia bảo hiểm xã hội bắt buộc trong thời hạn 60 ngày"
+        },
+        {
+          "key": "283/2026/ND-CP",
+          "dieu": "43",
+          "evidence": "Từ 5.000.000 đồng đến 10.000.000 đồng, khi vi phạm dưới 10 người lao động"
+        },
+        {
+          "key": "283/2026/ND-CP",
+          "dieu": "12",
+          "evidence": "không thực hiện đăng ký, điều chỉnh thông tin đăng ký lao động cho người lao động"
+        }
+      ]
+    },
+    {
+      "id": "an-01",
+      "group": "An toàn lao động",
+      "name": "Báo cáo công tác an toàn, vệ sinh lao động hằng năm",
+      "who": "Người sử dụng lao động (cơ sở sản xuất, kinh doanh); phải mở sổ thống kê các nội dung cần báo cáo.",
+      "when": "Hằng năm, gửi trước ngày 10 tháng 01 của năm sau.",
+      "where": "Sở Lao động - Thương binh và Xã hội và Sở Y tế (trực tiếp, fax, bưu điện hoặc thư điện tử) theo mẫu Phụ lục II của Thông tư.",
+      "note": "Thông tư 07/2016 trong kho ghi 'Còn hiệu lực', nhưng tên cơ quan 'Sở Lao động - Thương binh và Xã hội' là tên cũ: Nghị định 129/2025 đã chuyển chức năng lao động địa phương sang Sở Nội vụ ở các thủ tục khác (ld-02, an-02); kho chưa cho thấy văn bản đổi tên cho riêng báo cáo này, nên cần xác nhận lại nơi nộp thực tế với cơ quan nội vụ / y tế địa phương. Mức phạt (Nghị định 283/2026 Điều 31 khoản 2, kho ghi 'Chưa thấy văn bản làm hết hiệu lực', hiệu lực từ 2026-09-10 theo kho, dữ liệu chưa chắc): không báo cáo hoặc báo cáo không đúng thời hạn về công tác an toàn, vệ sinh lao động phạt từ 1.000.000 đến 3.000.000 đồng, mức cho cá nhân; hộ kinh doanh phạt như cá nhân, doanh nghiệp gấp 02 lần (Điều 7).",
+      "basis": [
+        {
+          "key": "07/2016/TT-BLDTBXH",
+          "dieu": "10",
+          "evidence": "báo cáo về công tác an toàn, vệ sinh lao động định kỳ hằng năm với Sở Lao động - Thương binh và Xã hội"
+        },
+        {
+          "key": "07/2016/TT-BLDTBXH",
+          "dieu": "10",
+          "evidence": "Báo cáo phải gửi trước ngày 10 tháng 01 của năm sau"
+        },
+        {
+          "key": "07/2016/TT-BLDTBXH",
+          "dieu": "10",
+          "evidence": "Người sử dụng lao động phải mở sổ thống kê các nội dung cần phải báo cáo về công tác an toàn, vệ sinh lao động"
+        },
+        {
+          "key": "283/2026/ND-CP",
+          "dieu": "31",
+          "evidence": "Phạt tiền từ 1.000.000 đồng đến 3.000.000 đồng đối với người sử dụng lao động có hành vi không báo cáo"
+        }
+      ]
+    },
+    {
+      "id": "an-02",
+      "group": "An toàn lao động",
+      "name": "Báo cáo tai nạn lao động (khai báo ngay khi xảy ra và báo cáo định kỳ 6 tháng, hằng năm)",
+      "who": "Người sử dụng lao động.",
+      "when": "Tai nạn làm chết người hoặc bị thương nặng từ hai người lao động trở lên: khai báo ngay. Định kỳ: báo cáo 6 tháng đầu năm trước ngày 05 tháng 7 và báo cáo năm trước ngày 10 tháng 01 năm sau.",
+      "where": "Khai báo ngay: cơ quan quản lý nhà nước về lao động cấp tỉnh nơi xảy ra tai nạn; tai nạn chết người phải đồng thời báo ngay cơ quan Công an cấp huyện. Báo cáo định kỳ: Sở Lao động - Thương binh và Xã hội nơi đặt trụ sở chính, theo Phụ lục XII Nghị định 39/2016 (trực tiếp, fax, bưu điện hoặc thư điện tử).",
+      "note": "Luật An toàn, vệ sinh lao động 2015 trong kho ghi 'Hết hiệu lực một phần'; chưa thấy Điều 34, 36 bị nêu là bị ảnh hưởng. Nghị định 39/2016 'Còn hiệu lực' nhưng tên 'Sở Lao động - Thương binh và Xã hội' là tên cũ (Nghị định 129/2025 chuyển sang Sở Nội vụ ở các thủ tục báo cáo lao động khác); cần xác nhận nơi nộp thực tế. Mức phạt (Nghị định 283/2026 Điều 31 khoản 3, kho ghi 'Chưa thấy văn bản làm hết hiệu lực', hiệu lực từ 2026-09-10 theo kho, dữ liệu chưa chắc): không thống kê hoặc không báo cáo định kỳ / báo cáo sai, trễ về tai nạn lao động, bệnh nghề nghiệp phạt từ 5.000.000 đến 10.000.000 đồng, mức cho cá nhân; hộ kinh doanh phạt như cá nhân, doanh nghiệp gấp 02 lần (Điều 7).",
+      "basis": [
+        {
+          "key": "84/2015/QH13",
+          "dieu": "34",
+          "evidence": "làm chết người hoặc làm bị thương nặng từ hai người lao động trở lên thì người sử dụng lao động có trách nhiệm khai báo ngay"
+        },
+        {
+          "key": "84/2015/QH13",
+          "dieu": "34",
+          "evidence": "trường hợp tai nạn làm chết người thì phải đồng thời báo ngay cho cơ quan Công an huyện"
+        },
+        {
+          "key": "39/2016/ND-CP",
+          "dieu": "24",
+          "evidence": "trước ngày 05 tháng 7 hằng năm đối với báo cáo 6 tháng đầu năm và trước ngày 10 tháng 01 năm sau"
+        },
+        {
+          "key": "39/2016/ND-CP",
+          "dieu": "24",
+          "evidence": "gửi báo cáo tổng hợp tình hình tai nạn lao động về Sở Lao động - Thương binh và Xã hội"
+        },
+        {
+          "key": "283/2026/ND-CP",
+          "dieu": "31",
+          "evidence": "Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với người sử dụng lao động có một trong các hành vi: không thống kê tai nạn lao động"
+        }
+      ]
+    },
+    {
+      "id": "an-03",
+      "group": "An toàn lao động",
+      "name": "Huấn luyện an toàn, vệ sinh lao động cho người lao động",
+      "who": "Người sử dụng lao động tổ chức huấn luyện: nhóm làm công việc yêu cầu nghiêm ngặt về an toàn (cấp thẻ an toàn trước khi bố trí làm); người quản lý / người làm công tác an toàn, y tế (giấy chứng nhận do tổ chức huấn luyện cấp); người lao động khác, người học nghề, tập nghề, người thử việc (doanh nghiệp tự tổ chức, huấn luyện trước khi bố trí làm việc và định kỳ huấn luyện lại).",
+      "when": "Huấn luyện trước khi bố trí làm việc. Thời gian lần đầu tối thiểu: nhóm 1 và nhóm 4 ít nhất 16 giờ, nhóm 3 ít nhất 24 giờ, nhóm 2 ít nhất 48 giờ (gồm cả kiểm tra).",
+      "where": "Không nộp hồ sơ cho cơ quan nào ở bước này: tự huấn luyện (nếu đủ điều kiện) hoặc thuê tổ chức huấn luyện đủ điều kiện; giấy chứng nhận / thẻ an toàn do bên huấn luyện, người sử dụng lao động cấp theo từng nhóm.",
+      "note": "Nghị định 44/2016 trong kho ghi 'Hết hiệu lực một phần': Nghị định 140/2018 sửa khoản 4 Điều 19 (nhóm 5 còn ít nhất 16 giờ) nên không dùng con số nhóm 5 của bản gốc; khoản 1 - 3 trích ở đây chưa thấy bị sửa. Cách xếp người lao động vào nhóm 1 - 6 nằm ở Điều khác của Nghị định 44/2016, chưa đọc nên không nêu. Luật An toàn, vệ sinh lao động 2015 ghi 'Hết hiệu lực một phần'; chưa thấy Điều 14 bị nêu là bị ảnh hưởng. Mức phạt (Nghị định 283/2026 Điều 36 khoản 1, kho ghi 'Chưa thấy văn bản làm hết hiệu lực', hiệu lực từ 2026-09-10 theo kho, dữ liệu chưa chắc): không tổ chức huấn luyện theo quy định phạt từ 5.000.000 đến 10.000.000 đồng khi vi phạm từ 01 đến 10 người (mức cao hơn khi nhiều người hơn); mức cho cá nhân, hộ kinh doanh như cá nhân, doanh nghiệp gấp 02 lần (Điều 7).",
+      "basis": [
+        {
+          "key": "84/2015/QH13",
+          "dieu": "14",
+          "evidence": "tổ chức huấn luyện cho người lao động làm công việc có yêu cầu nghiêm ngặt về an toàn, vệ sinh lao động"
+        },
+        {
+          "key": "84/2015/QH13",
+          "dieu": "14",
+          "evidence": "người học nghề, tập nghề, người thử việc trước khi tuyển dụng hoặc bố trí làm việc và định kỳ huấn luyện lại"
+        },
+        {
+          "key": "44/2016/ND-CP",
+          "dieu": "19",
+          "evidence": "Nhóm 1, nhóm 4: Tổng thời gian huấn luyện ít nhất là 16 giờ, bao gồm cả thời gian kiểm tra"
+        },
+        {
+          "key": "44/2016/ND-CP",
+          "dieu": "19",
+          "evidence": "Nhóm 3: Tổng thời gian huấn luyện ít nhất là 24 giờ, bao gồm cả thời gian kiểm tra"
+        },
+        {
+          "key": "283/2026/ND-CP",
+          "dieu": "36",
+          "evidence": "Phạt tiền đối với người sử dụng lao động có hành vi không tổ chức huấn luyện an toàn, vệ sinh lao động cho người lao động"
+        }
+      ]
+    },
+    {
+      "id": "an-04",
+      "group": "An toàn lao động",
+      "name": "Tổ chức khám sức khỏe cho người lao động (định kỳ và trước khi bố trí việc)",
+      "who": "Người sử dụng lao động (chi phí do người sử dụng lao động chi trả).",
+      "when": "Hằng năm ít nhất một lần; người làm nghề nặng nhọc, độc hại, nguy hiểm, người khuyết tật, chưa thành niên, cao tuổi: ít nhất 06 tháng một lần. Ngoài ra khám trước khi bố trí làm việc.",
+      "where": "Tại cơ sở khám bệnh, chữa bệnh đủ điều kiện chuyên môn kỹ thuật; không nộp báo cáo riêng cho cơ quan ở Điều này (nhưng xem an-05 báo cáo y tế lao động).",
+      "note": "Luật An toàn, vệ sinh lao động 2015 trong kho ghi 'Hết hiệu lực một phần'; chưa thấy Điều 21 bị nêu là bị ảnh hưởng. Luật Phòng bệnh 114/2025 (kho: còn hiệu lực, hiệu lực từ 2026-07-01) Điều 27 khoản 2 điểm a vẫn nêu người sử dụng lao động chi trả khám sức khỏe định kỳ cho người lao động theo pháp luật lao động và an toàn, vệ sinh lao động. Lao động nữ phải được khám chuyên khoa phụ sản. Chưa đọc mức phạt nên không nêu.",
+      "basis": [
+        {
+          "key": "84/2015/QH13",
+          "dieu": "21",
+          "evidence": "Hằng năm, người sử dụng lao động phải tổ chức khám sức khỏe ít nhất một lần cho người lao động"
+        },
+        {
+          "key": "84/2015/QH13",
+          "dieu": "21",
+          "evidence": "được khám sức khỏe ít nhất 06 tháng một lần"
+        },
+        {
+          "key": "84/2015/QH13",
+          "dieu": "21",
+          "evidence": "Người sử dụng lao động tổ chức khám sức khỏe cho người lao động trước khi bố trí làm việc"
+        },
+        {
+          "key": "114/2025/QH15",
+          "dieu": "27",
+          "evidence": "chi trả chi phí khám sức khỏe định kỳ cho người lao động theo quy định pháp luật về lao động"
+        }
+      ]
+    },
+    {
+      "id": "an-05",
+      "group": "An toàn lao động",
+      "name": "Báo cáo y tế lao động (cơ sở lao động gửi trung tâm y tế)",
+      "who": "Cơ sở lao động (người sử dụng lao động).",
+      "when": "Hai kỳ mỗi năm: báo cáo 6 tháng đầu năm trước ngày 05 tháng 7; báo cáo năm trước ngày 10 tháng 01 năm tiếp theo.",
+      "where": "Trung tâm y tế huyện, quận, thị xã, thành phố thuộc tỉnh nơi đặt trụ sở chính của cơ sở lao động; đơn vị quản lý y tế bộ, ngành nếu cơ sở thuộc quyền quản lý của bộ, ngành. Mẫu: Phụ lục 8 của Thông tư.",
+      "note": "Thông tư 19/2016 trong kho ghi 'Hết hiệu lực một phần', kho không nêu phần nào; chưa kiểm được Điều 10 có bị ảnh hưởng không. Tên đơn vị nhận báo cáo là theo thời điểm 2016; kho chưa cho thấy văn bản đổi lại sau cải cách bộ máy địa phương, cần xác nhận nơi nộp thực tế. Chưa đọc mức phạt riêng cho báo cáo y tế lao động nên không nêu.",
+      "basis": [
+        {
+          "key": "19/2016/TT-BYT",
+          "dieu": "10",
+          "evidence": "Cơ sở lao động thực hiện việc báo cáo y tế lao động theo mẫu quy định tại Phụ lục 8"
+        },
+        {
+          "key": "19/2016/TT-BYT",
+          "dieu": "10",
+          "evidence": "(sau đây gọi là Trung tâm y tế) nơi đặt trụ sở chính của cơ sở lao động"
+        },
+        {
+          "key": "19/2016/TT-BYT",
+          "dieu": "10",
+          "evidence": "Trước ngày 05 tháng 7 hằng năm đối với báo cáo 6 tháng đầu năm"
+        },
+        {
+          "key": "19/2016/TT-BYT",
+          "dieu": "10",
+          "evidence": "Trước ngày 10 tháng 01 năm tiếp theo đối với báo cáo năm"
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "topic": "Cách khai trình việc sử dụng lao động (thủ tục, biểu mẫu, cổng nộp) khi bắt đầu hoạt động",
+      "reason": "Nghị định 145/2020 Điều 4 khoản 1 chỉ dẫn sang Nghị định 122/2020 (kho: Hết hiệu lực toàn bộ). Kho chưa cho văn bản thay thế rõ: khoá 122/2021/ND-CP trong kho có tên là xử phạt lĩnh vực kế hoạch và đầu tư nhưng nội dung Điều 4, Điều 8 lại là liên thông đăng ký doanh nghiệp - khai trình lao động (có vẻ lẫn dữ liệu), nên không dùng. Chỉ ghi nghĩa vụ và thời hạn 30 ngày theo Bộ luật Lao động Điều 12 (ld-01)."
+    },
+    {
+      "topic": "Đóng bảo hiểm xã hội hằng tháng (tỷ lệ, hạn đóng) và bảo hiểm thất nghiệp, bảo hiểm tai nạn lao động - bệnh nghề nghiệp",
+      "reason": "Ngoài phạm vi 'đăng ký' được giao; mới đọc Điều 34 Luật BHXH 41/2024 phần của người sử dụng lao động, chưa đọc phần người lao động, bảo hiểm thất nghiệp (74/2025/QH15), bảo hiểm tai nạn lao động nên không đưa vào."
+    },
+    {
+      "topic": "Mức phạt khi không đăng ký nội quy lao động, không lập thang lương - bảng lương, vi phạm thử việc, không khai trình / không báo cáo thay đổi lao động, không báo cáo y tế lao động",
+      "reason": "Chưa đọc đúng Điều quy định phạt tương ứng trong Nghị định 283/2026 (chỉ đọc Điều 7, 12, 14, 15, 16, 31, 36, 43). Điều 14 của nghị định này chỉ nói về tổ chức, cá nhân nước ngoài tuyển dụng người Việt, không áp dụng cho doanh nghiệp trong nước."
+    },
+    {
+      "topic": "Cách phân nhóm người lao động 1 đến 6 để huấn luyện an toàn, vệ sinh lao động; huấn luyện định kỳ lại (bao lâu một lần)",
+      "reason": "Điều quy định phân nhóm và chu kỳ huấn luyện lại chưa đọc trong kho; chỉ ghi thời gian huấn luyện lần đầu nhóm 1 - 4 (Nghị định 44/2016 Điều 19 khoản 1 - 3, đã đọc nguyên văn)."
+    },
+    {
+      "topic": "Hỗ trợ / thủ tục riêng cho hộ kinh doanh thuê dưới 10 lao động (ví dụ miễn giảm báo cáo)",
+      "reason": "Không tìm thấy Điều rõ ràng trong các văn bản đã đọc; không bịa."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "f_model": "trung-gian: người dùng đăng tin bán đồ cũ, người khác nhắn tin thương lượng",
+  "f_order": "khong (không đặt hàng, không thanh toán trên nền tảng; hai bên gặp nhau hoặc tự chuyển khoản ngoài)",
+  "f_pay": "khong",
+  "f_entity": "ca-nhan (một người sáng lập, chưa lập công ty)",
+  "f_fee": "khong (beta miễn phí; có thể thu phí đẩy tin sau 6 tháng)",
+  "f_data": "email, số điện thoại (xác thực OTP), ảnh đồ vật, khu vực (quận/huyện); không thu CCCD, không thu vị trí GPS",
+  "f_server": "máy chủ và cơ sở dữ liệu đặt tại một nhà cung cấp đám mây ở Singapore; công cụ phân tích web của nước ngoài",
+  "f_kids": "khong-biet (không hỏi tuổi)",
+  "f_goods": "đồ điện tử, đồ gia dụng, xe máy cũ, quần áo; tin hiện ngay sau khi đăng, chỉ chặn thủ công vài từ khoá hàng cấm",
+  "f_scale": "khoảng 800 người dùng đăng ký, 2.000 tin/tháng",
+  "f_policy": "một trang chính sách bảo mật 5 dòng: nói thu email, số điện thoại, ảnh; không nói thời gian lưu, không có cách xoá tài khoản; chưa có điều khoản người bán",
+  "f_kyc": "đăng ký bằng email và OTP qua số điện thoại; không xác thực giấy tờ tuỳ thân; ai cũng đăng bán được",
+  "f_complaint": "có một email hỗ trợ ở chân trang; không có biểu mẫu, không công bố thời hạn phản hồi",
+  "f_retention": "tin tự xoá khỏi hệ thống sau 30 ngày; tin bị gỡ thì xoá luôn"
+}
